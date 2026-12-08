@@ -1,0 +1,50 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${SNAP_HOME:-${CLAUDE_PROJECT_DIR:-.}/_snap}/guardrails/claude-hooks/run.sh\" prompt",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${SNAP_HOME:-${CLAUDE_PROJECT_DIR:-.}/_snap}/guardrails/claude-hooks/run.sh\" pre-tool",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${SNAP_HOME:-${CLAUDE_PROJECT_DIR:-.}/_snap}/guardrails/claude-hooks/run.sh\" post-tool",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${SNAP_HOME:-${CLAUDE_PROJECT_DIR:-.}/_snap}/guardrails/claude-hooks/run.sh\" session-start",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

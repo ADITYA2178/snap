@@ -1,0 +1,91 @@
+# DO NOT EDIT -- overwritten on every update.
+#
+# Workflow customization surface for snap-spec.
+#
+# Override files (not edited here):
+#   {project-root}/_snap/custom/snap-spec.toml        (team)
+#   {project-root}/_snap/custom/snap-spec.user.toml   (personal)
+
+[workflow]
+
+# --- Configurable below. Overrides merge per Snap structural rules: ---
+#   scalars: override wins • arrays: append
+
+# Steps to run before the standard activation (config load, greet).
+activation_steps_prepend = []
+
+# Steps to run after greet but before the operation begins.
+activation_steps_append = []
+
+# Persistent facts the workflow keeps in mind for the whole run.
+# Each entry is either a literal sentence, a skill prefixed with `skill:`,
+# or a `file:`-prefixed path/glob whose contents are loaded as facts.
+# Empty by default. Repo-wide context belongs in AGENTS.md (see snap-project-context),
+# which every skill already sees; use this for context only this skill needs, loaded on
+# demand rather than carried as constant memory. Add a `file:` entry in team/user TOML to
+# opt in (e.g. `file:{project-root}/**/project-context.md` if you keep one).
+persistent_facts = []
+
+# Executed when the workflow completes. Scalar or array of instructions.
+on_complete = ""
+
+# Spec template. The five-field kernel skeleton. Override the path in
+# team/user TOML to enforce a different shape (e.g. a hypothesis field
+# for research initiatives, or a mechanics field for games).
+spec_template = "assets/spec-template.md"
+
+# Canonical filename for the kernel artifact inside the spec folder.
+# Uppercase by convention to signal "the central source of truth."
+spec_filename = "SPEC.md"
+
+# Output path for spec folders. Lands directly under {output_folder},
+# matching the long-term Snap direction of grouping artifacts as siblings
+# under {output_folder}/<type>/ rather than nested inside planning vs
+# implementation folders.
+spec_output_path = "{output_folder}/specs"
+
+# Run-folder pattern inside spec_output_path. Resolved against the
+# input-derived slug at activation. Same slug = same folder, so a
+# second invocation updates the existing spec in place (capability
+# IDs preserved). Override to add {date} or other components if a
+# fresh dated history is preferred.
+run_folder_pattern = "spec-{slug}"
+
+# Functional story-breakdown template, rendered as stories-functional.md
+# alongside stories.yaml (1-1 by id). Override the path in team/user TOML
+# to change the user-story/AC voice or format.
+functional_stories_template = "assets/functional-stories-template.md"
+
+# Story-analyst subagent brief used by Story Breakdown. It holds the product-owner
+# principles (INVEST, full-stack vertical slices, AC depth, scenario inventory,
+# quality check). Override the path in team/user TOML to change the principles.
+story_analyst_instruction = "assets/story-analyst.md"
+
+# Epic-lens checklist: after distilling, mark each epic-shaped item found / inferred /
+# missing; missing items become Open Questions (interactive: one batched probe round first).
+epic_lens_instruction = "assets/epic-lens.md"
+
+# Epic view (optional, interactive, offered after Self-Validate and before Story Breakdown).
+# Rendered from .memlog.md; never a companion, never referenced from frontmatter.
+epic_view_template = "assets/epic-view-template.md"
+epic_view_filename = "epic.md"
+
+# Size signals for the split decision, used on every new input (a lake feature
+# or any other text). STARTING VALUES, to be calibrated after the first real
+# splits. Override in team/user TOML. Used to decide whether to split at all
+# and to cut a group that is too big. "Items" are FRs (lake) or R- items taken
+# from the input; "groups" are sub-features (lake) or the input's own groups.
+[workflow.split_signals]
+items_per_spec_min = 8            # about 8 to 15 items in one spec
+items_per_spec_max = 15
+groups_per_spec_min = 2           # about 2 to 4 groups in one spec
+groups_per_spec_max = 4
+layers_touched_max = 3            # layers: UI, API, DB, jobs, integration; more than this suggests a split
+input_over_budget = true          # a feature page or input over the `feature` profile budget suggests a split
+spec_must_fit_feature_profile = true  # a spec's token estimate must fit the `feature` profile with room for the spec
+many_specs = 6                    # a split above this many specs is called out as a large input before the table
+
+# Context scan, run on the Operation before distilling (see SKILL.md, Context scan).
+# Siblings are found from frontmatter only; only overlapping specs are read in full.
+[workflow.context_scan]
+sibling_read_cap = 5              # most sibling SPEC.md files read in full per run

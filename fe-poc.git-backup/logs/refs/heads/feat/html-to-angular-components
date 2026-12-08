@@ -1,0 +1,7 @@
+0000000000000000000000000000000000000000 b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793855083 +0530	branch: Created from HEAD
+b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 f87da8136db798ac4dcf5cb67299877a0846bbba Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793856229 +0530	commit: feat: app shell, PrimeNG UI kit, deal workflow state and Deal Calendar
+f87da8136db798ac4dcf5cb67299877a0846bbba f62860b06d50085818fae48a3af2d0160359c64d Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793857006 +0530	commit: feat: implement the 11 deal workflow step screens
+f62860b06d50085818fae48a3af2d0160359c64d 4fdea587f821dc79fef8246c11d57befaa0eda42 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793857722 +0530	commit: test: add Playwright visual regression baselines for the main screens
+4fdea587f821dc79fef8246c11d57befaa0eda42 70cd4c1019533e49d6a79981b358355d29ff86f7 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793859706 +0530	commit: refactor: replace PrimeNG with own UI components on Angular CDK
+70cd4c1019533e49d6a79981b358355d29ff86f7 a1f6e1adce6a0b3cba0586cd3720dce8e08b5b3a Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793859711 +0530	commit: chore: ignore Playwright output folders
+a1f6e1adce6a0b3cba0586cd3720dce8e08b5b3a 02668fd75f9b2a7ddc1dfbd131ef5da863ba4cc2 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793859759 +0530	commit: docs: drop the last PrimeNG mention from the README

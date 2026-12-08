@@ -1,0 +1,8 @@
+installation:
+  version: 3.4.1
+  installDate: '2026-12-08T07:24:51.976Z'
+  lastUpdated: '2026-12-08T07:24:51.976Z'
+snap-version: 3.4.1
+base-version: 6.12.0
+ides:
+  - claude-code

@@ -1,0 +1,12 @@
+# Team customization for snap-test-design -- committed.
+#
+# The full instructions live in the guideline file referenced by persistent_facts below
+#
+# Merge rules (SNAP): scalars override the default; arrays append to the default array.
+
+[workflow]
+
+persistent_facts = [
+  "file:{project-root}/docs/guidelines/context-lake-read.md",
+  "file:{project-root}/docs/guidelines/test-design-guideline.md",
+]

@@ -1,0 +1,8 @@
+0000000000000000000000000000000000000000 02668fd75f9b2a7ddc1dfbd131ef5da863ba4cc2 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793861908 +0530	branch: Created from HEAD
+02668fd75f9b2a7ddc1dfbd131ef5da863ba4cc2 9ba450430395f0db3f9d19f5ea74dc5b227af3b6 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793862019 +0530	commit: feat: cut the app down to the Deal Calendar and workflow step 1
+9ba450430395f0db3f9d19f5ea74dc5b227af3b6 ee2a70e459b7b01b207e6c04d90c98541c8201ef Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793862429 +0530	commit: refactor: remove code left unused by the step 1 cut-down
+ee2a70e459b7b01b207e6c04d90c98541c8201ef 44732bc060674cd9cd6378039eeba09b8218dff6 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793863689 +0530	commit: Remove Un-necessary Models and Services
+44732bc060674cd9cd6378039eeba09b8218dff6 b4ff925e09863fb9e3a039abfd93da3386642842 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793868961 +0530	commit: Refinde the Codebase
+b4ff925e09863fb9e3a039abfd93da3386642842 b9c78b0fd6f2fedee49ed93088f252e931dc76da Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793869388 +0530	commit: Refactor of the component To make it reusable
+b9c78b0fd6f2fedee49ed93088f252e931dc76da 84949ccd081ef7cea6d775964cb72ad3433f24c2 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793870533 +0530	commit: Badge Component refactor
+84949ccd081ef7cea6d775964cb72ad3433f24c2 471d4fb8427add72be76b2dac31ddc3c81f3e00c Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793872143 +0530	pull: Fast-forward

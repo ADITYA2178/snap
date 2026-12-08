@@ -1,0 +1,13 @@
+# Skills the tea module no longer ships under these names. `snap setup` offers to delete any still installed and
+# moves a renamed skill's `_snap/custom/` files to the new name. A retired name is never reused.
+renamed = [
+  { from = "snap-testarch-automate", to = "snap-test-automate" },
+  { from = "snap-testarch-evaluate", to = "snap-test-evaluate" },
+  { from = "snap-testarch-framework", to = "snap-test-framework" },
+  { from = "snap-testarch-nfr", to = "snap-test-nfr" },
+  { from = "snap-testarch-test-design", to = "snap-test-design" },
+  { from = "snap-testarch-test-review", to = "snap-test-review" },
+  { from = "snap-testarch-trace", to = "snap-test-trace" },
+  { from = "snap-teach-me-testing", to = "snap-test-teach-me-testing" },
+]
+removed = ["snap-testarch-atdd", "snap-testarch-ci"]

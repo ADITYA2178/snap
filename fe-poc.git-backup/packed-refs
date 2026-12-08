@@ -1,0 +1,5 @@
+# pack-refs with: peeled fully-peeled sorted 
+76137b2fc63b968234a2b224299405514e31bd02 refs/remotes/origin/chore/remove-unused-libraries
+a422fc9bdcc055442719500e487db2f1bdd2a889 refs/remotes/origin/feat/cafe-loyalty-ethers
+b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 refs/remotes/origin/main
+242e1b3d6b518574e10a27dd789de8887c487d84 refs/remotes/origin/web3js-poc-coffie-shop

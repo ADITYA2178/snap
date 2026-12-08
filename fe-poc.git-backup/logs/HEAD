@@ -1,0 +1,20 @@
+0000000000000000000000000000000000000000 b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 Aditya Jaiswal <aditya.jaiswal@IDXPUNMAC059L.local> 1793243667 +0530	clone: from gitlab.indexnine.com:idx9-internal/SP-SCO/fe-poc.git
+b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 a422fc9bdcc055442719500e487db2f1bdd2a889 Aditya Jaiswal <aditya.jaiswal@IDXPUNMAC059L.local> 1793244019 +0530	checkout: moving from main to feat/cafe-loyalty-ethers
+a422fc9bdcc055442719500e487db2f1bdd2a889 28d7aaa173a10d5005985934c0245b18ae478118 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793252190 +0530	commit: ENHANCE THE UI
+28d7aaa173a10d5005985934c0245b18ae478118 b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793340832 +0530	checkout: moving from feat/cafe-loyalty-ethers to main
+b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793855083 +0530	checkout: moving from main to feat/html-to-angular-components
+b7c8d532e06fdd0934357b61d2b23ca20fdbfb23 f87da8136db798ac4dcf5cb67299877a0846bbba Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793856229 +0530	commit: feat: app shell, PrimeNG UI kit, deal workflow state and Deal Calendar
+f87da8136db798ac4dcf5cb67299877a0846bbba f87da8136db798ac4dcf5cb67299877a0846bbba Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793856924 +0530	reset: moving to HEAD
+f87da8136db798ac4dcf5cb67299877a0846bbba f62860b06d50085818fae48a3af2d0160359c64d Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793857006 +0530	commit: feat: implement the 11 deal workflow step screens
+f62860b06d50085818fae48a3af2d0160359c64d 4fdea587f821dc79fef8246c11d57befaa0eda42 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793857722 +0530	commit: test: add Playwright visual regression baselines for the main screens
+4fdea587f821dc79fef8246c11d57befaa0eda42 70cd4c1019533e49d6a79981b358355d29ff86f7 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793859706 +0530	commit: refactor: replace PrimeNG with own UI components on Angular CDK
+70cd4c1019533e49d6a79981b358355d29ff86f7 a1f6e1adce6a0b3cba0586cd3720dce8e08b5b3a Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793859711 +0530	commit: chore: ignore Playwright output folders
+a1f6e1adce6a0b3cba0586cd3720dce8e08b5b3a 02668fd75f9b2a7ddc1dfbd131ef5da863ba4cc2 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793859759 +0530	commit: docs: drop the last PrimeNG mention from the README
+02668fd75f9b2a7ddc1dfbd131ef5da863ba4cc2 02668fd75f9b2a7ddc1dfbd131ef5da863ba4cc2 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793861908 +0530	checkout: moving from feat/html-to-angular-components to feat/listing-and-step1
+02668fd75f9b2a7ddc1dfbd131ef5da863ba4cc2 9ba450430395f0db3f9d19f5ea74dc5b227af3b6 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793862019 +0530	commit: feat: cut the app down to the Deal Calendar and workflow step 1
+9ba450430395f0db3f9d19f5ea74dc5b227af3b6 ee2a70e459b7b01b207e6c04d90c98541c8201ef Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793862429 +0530	commit: refactor: remove code left unused by the step 1 cut-down
+ee2a70e459b7b01b207e6c04d90c98541c8201ef 44732bc060674cd9cd6378039eeba09b8218dff6 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793863689 +0530	commit: Remove Un-necessary Models and Services
+44732bc060674cd9cd6378039eeba09b8218dff6 b4ff925e09863fb9e3a039abfd93da3386642842 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793868961 +0530	commit: Refinde the Codebase
+b4ff925e09863fb9e3a039abfd93da3386642842 b9c78b0fd6f2fedee49ed93088f252e931dc76da Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793869388 +0530	commit: Refactor of the component To make it reusable
+b9c78b0fd6f2fedee49ed93088f252e931dc76da 84949ccd081ef7cea6d775964cb72ad3433f24c2 Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793870533 +0530	commit: Badge Component refactor
+84949ccd081ef7cea6d775964cb72ad3433f24c2 471d4fb8427add72be76b2dac31ddc3c81f3e00c Aditya Jaiswal <aditya.jaiswal@indexnine.com> 1793872143 +0530	pull: Fast-forward

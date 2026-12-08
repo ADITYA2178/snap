@@ -1,0 +1,3 @@
+[skill]
+bmod = "snap-test-module"
+source = "github:bmad-code-org/bmad-method-test-architecture-enterprise/skills"

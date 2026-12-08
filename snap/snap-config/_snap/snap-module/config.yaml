@@ -1,0 +1,9 @@
+project_name: snap-config
+user_skill_level: intermediate
+planning_artifacts: '{project-root}/_snap-output/planning-artifacts'
+implementation_artifacts: '{project-root}/_snap-output/implementation-artifacts'
+project_knowledge: '{project-root}/docs'
+user_name: uan
+communication_language: English
+document_output_language: English
+output_folder: _snap-output

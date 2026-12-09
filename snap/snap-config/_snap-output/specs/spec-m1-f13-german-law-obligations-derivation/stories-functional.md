@@ -78,6 +78,8 @@ A rule engine, rule packs and other jurisdictions (withdrawn, D-038); changing o
 
 CC-1, CC-2, CC-4, CC-6, CC-7. PRD M1-F13 SF01, FR-062, BR-040, BR-041, D-038. Depends on the environment and seed setup of M1-F14.
 
+**Traceability:** SF M1-F13-SF01; FR FR-062; BR BR-040; Lake rules BR-147, BR-148, BR-149, BR-346, VAL-91.
+
 ## Story 2: Evaluate the profile into explained obligations
 
 **User Story**
@@ -134,6 +136,8 @@ The preview display, popups and Continue state (M1-F09, M1-F10); showing source 
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M1-F13 SF02, FR-063, FR-065, BR-033, AC02, AC03. Depends on story 1 and on M1-F09 (profile answers).
+
+**Traceability:** SF M1-F13-SF02; FR FR-063, FR-065; AC M1-F13-AC02, M1-F13-AC03; BR BR-033, BR-040; Lake rules BR-147, BR-148, BR-149, BR-218, BR-344, BR-345.
 
 ## Story 3: Persist the counts and recompute on each answer change
 
@@ -194,3 +198,5 @@ The preview display (M1-F09, M1-F10); the obligation detail list (M3).
 **References & Dependencies**
 
 CC-1, CC-3, CC-5 to CC-7. PRD M1-F13 SF03, FR-064, AC02. Depends on story 2 and on M1-F02 (the deal record).
+
+**Traceability:** SF M1-F13-SF03; FR FR-064; AC M1-F13-AC02; BR BR-033; Lake rules BR-218, BR-344.

@@ -75,6 +75,8 @@ The failure paths (stories 2 and 3); the status and counters (story 4).
 
 CC-1 to CC-5. PRD M3-F10 SF01, FR-448, AC01. Depends on M3-F09.
 
+**Traceability:** SF M3-F10-SF01; FR FR-11, FR-448; AC M3-F10-AC01; BR BR-217, BR-218; Lake rules BR-143, BR-227, BR-228, BR-229.
+
 ## Story 2: A failed cash leg moves no bonds
 
 **User Story**
@@ -126,6 +128,8 @@ The reason codes, notification and retry (M3-F11).
 **References & Dependencies**
 
 CC-3, CC-6. PRD M3-F10 SF01, AC03, FR-448. Depends on story 1.
+
+**Traceability:** SF M3-F10-SF01; FR FR-448; AC M3-F10-AC03; Lake rules BR-143.
 
 ## Story 3: A transfer to a wallet outside the registry reverts
 
@@ -182,6 +186,8 @@ Registering wallets (M2-F15).
 **References & Dependencies**
 
 CC-3, CC-4. PRD M3-F10 SF02, FR-449, FR-452, AC02. Depends on M2-F15.
+
+**Traceability:** SF M3-F10-SF02; FR FR-449, FR-452; AC M3-F10-AC02; Lake rules BR-142.
 
 ## Story 4: A trade becomes Settled on a finalized swap, and a repeat Settle is rejected
 
@@ -242,6 +248,8 @@ Failure reason codes, notification and retry (M3-F11); the audit trail (M3-F12).
 
 CC-4 to CC-6. PRD M3-F10 SF03, FR-450, FR-451, AC04. Depends on story 1.
 
+**Traceability:** SF M3-F10-SF03; FR FR-450, FR-451; AC M3-F10-AC04; Lake rules BR-168, ST-7, VAL-30.
+
 ## Story 5: Contract invariants and the settlement time are proven and recorded
 
 **User Story**
@@ -292,3 +300,5 @@ The wider audit trail and reconciliation (M3-F12, M3-F13).
 **References & Dependencies**
 
 CC-3, CC-4. PRD M3-F10 FR-453, DoD. Depends on stories 1 to 4; feeds M2-F17.
+
+**Traceability:** SF M3-F10-SF03; FR FR-453; Lake rules BR-146.

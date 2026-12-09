@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f03-termsheet-workspace-and-gating
-companions: []
+companions:
+  - ../../context/features/m1-f03-termsheet-workspace-auto-generated-values-step.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f03-termsheet-workspace-auto-generated-values-step
+refs: [M1-F03-SF01, M1-F03-SF02, M1-F03-SF03, M1-F03-SF04, M1-F03-SF05, M1-F03-SF06]
+covers: [FR-014, FR-015, FR-016, FR-017, FR-018, FR-019, FR-020, FR-021]
+acceptance: [M1-F03-AC01, M1-F03-AC02, M1-F03-AC03, M1-F03-AC04, M1-F03-AC05, M1-F03-AC06]
+planner_rules: [BR-008, BR-009, BR-010, BR-011]
 epic: FIBB-99166
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99166
 order: 3
 depends_on_specs:
   - spec-m1-f02-open-and-create-deal
-rules_touched: []
+rules_touched: [BR-160, BR-305, BR-306, BR-307, BR-308, BR-309, VAL-78, VAL-79, VAL-80, VAL-81, ST-24, ST-25, ST-26]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

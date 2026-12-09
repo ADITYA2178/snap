@@ -75,6 +75,8 @@ Authoring obligations (M3-F03, withdrawn); the Review tiles (M3-F01).
 
 CC-1, CC-2, CC-5, CC-7. PRD M3-F02 SF01, FR-405, FR-411, AC04. Depends on M1-F13, M1-F10.
 
+**Traceability:** SF M3-F02-SF01; FR FR-405, FR-411; AC M3-F02-AC04; BR BR-201, BR-202.
+
 ## Story 2: An obligation is marked complete only while its step is Complete
 
 **User Story**
@@ -138,6 +140,8 @@ The deploy gate itself (M2-F13).
 
 CC-1, CC-2, CC-4, CC-7. PRD M3-F02 SF02, FR-406, BR-202, AC05. Depends on M1-F13, M2-F12.
 
+**Traceability:** SF M3-F02-SF02; FR FR-406; AC M3-F02-AC05; BR BR-202; Lake rules BR-148, BR-367, ST-43, ST-45.
+
 ## Story 3: An override with commentary and evidence is accepted and recorded
 
 **User Story**
@@ -194,6 +198,8 @@ The refusals (story 4); the audit (story 5); the register (story 6).
 **References & Dependencies**
 
 CC-1 to CC-3, CC-6, CC-7. PRD M3-F02 SF03, FR-407, FR-409, AC01, AC02. Depends on M1-F13.
+
+**Traceability:** SF M3-F02-SF03; FR FR-407, FR-409, FR-410; AC M3-F02-AC01, M3-F02-AC02; BR BR-201, BR-202, BR-204; Lake rules BR-148, BR-366, BR-369, VAL-112, VAL-113, VAL-114, VAL-115, ST-44.
 
 ## Story 4: An incomplete or invalid override is refused with a specific reason
 
@@ -259,6 +265,8 @@ The audit of the attempt (story 5).
 
 CC-1, CC-3, CC-5, CC-7. PRD M3-F02 SF04, FR-407, FR-410, AC01, AC02. Depends on story 3.
 
+**Traceability:** SF M3-F02-SF04; FR FR-407, FR-408, FR-410; AC M3-F02-AC01, M3-F02-AC02; BR BR-201; Lake rules VAL-112, VAL-113, VAL-114, VAL-115.
+
 ## Story 5: Every override attempt is audited
 
 **User Story**
@@ -314,6 +322,8 @@ The audit trail view (M3-F12).
 **References & Dependencies**
 
 CC-1, CC-4, CC-7. PRD M3-F02 FR-408, BR-203, AC02. Depends on story 3.
+
+**Traceability:** SF M3-F02-SF03, M3-F02-SF04; FR FR-408; AC M3-F02-AC02; BR BR-201, BR-203; Lake rules BR-365.
 
 ## Story 6: The register shows accepted overrides, which are final
 
@@ -378,3 +388,5 @@ The Review step display (M3-F01).
 **References & Dependencies**
 
 CC-1, CC-5 to CC-7. PRD M3-F02 SF05, FR-409, AC03. Depends on story 3.
+
+**Traceability:** SF M3-F02-SF05; FR FR-409; AC M3-F02-AC03; BR BR-201; Lake rules BR-368, BR-369, BR-370.

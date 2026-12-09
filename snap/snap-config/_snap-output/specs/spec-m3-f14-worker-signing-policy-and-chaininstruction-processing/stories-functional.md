@@ -76,6 +76,8 @@ The instruction types themselves (CC-6).
 
 CC-1, CC-2, CC-4. PRD M3-F15 SF01, FR-321, FR-322, AC01. Depends on M1-F14.
 
+**Traceability:** SF M3-F15-SF01; FR FR-17, FR-321, FR-322; AC M3-F15-AC01; BR BR-140; Lake rules BR-154, BR-396, BR-402, VAL-130.
+
 ## Story 2: No key leaves KMS, only the worker role can sign, and no key material is logged
 
 **User Story**
@@ -130,6 +132,8 @@ Production key setup and key rotation.
 **References & Dependencies**
 
 CC-1, CC-2, CC-4. PRD M3-F15 FR-323, S-03, S-12. Depends on M1-F14.
+
+**Traceability:** SF M3-F15-SF01; FR FR-323; BR BR-140; Lake rules BR-154, BR-397, BR-429.
 
 ## Story 3: A ChainInstruction follows the lifecycle to Confirmed, retrying a send error at most 3 times
 
@@ -190,6 +194,8 @@ The operator re-send (CC-3); failure codes of M3-F11.
 
 CC-1, CC-3, CC-5. PRD M3-F15 SF02, FR-324, FR-325, BR-142, AC02. Depends on story 1.
 
+**Traceability:** SF M3-F15-SF02; FR FR-324, FR-325, FR-326; AC M3-F15-AC02; BR BR-142; Lake rules BR-156, BR-167, BR-398, BR-400, BR-403, ST-53, ST-54, ST-55, ST-56, ST-57, ST-58.
+
 ## Story 4: A retry never creates a second transaction, and the change, instruction and audit row commit together
 
 **User Story**
@@ -244,6 +250,8 @@ A replacement transaction with a reused nonce, unless the build adds one.
 **References & Dependencies**
 
 CC-1, CC-3. PRD M3-F15 SF03, FR-327, FR-328. Depends on story 3, M3-F12.
+
+**Traceability:** SF M3-F15-SF03; FR FR-327, FR-328; AC M3-F15-AC02; Lake rules BR-155, BR-156, BR-401, VAL-131.
 
 ## Story 5: One sender per key, correct nonces, and Confirmed only after finalized blocks
 
@@ -300,6 +308,8 @@ Reconciliation (M3-F13).
 
 CC-1, CC-5. PRD M3-F15 SF04, FR-329. Depends on story 3.
 
+**Traceability:** SF M3-F15-SF04; FR FR-329; AC M3-F15-AC02; Lake rules BR-399, BR-400.
+
 ## Story 6: A long-running action returns 202 with an operation id, and the runbooks are written
 
 **User Story**
@@ -354,3 +364,5 @@ A new screen; the operator re-send.
 **References & Dependencies**
 
 CC-1, CC-5, CC-6. PRD M3-F15 BR-141, DoD. Depends on story 3.
+
+**Traceability:** BR BR-141; Lake rules BR-404.

@@ -1,8 +1,14 @@
 ---
 id: SPEC-m3-f11-hash-chained-audit-trail
-companions: []
+companions:
+  - ../../context/features/m3-f12-hash-chained-audit-trail.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f12-hash-chained-audit-trail
+refs: [M3-F12-SF01, M3-F12-SF02, M3-F12-SF03, M3-F12-SF04]
+covers: [FR-12, FR-460, FR-461, FR-462, FR-463, FR-464]
+acceptance: [M3-F12-AC01, M3-F12-AC02]
+planner_rules: []
 epic: FIBB-99255
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99255
 order: 41
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m3-f10-settlement-failure-handling-and-retry
   - spec-m1-f11-sign-in-and-session-audit
   - spec-m1-f12-workflow-navigation-header-and-draft-resume
-rules_touched: []
+rules_touched: [BR-153, BR-154, BR-155, BR-267, BR-268, BR-269, ST-10, VAL-55, VAL-56, VAL-57]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

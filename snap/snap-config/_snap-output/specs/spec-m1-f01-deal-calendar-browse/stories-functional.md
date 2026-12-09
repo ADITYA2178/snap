@@ -72,6 +72,8 @@ Search, Status and Governing Law controls, sorting, pagination, no-match and emp
 
 CC-1, CC-2, CC-4. PRD M1-F01 SF01, FR-001, BR-001, BR-002, BR-005, AC01 (TS-013). Landing shows six columns and the empty state seven headers, as written in the workbook (D-007). Layout per UI deck of 18-Nov where it does not differ from the workbook (D-005). Opening a deal and creating a new one is M1-F02. Dependencies: none.
 
+**Traceability:** SF M1-F01-SF01; FR FR-001; AC M1-F01-AC01; BR BR-001, BR-002, BR-005; Lake rules BR-152, BR-250, BR-251, BR-254, VAL-45.
+
 ## Story 2: Search deals by text
 
 **User Story**
@@ -126,6 +128,8 @@ What the Clear filters link does when pressed and the no-match message (story 4)
 **References & Dependencies**
 
 CC-1, CC-2, CC-3. PRD SF02, FR-002, FR-003, BR-003, AC02, AC03 (TS-014..016). Depends on story 1.
+
+**Traceability:** SF M1-F01-SF02; FR FR-002, FR-003; AC M1-F01-AC02, M1-F01-AC03; BR BR-003, BR-004; Lake rules BR-252, BR-253, VAL-45.
 
 ## Story 3: Filter by Status and see Governing Law fixed
 
@@ -183,6 +187,8 @@ Other Governing Law values and Germany-only venue changes (CR-05, D-009); Clear 
 
 CC-1, CC-2, CC-3, CC-4. PRD SF03, SF04, FR-004, FR-005, AC04, AC05 (TS-017..020). Depends on story 1.
 
+**Traceability:** SF M1-F01-SF03, M1-F01-SF04; FR FR-004, FR-005; AC M1-F01-AC04, M1-F01-AC05; BR BR-004; Lake rules BR-253, VAL-44, VAL-46.
+
 ## Story 4: Recover from filters: Clear filters and no-match state
 
 **User Story**
@@ -237,6 +243,8 @@ Empty calendar (story 8); pagination controls beyond returning to page 1.
 
 CC-1, CC-2, CC-3. PRD SF05, SF06, FR-006, FR-007, AC06, AC07 (TS-021, TS-022). Depends on stories 2 and 3.
 
+**Traceability:** SF M1-F01-SF05, M1-F01-SF06; FR FR-006, FR-007; AC M1-F01-AC06, M1-F01-AC07; BR BR-004; Lake rules BR-253, VAL-45.
+
 ## Story 5: Sort the list by column
 
 **User Story**
@@ -290,6 +298,8 @@ Multi-column sort; sort across pages (story 7).
 **References & Dependencies**
 
 CC-1, CC-3, CC-4. PRD SF07, FR-008, BR-002, AC08 (TS-023..025). Depends on story 1.
+
+**Traceability:** SF M1-F01-SF07; FR FR-008; AC M1-F01-AC08; BR BR-002, BR-004; Lake rules BR-251, BR-253, BR-254.
 
 ## Story 6: Page through the deal list
 
@@ -350,6 +360,8 @@ Interaction of paging with search, filter, sort and open/close (story 7).
 
 CC-1, CC-2, CC-3. PRD SF08, FR-009, AC10 (TS-033..041, part). Depends on story 1.
 
+**Traceability:** SF M1-F01-SF08; FR FR-009; AC M1-F01-AC10; Lake rules VAL-45, VAL-47.
+
 ## Story 7: Keep paging consistent with search, filter, sort and open/close
 
 **User Story**
@@ -392,6 +404,8 @@ Opening and creating a deal (M1-F02).
 **References & Dependencies**
 
 CC-1, CC-2, CC-3. PRD FR-009, AC10 (TS-033..041, part). Depends on stories 2, 3, 5, 6. Scenario 3 is only testable once M1-F02 opening is built; M1-F02 owns open/close behaviour, this story owns the retained page.
+
+**Traceability:** SF M1-F01-SF08; FR FR-009; AC M1-F01-AC10; BR BR-004; Lake rules BR-253, VAL-45.
 
 ## Story 8: Empty calendar state
 
@@ -440,3 +454,5 @@ What Create New Deal does (M1-F02).
 **References & Dependencies**
 
 CC-1, CC-2. PRD SF09, FR-010, BR-005, AC09 (TS-029..032). Seven headers in the empty state versus six columns on landing is as written in the workbook (D-007). Depends on story 1; scenario 3 needs stories 2, 3, 5.
+
+**Traceability:** SF M1-F01-SF09; FR FR-010; AC M1-F01-AC09; BR BR-005; Lake rules BR-254, VAL-45.

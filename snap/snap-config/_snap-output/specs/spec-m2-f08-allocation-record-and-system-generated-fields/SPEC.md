@@ -1,15 +1,21 @@
 ---
 id: SPEC-m2-f08-allocation-record-and-system-generated-fields
-companions: []
+companions:
+  - ../../context/features/m2-f08-allocation-record-system-generated-fields.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f08-allocation-record-system-generated-fields
+refs: [M2-F08-SF01, M2-F08-SF02, M2-F08-SF03, M2-F08-SF04]
+covers: [FR-272, FR-273, FR-274, FR-275, FR-276, FR-277]
+acceptance: [M2-F08-AC01, M2-F08-AC02, M2-F08-AC03, M2-F08-AC04, M2-F08-AC05, M2-F08-AC06]
+planner_rules: [BR-120, BR-121]
 epic: FIBB-99208
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99208
 order: 22
 depends_on_specs:
   - spec-m1-f03-termsheet-workspace-and-gating
   - spec-m2-f07-transfer-notes-compliance-controls-and-step-completion
-rules_touched: []
+rules_touched: [BR-188, BR-189, BR-190, BR-191, VAL-6, VAL-7, VAL-8, VAL-9]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

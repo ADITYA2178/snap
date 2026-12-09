@@ -84,6 +84,8 @@ The deploy-time reconciliation gate (M2-F13); the rows (stories 2 and 3); the st
 
 CC-1 to CC-7. PRD M2-F09 SF01, FR-278, FR-279, BR-122, AC01, AC02 (TS-090, TS-091). Depends on M2-F08 (the step).
 
+**Traceability:** SF M2-F09-SF01; FR FR-278, FR-279; AC M2-F09-AC01, M2-F09-AC02; BR BR-122; Lake rules BR-160, BR-416, VAL-140, ST-63, ST-64.
+
 ## Story 2: Allocation rows table: empty state, add and remove
 
 **User Story**
@@ -150,6 +152,8 @@ Row validation (story 3); file upload (M2-F10); the Load Test Data button (M2-F0
 **References & Dependencies**
 
 CC-1 to CC-3, CC-6, CC-7. PRD M2-F09 SF02, FR-280, FR-281, AC03 (TS-092). Depends on M2-F08.
+
+**Traceability:** SF M2-F09-SF02; FR FR-280, FR-281; AC M2-F09-AC03; Lake rules BR-419, ST-67, ST-68.
 
 ## Story 3: Row validation messages
 
@@ -227,6 +231,8 @@ The whole-unit, checksum and formula-injection checks (not baselined); uniquenes
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M2-F09 SF03, FR-282..284, BR-123, AC04 (TS-093). Depends on story 2.
 
+**Traceability:** SF M2-F09-SF03; FR FR-282, FR-283, FR-284; AC M2-F09-AC04; BR BR-123; Lake rules BR-160, BR-417, VAL-141, VAL-142, VAL-143, VAL-144, VAL-145.
+
 ## Story 4: Continue gating with the stated reason
 
 **User Story**
@@ -298,6 +304,8 @@ The deploy-time reconciliation gate (M2-F13); the rows and messages (stories 2 a
 
 CC-1 to CC-3, CC-6, CC-7. PRD M2-F09 SF04, FR-285, FR-286, BR-124 as amended, AC05 (TS-095). Depends on stories 1 to 3.
 
+**Traceability:** SF M2-F09-SF04; FR FR-284, FR-285, FR-286; AC M2-F09-AC05; BR BR-124; Lake rules BR-418, VAL-146, ST-65, ST-66.
+
 ## Story 5: Persist the rows with the allocation record
 
 **User Story**
@@ -355,3 +363,5 @@ Draft handling for a file upload and versioned uploads (M2-F10); the record fiel
 **References & Dependencies**
 
 CC-1, CC-2, CC-6, CC-7. PRD M2-F09 Data note (rows persisted with the allocation record). Depends on stories 1 to 3 and on M1-F12 (auto-save).
+
+**Traceability:** Lake rules BR-420, BR-421, BR-430.

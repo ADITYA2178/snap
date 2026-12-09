@@ -1,13 +1,19 @@
 ---
 id: SPEC-m1-f14-environments-cicd-and-key-vault-baseline
-companions: []
+companions:
+  - ../../context/features/m1-f14-environments-ci-cd-key-vault-baseline.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f14-environments-ci-cd-key-vault-baseline
+refs: [M1-F14-SF01, M1-F14-SF02, M1-F14-SF03, M1-F14-SF04, M1-F14-SF05]
+covers: [FR-066, FR-067, FR-068, FR-069, FR-070, FR-071]
+acceptance: [M1-F14-AC01, M1-F14-AC02, M1-F14-AC03, M1-F14-AC04, M1-F14-AC05]
+planner_rules: [BR-042, BR-043, BR-044]
 epic: FIBB-99155
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99155
 order: 14
 depends_on_specs: []
-rules_touched: []
+rules_touched: [BR-270, BR-271, BR-272, BR-273, BR-274, VAL-58, VAL-59, VAL-60]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

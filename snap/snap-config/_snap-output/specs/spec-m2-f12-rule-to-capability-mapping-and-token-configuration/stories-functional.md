@@ -77,6 +77,8 @@ Rejection and unmapped obligations (story 2); the manifest (story 3).
 
 CC-1 to CC-4, CC-6, CC-7. PRD M2-F12 SF01, FR-299, FR-300, BR-129, AC01. Depends on M1-F13, M2-F07.
 
+**Traceability:** SF M2-F12-SF01; FR FR-299, FR-300; AC M2-F12-AC01; BR BR-129; Lake rules BR-173, BR-175, BR-176.
+
 ## Story 2: Values outside the five capabilities are rejected and unmapped obligations are listed
 
 **User Story**
@@ -129,6 +131,8 @@ The override action (M3).
 **References & Dependencies**
 
 CC-1, CC-2, CC-5 to CC-7. PRD M2-F12 SF01, FR-300, BR-129, BR-130, AC01. Depends on M1-F13.
+
+**Traceability:** SF M2-F12-SF01; FR FR-300; AC M2-F12-AC01; BR BR-129, BR-130; Lake rules BR-173, BR-174, VAL-1.
 
 ## Story 3: One capability manifest per deal is assembled and replaced on change
 
@@ -189,6 +193,8 @@ The package (story 4); the deploy gate (M2-F13).
 
 CC-1 to CC-4, CC-7. PRD M2-F12 SF02, FR-301, FR-302, BR-131, AC01. Depends on M1-F13, M2-F07.
 
+**Traceability:** SF M2-F12-SF02; FR FR-301, FR-302; AC M2-F12-AC01; BR BR-131; Lake rules BR-175.
+
 ## Story 4: The contract package is generated from pre-reviewed modules only and nothing is deployed
 
 **User Story**
@@ -240,3 +246,5 @@ Slither and static analysis (M3); the Code Preview (M3); deployment (M2-F14).
 **References & Dependencies**
 
 CC-1, CC-2, CC-5 to CC-7. PRD M2-F12 SF03, FR-303, FR-304, BR-130, AC02. Depends on story 3.
+
+**Traceability:** SF M2-F12-SF03; FR FR-302, FR-303, FR-304; AC M2-F12-AC02; BR BR-130; Lake rules BR-174.

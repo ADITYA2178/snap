@@ -77,6 +77,8 @@ The mark-complete action and the Obligations screen (M3).
 
 CC-1 to CC-3, CC-6, CC-7. PRD M2-F13 SF01, FR-305, BR-133, AC01. Depends on M1-F13.
 
+**Traceability:** SF M2-F13-SF01; FR FR-305; AC M2-F13-AC01; BR BR-133; Lake rules BR-259, BR-260.
+
 ## Story 2: Deployment is blocked until the saved allocation reconciles
 
 **User Story**
@@ -132,6 +134,8 @@ Editing and validating the rows (M2-F09).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-6, CC-7. PRD M2-F13 SF02, FR-306, BR-133, AC02. Depends on M2-F09.
+
+**Traceability:** SF M2-F13-SF02; FR FR-306; AC M2-F13-AC02; BR BR-133; Lake rules BR-259, VAL-51, VAL-52.
 
 ## Story 3: The gate is evaluated on the server and names every failed check
 
@@ -191,6 +195,8 @@ The reason display and wording (M3); the deployment (M2-F14).
 
 CC-1, CC-2, CC-5 to CC-7. PRD M2-F13 SF03, FR-307 in part, BR-132, AC01, AC02. Depends on stories 1 and 2.
 
+**Traceability:** SF M2-F13-SF03; FR FR-307; AC M2-F13-AC01, M2-F13-AC02; BR BR-132; Lake rules BR-258, BR-259.
+
 ## Story 4: A blocked attempt is audited and an unauthenticated call is refused
 
 **User Story**
@@ -241,3 +247,5 @@ The audit of an allowed attempt (M2-F14).
 **References & Dependencies**
 
 CC-1, CC-2, CC-5 to CC-7. PRD M2-F13 FR-308, AC01. Depends on story 3.
+
+**Traceability:** SF M2-F13-SF03; FR FR-308; AC M2-F13-AC01; Lake rules BR-261.

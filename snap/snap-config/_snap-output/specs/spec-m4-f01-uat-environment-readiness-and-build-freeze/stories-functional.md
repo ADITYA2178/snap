@@ -81,6 +81,8 @@ Executing the UAT scripts (M4-F02).
 
 CC-1, CC-5. PRD M4-F01 SF01, FR-600, AC01. Depends on M1-F14.
 
+**Traceability:** SF M4-F01-SF01; FR FR-600; AC M4-F01-AC01; Lake rules BR-262, VAL-53.
+
 ## Story 2: UAT is seeded with synthetic data and the demo deal data, and the base wallets are funded
 
 **User Story**
@@ -137,6 +139,8 @@ Building the demo deal logic itself.
 
 CC-2, CC-5. PRD M4-F01 SF02, FR-601. Depends on M3-F08.
 
+**Traceability:** SF M4-F01-SF02; FR FR-601; Lake rules BR-263.
+
 ## Story 3: Tester accounts exist in Okta and the entry check confirms each tester can sign in
 
 **User Story**
@@ -191,6 +195,8 @@ Creating the accounts (done by S&P's Okta administrator).
 **References & Dependencies**
 
 CC-2. PRD M4-F01 SF02. Depends on M2-F01.
+
+**Traceability:** SF M4-F01-SF02.
 
 ## Story 4: The reset runbook returns the environment to the seeded state with new wallets
 
@@ -248,6 +254,8 @@ Resetting on-chain state.
 
 CC-4, CC-5. PRD M4-F01 SF03, FR-602, AC02. Depends on story 2.
 
+**Traceability:** SF M4-F01-SF03; FR FR-602; AC M4-F01-AC02; Lake rules BR-264.
+
 ## Story 5: The change freeze blocks promotion during sign-off, and every lift is recorded
 
 **User Story**
@@ -303,3 +311,5 @@ Deciding which changes are approved.
 **References & Dependencies**
 
 CC-1, CC-3, CC-4. PRD M4-F01 FR-603, BR-300. Depends on story 1.
+
+**Traceability:** SF M4-F01-SF03; FR FR-603; BR BR-300; Lake rules BR-265, BR-266, VAL-54, ST-9.

@@ -74,6 +74,8 @@ The approvals (story 3); the swap (M3-F10).
 
 CC-1, CC-4, CC-7. PRD M3-F09 SF01, FR-441. Depends on M3-F07, M3-F08.
 
+**Traceability:** SF M3-F09-SF01, M3-F09-SF05; FR FR-14, FR-441; AC M3-F09-AC04; BR BR-216; Lake rules BR-339, BR-340, BR-342, VAL-90.
+
 ## Story 2: Step 12 shows each trade's details and approval status
 
 **User Story**
@@ -129,6 +131,8 @@ The Approve action (story 3); the detection (story 4).
 **References & Dependencies**
 
 CC-1, CC-4, CC-5, CC-7. PRD M3-F09 SF01. Depends on story 1.
+
+**Traceability:** SF M3-F09-SF01; FR FR-441; Lake rules ST-32.
 
 ## Story 3: B&D approves delivery trade by trade
 
@@ -187,6 +191,8 @@ The initiation (story 6).
 
 CC-1, CC-5, CC-7. PRD M3-F09 SF03, FR-444, AC03. Depends on story 2.
 
+**Traceability:** SF M3-F09-SF03; FR FR-444; AC M3-F09-AC03; Lake rules ST-32, VAL-89.
+
 ## Story 4: The investor's cash approval is guided and detected from the chain
 
 **User Story**
@@ -243,6 +249,8 @@ The funds check (story 5).
 
 CC-1 to CC-4, CC-7. PRD M3-F09 SF04, BR-215, BR-216. Depends on story 2.
 
+**Traceability:** SF M3-F09-SF04; BR BR-215, BR-216; Lake rules BR-338, BR-343.
+
 ## Story 5: The funds check refuses a trade the investor cannot pay for
 
 **User Story**
@@ -298,6 +306,8 @@ The failure reason codes and notification (M3-F11).
 **References & Dependencies**
 
 CC-1, CC-4, CC-5, CC-7. PRD M3-F09 SF02, FR-442, AC01. Depends on M3-F08.
+
+**Traceability:** SF M3-F09-SF02; FR FR-442; AC M3-F09-AC01; Lake rules BR-340, VAL-88.
 
 ## Story 6: Step 13 shows the counters and grid and initiates the trades that are ready
 
@@ -362,6 +372,8 @@ The swap and the Settled transition (M3-F10).
 
 CC-1 to CC-5, CC-7. PRD M3-F09 SF03, SF04, FR-443, FR-444, FR-447, AC03. Depends on stories 3 to 5.
 
+**Traceability:** SF M3-F09-SF03, M3-F09-SF04; FR FR-18, FR-443, FR-444, FR-447; AC M3-F09-AC03; BR BR-215; Lake rules BR-338, BR-340, BR-343, ST-33, VAL-88, VAL-89.
+
 ## Story 7: An initiated trade waits for the investor's acceptance and times out after 3 days
 
 **User Story**
@@ -424,3 +436,5 @@ The swap (M3-F10); the retry (M3-F11).
 **References & Dependencies**
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M3-F09 SF04, FR-445, AC02. Depends on story 6.
+
+**Traceability:** SF M3-F09-SF04; FR FR-445; AC M3-F09-AC02; Lake rules BR-341, BR-343, ST-34.

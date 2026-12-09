@@ -1,15 +1,21 @@
 ---
 id: SPEC-m2-f01-okta-sign-in-redirect-and-sso-session
-companions: []
+companions:
+  - ../../context/features/m2-f01-okta-sign-in-redirect-sso-session-establishment.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f01-okta-sign-in-redirect-sso-session-establishment
+refs: [M2-F01-SF01, M2-F01-SF02, M2-F01-SF03, M2-F01-SF04, M2-F01-SF05]
+covers: [FR-200, FR-201, FR-202, FR-203, FR-204, FR-205, FR-206, FR-207, FR-208, FR-209, FR-210, FR-211, FR-212, FR-213, FR-214, FR-215, FR-216, FR-217]
+acceptance: [M2-F01-AC01, M2-F01-AC02, M2-F01-AC03, M2-F01-AC04, M2-F01-AC05, M2-F01-AC06]
+planner_rules: [BR-100, BR-101, BR-102, BR-103]
 epic: FIBB-99157
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99157
 order: 15
 depends_on_specs:
   - spec-m1-f11-sign-in-and-session-audit
   - spec-m1-f01-deal-calendar-browse
-rules_touched: []
+rules_touched: [BR-150, BR-151, BR-152, BR-356, BR-357, BR-358, BR-359, BR-360, BR-361, ST-38, ST-39, VAL-106, VAL-107, VAL-108, VAL-109]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

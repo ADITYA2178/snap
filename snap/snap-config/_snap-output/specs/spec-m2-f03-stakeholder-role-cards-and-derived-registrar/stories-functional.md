@@ -83,6 +83,8 @@ Validation of the Issuer values (M2-F04); the other six cards (stories 2 to 4); 
 
 CC-1, CC-2, CC-5 to CC-7. PRD M2-F03 SF01, FR-233, FR-234, BR-107, AC01 (TS-037, TS-038). Depends on M1-F03 (Termsheet values) and M2-F01 (sign-in).
 
+**Traceability:** SF M2-F03-SF01; FR FR-233, FR-234; AC M2-F03-AC01; BR BR-100, BR-107; Lake rules BR-234.
+
 ## Story 2: Wallet banner, counter and the seven role cards
 
 **User Story**
@@ -142,6 +144,8 @@ Field validation (M2-F04); uniqueness and progression (M2-F05); hiding cards by 
 
 CC-1 to CC-4, CC-6, CC-7. PRD M2-F03 SF02, FR-235, FR-236, BR-106, AC02 (TS-039, TS-040). Depends on story 1.
 
+**Traceability:** SF M2-F03-SF02; FR FR-235, FR-236; AC M2-F03-AC02; BR BR-106; Lake rules BR-233.
+
 ## Story 3: Mandatory fields, empty initial state and disabled Continue
 
 **User Story**
@@ -197,6 +201,8 @@ The format validation of the fields (M2-F04); enabling Continue and the counter 
 **References & Dependencies**
 
 CC-1, CC-2, CC-6, CC-7. PRD M2-F03 SF02, FR-237, AC02 (TS-039, TS-040). Depends on story 2.
+
+**Traceability:** SF M2-F03-SF02; FR FR-237; AC M2-F03-AC02; Lake rules VAL-34.
 
 ## Story 4: Derived registrar card and the incomplete-registrar block
 
@@ -260,3 +266,5 @@ The Register Type options (M1-F09); the format validation of the registrar field
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M2-F03 SF03, FR-238..240, BR-108, AC03 (TS-041..043). Depends on stories 2 and 3 and on M1-F09 (Register Type).
+
+**Traceability:** SF M2-F03-SF03; FR FR-238, FR-239, FR-240; AC M2-F03-AC03; BR BR-108; Lake rules BR-233, BR-235, VAL-35.

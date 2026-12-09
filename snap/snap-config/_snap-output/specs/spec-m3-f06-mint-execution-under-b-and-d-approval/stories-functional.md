@@ -75,6 +75,8 @@ The final nature of the approval (story 2).
 
 CC-1, CC-5, CC-7. PRD M3-F07 SF01, FR-432, AC01. Depends on M3-F06.
 
+**Traceability:** SF M3-F07-SF01; FR FR-432; AC M3-F07-AC01; Lake rules BR-422, BR-426, VAL-147, ST-70.
+
 ## Story 2: The server refuses a mint without approval and an approval is final
 
 **User Story**
@@ -137,6 +139,8 @@ The mint itself (story 3).
 
 CC-1, CC-7. PRD M3-F07 SF01, FR-432, AC01. Depends on story 1.
 
+**Traceability:** SF M3-F07-SF01; FR FR-432; AC M3-F07-AC01; Lake rules BR-422, BR-425.
+
 ## Story 3: The mint returns 202, shows progress and mints the full supply to the B&D wallet only
 
 **User Story**
@@ -194,6 +198,8 @@ Failures and retry (story 5); the on-chain rules (story 6).
 
 CC-1 to CC-3, CC-5, CC-7. PRD M3-F07 SF02, FR-433, FR-434, AC01. Depends on M3-F06, M3-F15.
 
+**Traceability:** SF M3-F07-SF02; FR FR-433, FR-434; AC M3-F07-AC01; BR BR-211, BR-212; Lake rules BR-422, BR-423, BR-424, ST-71.
+
 ## Story 4: A double submission gives one mint and a confirmed mint cannot be repeated
 
 **User Story**
@@ -245,6 +251,8 @@ Failures and retry (story 5).
 **References & Dependencies**
 
 CC-2, CC-4, CC-7. PRD M3-F07 SF02, FR-435, BR-212, AC02. Depends on story 3.
+
+**Traceability:** SF M3-F07-SF02; FR FR-435; AC M3-F07-AC02; BR BR-212; Lake rules BR-424, BR-427.
 
 ## Story 5: A failed mint shows failed and can be retried manually
 
@@ -309,6 +317,8 @@ The retry mechanics and alerts (M3-F15).
 
 CC-1, CC-3, CC-4, CC-6, CC-7. PRD M3-F07 SF02, FR-435, AC02. Depends on story 3, M3-F15.
 
+**Traceability:** SF M3-F07-SF02; FR FR-435; AC M3-F07-AC02; Lake rules BR-428, ST-72, ST-73.
+
 ## Story 6: Only the token agent can mint and not above the cap
 
 **User Story**
@@ -365,6 +375,8 @@ The signing policy itself (M3-F15).
 
 CC-2, CC-5, CC-6, CC-7. PRD M3-F07 SF02, FR-436, BR-211, AC03, AC04. Depends on M2-F14, M3-F06.
 
+**Traceability:** SF M3-F07-SF02; FR FR-436; AC M3-F07-AC03, M3-F07-AC04; BR BR-211; Lake rules BR-423, VAL-148, VAL-149, VAL-150.
+
 ## Story 7: The mint is indexed and the result is shown
 
 **User Story**
@@ -420,3 +432,5 @@ The reconciliation of chain and orchestrator records (M3-F13).
 **References & Dependencies**
 
 CC-3, CC-7. PRD M3-F07 SF03, FR-437, AC01. Depends on story 3, M3-F15.
+
+**Traceability:** SF M3-F07-SF03; FR FR-437; AC M3-F07-AC01; Lake rules ST-71.

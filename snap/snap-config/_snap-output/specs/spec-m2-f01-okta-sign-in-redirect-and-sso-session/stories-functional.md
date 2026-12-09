@@ -78,6 +78,8 @@ The password and Okta Verify steps (M2-F02); the demo-credential screen and fall
 
 CC-1 to CC-7. PRD M2-F01 SF01, FR-200..203, BR-102, AC01 (TS-001..004). Depends on M1-F11 (replaced by this flow).
 
+**Traceability:** SF M2-F01-SF01; FR FR-200, FR-201, FR-202, FR-203; AC M2-F01-AC01; BR BR-102; Lake rules BR-152, BR-357, BR-358, VAL-106.
+
 ## Story 2: Submit the username and reject an unprovisioned one
 
 **User Story**
@@ -131,6 +133,8 @@ Creating or provisioning Okta users; the SSO hand-off (story 3).
 **References & Dependencies**
 
 CC-1 to CC-4, CC-6, CC-7. PRD M2-F01 SF02, FR-204, FR-205, AC02 (TS-005, TS-006). Depends on story 1.
+
+**Traceability:** SF M2-F01-SF02; FR FR-204, FR-205; AC M2-F01-AC02; Lake rules BR-361, VAL-107.
 
 ## Story 3: SSO hand-off and identity verification
 
@@ -204,6 +208,8 @@ The password and Okta Verify steps (M2-F02); the return to the application (stor
 
 CC-3 to CC-7. PRD M2-F01 SF03, FR-206..211, BR-103, AC03, AC04 (TS-007..012). Depends on story 2.
 
+**Traceability:** SF M2-F01-SF03; FR FR-206, FR-207, FR-208, FR-209, FR-210, FR-211; AC M2-F01-AC03, M2-F01-AC04; BR BR-103; Lake rules BR-358, BR-361, VAL-108.
+
 ## Story 4: Return to the application, establish the session and audit
 
 **User Story**
@@ -274,6 +280,8 @@ Okta tenant, client ID and redirect configuration (environment configuration); r
 
 CC-1, CC-2, CC-4 to CC-7. PRD M2-F01 SF04, FR-212..214, FR-217, BR-101, AC05 (TS-013..016). Depends on story 3 and on M1-F11 (session audit).
 
+**Traceability:** SF M2-F01-SF04; FR FR-212, FR-213, FR-214, FR-217; AC M2-F01-AC05; BR BR-100, BR-101; Lake rules BR-151, BR-152, BR-356, BR-359, BR-360, BR-361, ST-38, VAL-109.
+
 ## Story 5: Land on the Deal Calendar, stay signed in and sign out
 
 **User Story**
@@ -334,3 +342,5 @@ The Deal Calendar listing, filters and sorting (M1-F01); ending the Okta session
 **References & Dependencies**
 
 CC-1, CC-4, CC-6, CC-7. PRD M2-F01 SF05, FR-215, FR-216, AC06 (TS-017..020). Depends on story 4 and on M1-F01 (Deal Calendar).
+
+**Traceability:** SF M2-F01-SF05; FR FR-215, FR-216; AC M2-F01-AC06; Lake rules BR-150, BR-151, ST-39.

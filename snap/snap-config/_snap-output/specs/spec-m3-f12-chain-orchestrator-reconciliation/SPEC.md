@@ -1,15 +1,21 @@
 ---
 id: SPEC-m3-f12-chain-orchestrator-reconciliation
-companions: []
+companions:
+  - ../../context/features/m3-f13-chain-orchestrator-reconciliation.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f13-chain-orchestrator-reconciliation
+refs: [M3-F13-SF01, M3-F13-SF02, M3-F13-SF03]
+covers: [FR-465, FR-466, FR-467, FR-468]
+acceptance: [M3-F13-AC01, M3-F13-AC02]
+planner_rules: []
 epic: FIBB-99255
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99255
 order: 42
 depends_on_specs:
   - spec-m3-f11-hash-chained-audit-trail
   - spec-m3-f10-settlement-failure-handling-and-retry
-rules_touched: []
+rules_touched: [BR-168, BR-317, BR-318, BR-319, BR-320, BR-321, BR-322, BR-323, BR-324, VAL-82, VAL-83]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

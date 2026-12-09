@@ -84,6 +84,8 @@ The LEI and wallet formats (stories 2 and 3); uniqueness (M2-F05); the card layo
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M2-F04 SF01, FR-241..243, AC01 (TS-044..046). Depends on M2-F03 (the seven cards).
 
+**Traceability:** SF M2-F04-SF01; FR FR-241, FR-242, FR-243; AC M2-F04-AC01; Lake rules BR-160, BR-200, BR-201, VAL-12.
+
 ## Story 2: LEI format validation and cleaning
 
 **User Story**
@@ -143,6 +145,8 @@ ISO 17442 checksum; the Termsheet LEI rules and Pending Normalisation (M1-F04, M
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M2-F04 SF02, FR-244..246, BR-109, AC02 (TS-047..049). Depends on story 1.
+
+**Traceability:** SF M2-F04-SF02; FR FR-244, FR-245, FR-246; AC M2-F04-AC02; BR BR-109; Lake rules BR-160, BR-166, BR-198, BR-200, BR-201, VAL-13.
 
 ## Story 3: EVM wallet format validation and counter increment
 
@@ -209,6 +213,8 @@ The EIP-55 checksum; uniqueness across cards (M2-F05); the full counter and Cont
 
 CC-1 to CC-7. PRD M2-F04 SF03, FR-247..249, BR-110, AC03 (TS-050..053). Depends on story 1.
 
+**Traceability:** SF M2-F04-SF03; FR FR-247, FR-248, FR-249; AC M2-F04-AC03; BR BR-110; Lake rules BR-160, BR-166, BR-199, BR-200, BR-201, VAL-14.
+
 ## Story 4: Copy action for the wallet address
 
 **User Story**
@@ -261,3 +267,5 @@ The wording of the messages (to be supplied by the product owner); validation of
 **References & Dependencies**
 
 CC-1, CC-3, CC-6, CC-7. PRD M2-F04 SF03, FR-250, AC03 (TS-053). Depends on story 3.
+
+**Traceability:** SF M2-F04-SF03; FR FR-250; AC M2-F04-AC03; Lake rules BR-199.

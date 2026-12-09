@@ -1,8 +1,14 @@
 ---
 id: SPEC-m2-f14-erc-3643-suite-deployment-to-polygon-amoy
-companions: []
+companions:
+  - ../../context/features/m2-f14-erc-3643-suite-deployment-to-polygon-amoy-via.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f14-erc-3643-suite-deployment-to-polygon-amoy-via
+refs: [M2-F14-SF01, M2-F14-SF02, M2-F14-SF03, M2-F14-SF04, M2-F14-SF05]
+covers: [FR-309, FR-310, FR-311, FR-312, FR-313, FR-314, FR-315]
+acceptance: [M2-F14-AC01, M2-F14-AC02, M2-F14-AC03]
+planner_rules: [BR-134, BR-135, BR-136]
 epic: FIBB-99215
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99215
 order: 28
@@ -11,7 +17,7 @@ depends_on_specs:
   - spec-m1-f14-environments-cicd-and-key-vault-baseline
   - spec-m2-f12-rule-to-capability-mapping-and-token-configuration
   - spec-m2-f13-pre-deployment-validation-deploy-gate
-rules_touched: []
+rules_touched: [BR-385, BR-386, BR-387, BR-388, BR-389, BR-390, BR-391, VAL-125, VAL-126, VAL-127]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

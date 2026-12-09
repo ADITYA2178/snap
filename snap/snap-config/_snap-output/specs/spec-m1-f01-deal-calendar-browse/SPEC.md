@@ -1,13 +1,19 @@
 ---
 id: SPEC-m1-f01-deal-calendar-browse
-companions: []
+companions:
+  - ../../context/features/m1-f01-deal-calendar-browse.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f01-deal-calendar-browse
+refs: [M1-F01-SF01, M1-F01-SF02, M1-F01-SF03, M1-F01-SF04, M1-F01-SF05, M1-F01-SF06, M1-F01-SF07, M1-F01-SF08, M1-F01-SF09]
+covers: [FR-001, FR-002, FR-003, FR-004, FR-005, FR-006, FR-007, FR-008, FR-009, FR-010]
+acceptance: [M1-F01-AC01, M1-F01-AC02, M1-F01-AC03, M1-F01-AC04, M1-F01-AC05, M1-F01-AC06, M1-F01-AC07, M1-F01-AC08, M1-F01-AC09, M1-F01-AC10]
+planner_rules: [BR-001, BR-002, BR-003, BR-004, BR-005]
 epic: FIBB-99161
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99161
 order: 1
 depends_on_specs: []
-rules_touched: []
+rules_touched: [BR-152, BR-250, BR-251, BR-252, BR-253, BR-254, VAL-44, VAL-45, VAL-46, VAL-47]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

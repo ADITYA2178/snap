@@ -74,6 +74,8 @@ The calendar list, search, filters, sort, paging and the page kept after return 
 
 CC-1, CC-2, CC-3, CC-4. PRD M1-F02 SF01, FR-011, BR-007, AC01 first part (TS-026, TS-027). Depends on M1-F01 (rows, Open button) and on the Deal ID defined in M1-F03.
 
+**Traceability:** SF M1-F02-SF01; FR FR-011; AC M1-F02-AC01; BR BR-007; Lake rules BR-152, BR-203, VAL-15.
+
 ## Story 2: Return to the Deal Calendar through the breadcrumb
 
 **User Story**
@@ -108,6 +110,8 @@ Which page, search, filter or sort is shown on return (M1-F01); saving or discar
 **References & Dependencies**
 
 CC-1, CC-2, CC-4. PRD SF02, FR-012, AC01 second part (TS-027). Depends on story 1. M1-F01 story 7 scenario 3 (same page after open and close) is testable once this story is built.
+
+**Traceability:** SF M1-F02-SF02; FR FR-012; AC M1-F02-AC01; Lake rules VAL-15.
 
 ## Story 3: Create a new draft deal
 
@@ -162,3 +166,5 @@ Termsheet fields, validation, the Deal ID generation and step gating (M1-F03); h
 **References & Dependencies**
 
 CC-1, CC-2, CC-4. PRD SF03, FR-013, BR-006, AC02 (TS-028). Depends on M1-F01 (control) and story 2 (breadcrumb return); Termsheet field set and Continue behaviour from M1-F03.
+
+**Traceability:** SF M1-F02-SF03; FR FR-013; AC M1-F02-AC02; BR BR-006; Lake rules BR-152, BR-202.

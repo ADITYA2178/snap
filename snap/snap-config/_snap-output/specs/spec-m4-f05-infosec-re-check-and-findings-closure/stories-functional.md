@@ -74,6 +74,8 @@ New controls (CC-5).
 
 CC-1, CC-2. PRD M4-F05 SF01, FR-613, AC01. Depends on M2-F17.
 
+**Traceability:** SF M4-F05-SF01; FR FR-613; AC M4-F05-AC01; Lake rules BR-169, VAL-22.
+
 ## Story 2: Every finding has a closure entry, with no high finding open, signed by the product owner
 
 **User Story**
@@ -134,6 +136,8 @@ Fixing the findings in code beyond what the log records.
 
 CC-3, CC-4. PRD M4-F05 SF02, FR-613, AC01. Depends on M2-F17, story 1.
 
+**Traceability:** SF M4-F05-SF02; FR FR-613; AC M4-F05-AC01; Lake rules BR-210, BR-211, BR-213, ST-6, ST-69.
+
 ## Story 3: The contract security evidence covers the four paths using the Hardhat tests and the manual audit record
 
 **User Story**
@@ -189,6 +193,8 @@ Slither runs in CI.
 
 CC-1. PRD M4-F05 FR-614. Depends on M3-F07, M3-F15.
 
+**Traceability:** SF M4-F05-SF01; FR FR-614; Lake rules BR-212, VAL-22.
+
 ## Story 4: The consolidated report is generated on the pull request to main, submitted with release candidate 1 and regenerated on the final release
 
 **User Story**
@@ -243,3 +249,5 @@ A client review report.
 **References & Dependencies**
 
 CC-1, CC-2, CC-5. PRD M4-F05 FR-614. Depends on story 2, M4-F04.
+
+**Traceability:** SF M4-F05-SF01; FR FR-614; Lake rules BR-211, BR-212.

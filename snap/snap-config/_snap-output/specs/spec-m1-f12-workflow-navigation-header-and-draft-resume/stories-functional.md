@@ -82,6 +82,8 @@ The screens of steps beyond the Jurisdictional Profile (M2, M3); the gating rule
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M1-F12 SF01, FR-056, BR-038, AC01. Depends on M1-F03 (gating) and M1-F09 (Jurisdictional Profile step).
 
+**Traceability:** SF M1-F12-SF01; FR FR-056; AC M1-F12-AC01; BR BR-038; Lake rules BR-275, BR-277, ST-11, VAL-63.
+
 ## Story 2: Back and Continue navigation that keeps entered data
 
 **User Story**
@@ -141,6 +143,8 @@ The rail (story 1); automatic draft save (story 4); the Continue rules (M1-F03, 
 
 CC-1 to CC-3, CC-7. PRD M1-F12 SF02, FR-057, AC01. Depends on story 1.
 
+**Traceability:** SF M1-F12-SF02; FR FR-057; AC M1-F12-AC01; Lake rules VAL-62.
+
 ## Story 3: Deal header
 
 **User Story**
@@ -198,6 +202,8 @@ The Deal Calendar listing (M1-F01); editing the Termsheet fields (M1-F03).
 **References & Dependencies**
 
 CC-1, CC-5 to CC-7. PRD M1-F12 SF03, FR-058, AC02. Depends on M1-F02 (identifiers and Status) and M1-F03.
+
+**Traceability:** SF M1-F12-SF03; FR FR-058; AC M1-F12-AC02.
 
 ## Story 4: Draft auto-save and resume at the last step reached
 
@@ -257,6 +263,8 @@ A Save Draft button; conflict handling and optimistic locking (not a PRD require
 
 CC-1, CC-5 to CC-7. PRD M1-F12 SF04, FR-059, AC03. Depends on M1-F02 (draft creation and Deal Calendar) and story 2.
 
+**Traceability:** SF M1-F12-SF04; FR FR-059; AC M1-F12-AC03; Lake rules BR-144, BR-151.
+
 ## Story 5: Read-only post-deployment fields
 
 **User Story**
@@ -314,6 +322,8 @@ Generating the contract address and DTI at deployment (M2); the other DLT fields
 
 CC-1, CC-5, CC-7. PRD M1-F12 SF05, FR-060, BR-039, AC04. Depends on M1-F03 and M1-F07 (DLT section).
 
+**Traceability:** SF M1-F12-SF05; FR FR-060; AC M1-F12-AC04; BR BR-039; Lake rules BR-276.
+
 ## Story 6: Deal audit records
 
 **User Story**
@@ -369,3 +379,5 @@ Audit viewing screens; the session audit (M1-F11); events beyond deal creation a
 **References & Dependencies**
 
 CC-1, CC-4, CC-7. PRD M1-F12 SF06, FR-061, AC05. Depends on M1-F02 (deal creation) and stories 1 and 2.
+
+**Traceability:** SF M1-F12-SF06; FR FR-061; AC M1-F12-AC05; Lake rules BR-144, BR-151, BR-155.

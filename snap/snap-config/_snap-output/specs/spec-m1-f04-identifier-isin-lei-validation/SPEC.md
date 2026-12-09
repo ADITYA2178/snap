@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f04-identifier-isin-lei-validation
-companions: []
+companions:
+  - ../../context/features/m1-f04-identifier-isin-lei-validation.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f04-identifier-isin-lei-validation
+refs: [M1-F04-SF01, M1-F04-SF02, M1-F04-SF03, M1-F04-SF04]
+covers: [FR-022, FR-023, FR-024, FR-025]
+acceptance: [M1-F04-AC01, M1-F04-AC02, M1-F04-AC03, M1-F04-AC04]
+planner_rules: [BR-012, BR-013, BR-014, BR-015]
 epic: FIBB-99166
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99166
 order: 4
 depends_on_specs:
   - spec-m1-f03-termsheet-workspace-and-gating
-rules_touched: []
+rules_touched: [BR-160, BR-300, BR-301, BR-302, BR-303, BR-304, VAL-74, VAL-75, VAL-76, VAL-77, ST-21, ST-22, ST-23]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

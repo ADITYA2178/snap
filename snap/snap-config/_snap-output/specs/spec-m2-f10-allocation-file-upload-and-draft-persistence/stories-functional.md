@@ -77,6 +77,8 @@ The upload and replace (story 2); the rejections (stories 3 and 4); the step fra
 
 CC-1 to CC-3, CC-6, CC-7. PRD M2-F10 SF01, FR-287, FR-288, FR-289, BR-125, AC01 (TS-094). Depends on M2-F08 (the step).
 
+**Traceability:** SF M2-F10-SF01; FR FR-287, FR-288, FR-289; AC M2-F10-AC01; BR BR-125; Lake rules BR-278, BR-279, VAL-64.
+
 ## Story 2: A valid upload replaces all rows and creates a new version
 
 **User Story**
@@ -142,6 +144,8 @@ The rejections (stories 3 and 4); the confirm-final action (M2-F15); parsing har
 
 CC-1 to CC-4, CC-6, CC-7. PRD M2-F10 SF01, FR-289 as amended, BR-126, D-027, AC01. Depends on story 1 and on M2-F09 (the rows and their validation).
 
+**Traceability:** SF M2-F10-SF01; FR FR-289; AC M2-F10-AC01; BR BR-126; Lake rules BR-279, BR-280, BR-281, BR-282, ST-12.
+
 ## Story 3: Reject a wrong file type, wrong template or empty file
 
 **User Story**
@@ -203,6 +207,8 @@ A rejection for failed values (story 4); size limits; safe-parsing hardening.
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M2-F10 BR-125, AC01 as amended. Depends on story 1.
+
+**Traceability:** SF M2-F10-SF01; FR FR-289; AC M2-F10-AC01; BR BR-125; Lake rules BR-278, BR-283, VAL-64, VAL-65, VAL-66, ST-12.
 
 ## Story 4: Reject a file with values that fail the row validation
 
@@ -274,6 +280,8 @@ The rows and their messages on screen (M2-F09); template problems (story 3).
 
 CC-1, CC-2, CC-4 to CC-7. PRD M2-F10 BR-125, AC01 as amended; M2-F09 FR-282..284. Depends on stories 2 and 3 and on M2-F09.
 
+**Traceability:** SF M2-F10-SF01; FR FR-289; AC M2-F10-AC01; BR BR-125; Lake rules BR-283, VAL-67, ST-12.
+
 ## Story 5: Automatic save and keeping rows across Back and Continue
 
 **User Story**
@@ -336,3 +344,5 @@ The Save Draft button (replaced); the version increase (story 2); the confirm-fi
 **References & Dependencies**
 
 CC-1, CC-2, CC-6, CC-7. PRD M2-F10 SF02, FR-291, AC02 (TS-096), FR-290 replaced. Depends on M2-F08 and M1-F12 (auto-save).
+
+**Traceability:** SF M2-F10-SF02; FR FR-290, FR-291; AC M2-F10-AC02; Lake rules BR-284, BR-285, ST-13.

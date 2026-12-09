@@ -62,6 +62,8 @@ Field-level validation rules and vocabulary (M1-F04..F08); the BDT validation an
 
 CC-1, CC-4, CC-7. PRD M1-F03 SF01, FR-014, FR-015, AC01 (TS-042). Depends on M1-F02 for opening a draft on the Termsheet.
 
+**Traceability:** SF M1-F03-SF01; FR FR-014, FR-015; AC M1-F03-AC01; BR BR-011; Lake rules VAL-78, BR-308.
+
 ## Story 2: Auto-generated identifiers and dates
 
 **User Story**
@@ -131,6 +133,8 @@ Format, uniqueness and validation rules for Deal ID and Tranche ID (M1-F04); Mat
 
 CC-1, CC-2, CC-3, CC-6, CC-7. PRD M1-F03 SF02, FR-016, FR-017, BR-008, BR-009, AC01, AC03 (TS-042, TS-081). Depends on story 1. M1-F02 uses the Deal ID in the breadcrumb.
 
+**Traceability:** SF M1-F03-SF02; FR FR-016, FR-017; AC M1-F03-AC01, M1-F03-AC03; BR BR-008, BR-009; Lake rules BR-305, BR-306, VAL-79.
+
 ## Story 3: Continue gating with Blocking errors and value retention
 
 **User Story**
@@ -183,6 +187,8 @@ Individual field rules (M1-F04..F08); advancing to the next step on a valid deal
 **References & Dependencies**
 
 CC-1, CC-2, CC-3, CC-4, CC-6, CC-7. PRD M1-F03 SF03, FR-018, FR-019, BR-010, AC02 (TS-043..045). Depends on story 1.
+
+**Traceability:** SF M1-F03-SF03; FR FR-018, FR-019; AC M1-F03-AC02; BR BR-010; Lake rules BR-160, BR-307, ST-24.
 
 ## Story 4: Derived instrument name
 
@@ -237,6 +243,8 @@ Validation and normalization of Issuer Name, Fixed Coupon Rate and Maturity Date
 **References & Dependencies**
 
 CC-1, CC-6, CC-7. PRD M1-F03 SF04, FR-020, AC04 (TS-107..108 range). Depends on story 1.
+
+**Traceability:** SF M1-F03-SF04; FR FR-020; AC M1-F03-AC04; Lake rules BR-309, VAL-80, ST-25.
 
 ## Story 5: Load Test Data and complete the Termsheet step
 
@@ -306,3 +314,5 @@ The reference deal's dataset and its individual field rules (backend, M1-F04..F0
 **References & Dependencies**
 
 CC-1, CC-2, CC-3, CC-4, CC-5, CC-6, CC-7. PRD M1-F03 SF05, SF06, FR-021, AC05, AC06 (TS-109..112). Depends on stories 1 and 3 (Continue and counter); story 2 supplies the dates retained on return. Next step owned by M1-F09.
+
+**Traceability:** SF M1-F03-SF05, M1-F03-SF06; FR FR-021; AC M1-F03-AC05, M1-F03-AC06; BR BR-010, BR-011; Lake rules BR-160, BR-307, BR-308, VAL-81, ST-26.

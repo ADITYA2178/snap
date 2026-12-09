@@ -1,14 +1,20 @@
 ---
 id: SPEC-m3-f14-worker-signing-policy-and-chaininstruction-processing
-companions: []
+companions:
+  - ../../context/features/m3-f15-worker-signing-policy-chaininstruction-processing.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f15-worker-signing-policy-chaininstruction-processing
+refs: [M3-F15-SF01, M3-F15-SF02, M3-F15-SF03, M3-F15-SF04]
+covers: [FR-17, FR-321, FR-322, FR-323, FR-324, FR-325, FR-326, FR-327, FR-328, FR-329]
+acceptance: [M3-F15-AC01, M3-F15-AC02]
+planner_rules: [BR-140, BR-141, BR-142]
 epic: FIBB-99270
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99270
 order: 44
 depends_on_specs:
   - spec-m1-f14-environments-cicd-and-key-vault-baseline
-rules_touched: []
+rules_touched: [BR-154, BR-155, BR-156, BR-167, BR-396, BR-397, BR-398, BR-399, BR-400, BR-401, BR-402, BR-403, BR-404, BR-429, ST-53, ST-54, ST-55, ST-56, ST-57, ST-58, VAL-130, VAL-131]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f13-german-law-obligations-derivation
-companions: []
+companions:
+  - ../../context/features/m1-f13-german-law-obligations-derivation-no-rule-engine.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f13-german-law-obligations-derivation-no-rule-engine
+refs: [M1-F13-SF01, M1-F13-SF02, M1-F13-SF03]
+covers: [FR-062, FR-063, FR-064, FR-065]
+acceptance: [M1-F13-AC02, M1-F13-AC03]
+planner_rules: [BR-033, BR-040]
 epic: FIBB-99174
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99174
 order: 13
 depends_on_specs:
   - spec-m1-f09-jurisdictional-profile-and-dlt-gating
-rules_touched: []
+rules_touched: [BR-147, BR-148, BR-149, BR-218, BR-344, BR-345, BR-346, VAL-91]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

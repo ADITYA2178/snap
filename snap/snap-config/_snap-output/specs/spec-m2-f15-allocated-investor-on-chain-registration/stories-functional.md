@@ -76,6 +76,8 @@ The claim (story 2) and the registry entry (story 3).
 
 CC-1 to CC-3, CC-7. PRD M2-F15 SF01, FR-316, BR-137, BR-138, AC01. Depends on M2-F10, M2-F14.
 
+**Traceability:** SF M2-F15-SF01; FR FR-316; AC M2-F15-AC01; BR BR-137, BR-138; Lake rules BR-289, BR-290, VAL-69.
+
 ## Story 2: Each identity receives an eligible-investor claim signed by the claim-issuer key
 
 **User Story**
@@ -126,6 +128,8 @@ Registering in the registry (story 3).
 **References & Dependencies**
 
 CC-1, CC-4, CC-7. PRD M2-F15 SF02, FR-317, AC01. Depends on story 1.
+
+**Traceability:** SF M2-F15-SF02; FR FR-317; AC M2-F15-AC01; Lake rules BR-292.
 
 ## Story 3: Each wallet is registered in the Identity Registry with recorded tx hashes
 
@@ -179,6 +183,8 @@ The retry rules (story 4); the progress screen (M3).
 
 CC-1, CC-4, CC-7. PRD M2-F15 SF03, FR-318, FR-319, AC01. Depends on stories 1 and 2.
 
+**Traceability:** SF M2-F15-SF03; FR FR-318, FR-319; AC M2-F15-AC01; Lake rules BR-293, ST-17.
+
 ## Story 4: A revert fails the wallet with no retry and a registered wallet is never registered again
 
 **User Story**
@@ -230,6 +236,8 @@ The retry mechanism itself (M3-F15) and alerts.
 **References & Dependencies**
 
 CC-1, CC-5, CC-7. PRD M2-F15 FR-318, BR-139, AC01. Depends on story 3.
+
+**Traceability:** FR FR-318; AC M2-F15-AC01; BR BR-139; Lake rules BR-291, BR-294, ST-18.
 
 ## Story 5: A re-upload reconciles the registry with the new list
 
@@ -287,3 +295,5 @@ The sign-off that makes the allocation final (M3); a re-upload after sign-off (C
 **References & Dependencies**
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M2-F15 SF04, FR-320, AC02. Depends on M2-F10, story 3.
+
+**Traceability:** SF M2-F15-SF04; FR FR-320; AC M2-F15-AC02; Lake rules BR-294, BR-295, BR-296.

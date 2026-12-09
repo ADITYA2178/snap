@@ -1,8 +1,14 @@
 ---
 id: SPEC-m3-f02-obligations-resolution-and-overrides
-companions: []
+companions:
+  - ../../context/features/m3-f02-obligations-resolution-overrides.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f02-obligations-resolution-overrides
+refs: [M3-F02-SF01, M3-F02-SF02, M3-F02-SF03, M3-F02-SF04, M3-F02-SF05]
+covers: [FR-405, FR-406, FR-407, FR-408, FR-409, FR-410, FR-411]
+acceptance: [M3-F02-AC01, M3-F02-AC02, M3-F02-AC03, M3-F02-AC04, M3-F02-AC05]
+planner_rules: [BR-201, BR-202, BR-203, BR-204]
 epic: FIBB-99223
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99223
 order: 32
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m1-f13-german-law-obligations-derivation
   - spec-m1-f10-transferability-rule-and-obligations-preview
   - spec-m2-f12-rule-to-capability-mapping-and-token-configuration
-rules_touched: []
+rules_touched: [BR-148, BR-365, BR-366, BR-367, BR-368, BR-369, BR-370, VAL-112, VAL-113, VAL-114, VAL-115, ST-43, ST-44, ST-45]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

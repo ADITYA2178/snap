@@ -78,6 +78,8 @@ The DLT section's place in the Termsheet and the six-section layout (M1-F03); Ne
 
 CC-1, CC-3 to CC-7. PRD M1-F07 SF01, SF04, FR-036, FR-039 and AC01, AC02 (TS-100, TS-102, TS-103). Depends on M1-F03 (Termsheet screen and the DLT section).
 
+**Traceability:** SF M1-F07-SF01, M1-F07-SF04; FR FR-036, FR-039; AC M1-F07-AC01, M1-F07-AC02; Lake rules BR-195.
+
 ## Story 2: Pilot network and platform operator name fixed and server-protected
 
 **User Story**
@@ -152,3 +154,5 @@ Mainnet networks; the Blocking errors counter and Continue behaviour themselves 
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M1-F07 SF02, SF03, FR-037, FR-038, BR-025, BR-026 and AC01, AC02 as amended (TS-101, TS-102). Depends on M1-F03 (Termsheet screen, Blocking errors counter, Continue).
+
+**Traceability:** SF M1-F07-SF02, M1-F07-SF03; FR FR-037, FR-038; AC M1-F07-AC01, M1-F07-AC02; BR BR-025, BR-026; Lake rules BR-193, BR-194, BR-195, BR-196, BR-197, VAL-10, VAL-11.

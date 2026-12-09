@@ -76,6 +76,8 @@ Producing the SBOM itself (M4-F07).
 
 CC-1 to CC-4. PRD M4-F06 SF01, FR-615. Depends on M4-F03, M4-F05, M4-F07.
 
+**Traceability:** SF M4-F06-SF01; FR FR-615; Lake rules BR-144, VAL-48.
+
 ## Story 2: The seven runbooks are delivered
 
 **User Story**
@@ -130,6 +132,8 @@ Building new tooling for the runbooks.
 **References & Dependencies**
 
 CC-1, CC-6. PRD M4-F06 SF02, FR-616. Depends on M4-F01, M3-F15.
+
+**Traceability:** SF M4-F06-SF02; FR FR-616; Lake rules VAL-49.
 
 ## Story 3: The handover documents are delivered, and the external wording is approved by S&P
 
@@ -186,6 +190,8 @@ ROI claims (out of scope).
 **References & Dependencies**
 
 CC-1, CC-2, CC-6. PRD M4-F06 SF02, FR-617. Depends on story 1.
+
+**Traceability:** SF M4-F06-SF02, M4-F06-SF03; FR FR-617; Lake rules BR-145, BR-256, VAL-50.
 
 ## Story 4: UAT exit is reviewed and the sign-off block is executed by both parties
 
@@ -248,3 +254,5 @@ The closing regression and release freeze (M4-F04).
 **References & Dependencies**
 
 CC-1, CC-5. PRD M4-F06 SF03, AC01. Depends on stories 1 to 3.
+
+**Traceability:** SF M4-F06-SF03; AC M4-F06-AC01; Lake rules BR-153, BR-255, BR-257.

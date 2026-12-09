@@ -81,6 +81,8 @@ The Whitelist Only result (story 2); the combination checks (story 3); the DLT p
 
 CC-1 to CC-7. PRD M1-F10 SF01, FR-050, BR-034, AC01 (TS-125). Depends on M1-F09 (Step 2, dropdowns and Continue).
 
+**Traceability:** SF M1-F10-SF01; FR FR-050; AC M1-F10-AC01; BR BR-034; Lake rules BR-219, BR-221, VAL-25, VAL-26, VAL-27.
+
 ## Story 2: Whitelist Only preview resolution and step note
 
 **User Story**
@@ -141,6 +143,8 @@ The Unrestricted block (story 1); the combination checks (story 3); the obligati
 
 CC-1, CC-3 to CC-7. PRD M1-F10 SF01, SF02, FR-050, FR-051, BR-033, BR-035, AC01, AC02 (TS-126, TS-127). Depends on story 1 and M1-F09.
 
+**Traceability:** SF M1-F10-SF01, M1-F10-SF02; FR FR-050, FR-051; AC M1-F10-AC01, M1-F10-AC02; BR BR-033, BR-035; Lake rules BR-218, BR-220, BR-221, BR-222, VAL-26.
+
 ## Story 3: Consistent result across answer combinations
 
 **User Story**
@@ -199,3 +203,5 @@ The popup (story 1); the counting logic (M1-F13); Step 2 layout and the other dr
 **References & Dependencies**
 
 CC-3 to CC-5, CC-7. PRD M1-F10 SF03, FR-051, FR-052, AC02, AC03 (TS-127, TS-131). Depends on stories 1 and 2.
+
+**Traceability:** SF M1-F10-SF03; FR FR-051, FR-052; AC M1-F10-AC02, M1-F10-AC03; BR BR-033, BR-035; Lake rules BR-218, BR-220, BR-221, BR-222, VAL-26.

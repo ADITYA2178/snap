@@ -1,15 +1,21 @@
 ---
 id: SPEC-m3-f10-settlement-failure-handling-and-retry
-companions: []
+companions:
+  - ../../context/features/m3-f11-settlement-failure-handling-retry.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f11-settlement-failure-handling-retry
+refs: [M3-F11-SF01, M3-F11-SF02, M3-F11-SF03, M3-F11-SF04]
+covers: [FR-15, FR-454, FR-455, FR-456, FR-458, FR-459]
+acceptance: [M3-F11-AC01, M3-F11-AC02, M3-F11-AC03]
+planner_rules: [BR-219, BR-220]
 epic: FIBB-99247
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99247
 order: 40
 depends_on_specs:
   - spec-m3-f09-atomic-dvp-execution
   - spec-m3-f08-settlement-approval-and-trade-grid
-rules_touched: []
+rules_touched: [BR-143, BR-167, BR-392, BR-393, BR-394, BR-395, ST-50, ST-51, ST-52, VAL-128, VAL-129]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

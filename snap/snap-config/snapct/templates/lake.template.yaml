@@ -1,0 +1,44 @@
+# lake.yaml — the lake's own record, at the lake root.
+#
+# Written by `python3 snapct/tools/lake_yaml.py write`. Never fill it in by hand: the script
+# reads the contract version, SnapCT version, branch and commits itself. This file shows the
+# shape and what each key is for.
+#
+# Snap reads it to learn which contract the lake follows (`contract`), which commits it
+# describes (`source_commits`), and what to load for a task (`profiles`). A lake without this
+# file is a legacy lake; Snap falls back to the flat layout and warns.
+#
+# Placeholders:
+#   - [from snapct/snapct-version.md]   the script reads the version; the value is never typed.
+#   - [YYYY-MM-DD]                      the day the script last ran.
+#   - [branch of the first target repo] read from git.
+#   - [target-repo-dir-name]            the directory name of a repo the lake was built from.
+#   - [other-repo-dir-name]             another such repo, for a multi-repo system.
+#   - [full-git-hash]                   that repo's HEAD when the lake was last written.
+
+contract: "2.1.0"            # shared contract version. Changes only when the layout changes.
+snapct_version: "[from snapct/snapct-version.md]"
+generated: [YYYY-MM-DD]      # the day the script last ran
+branch: [branch of the first target repo]   # "unknown" while there is no code (greenfield)
+use_case: brownfield         # greenfield | brownfield | rewrite — from project.use_case in config.yaml
+# plan_revision: 1           # greenfield only: read from prd/sources.md, +1 on every intake run
+# planning:                  # greenfield only: the planning folder, relative to the workspace root.
+#   root: planning           # Omitted when the folder is outside the workspace (the real path stays in config.yaml).
+source_commits:              # one row per repo the lake was built from, full commit hash. Empty ({}) until the first code exists.
+  "[target-repo-dir-name]": "[full-git-hash]"
+  # "[other-repo-dir-name]": "[full-git-hash]"
+features: features/          # a folder, or a list when a feature has been promoted to a folder
+
+lake_version: "0.1.0"        # patch: a file corrected. minor: new content or a verified baseline.
+status: in-progress          # in-progress | baseline | verified | stale | issues-found
+last_verified: "not yet verified"
+verification_result: "not yet run"   # pass | issues-found | not yet run
+
+# Load profiles. What a skill loads for a given job, and the most tokens it may spend on it.
+# `check_lake.py --budgets` fails when a profile is over budget. These are defaults; edit a
+# number here and the script keeps it on the next write.
+profiles:
+  rules: { budget: 1500 }
+  feature: { budget: 10000 }
+  overview: { budget: 10000, files: [prd/index.md, prd/personas/, prd/product-journeys/, prd/product-rules.md, prd/nfr.md] }
+  requirements: { files: [overview, features/] }

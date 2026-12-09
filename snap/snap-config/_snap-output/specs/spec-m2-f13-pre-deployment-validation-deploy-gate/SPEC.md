@@ -1,8 +1,14 @@
 ---
 id: SPEC-m2-f13-pre-deployment-validation-deploy-gate
-companions: []
+companions:
+  - ../../context/features/m2-f13-pre-deployment-validation-deploy-gate.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f13-pre-deployment-validation-deploy-gate
+refs: [M2-F13-SF01, M2-F13-SF02, M2-F13-SF03]
+covers: [FR-305, FR-306, FR-307, FR-308]
+acceptance: [M2-F13-AC01, M2-F13-AC02]
+planner_rules: [BR-132, BR-133]
 epic: FIBB-99215
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99215
 order: 27
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m1-f13-german-law-obligations-derivation
   - spec-m2-f09-allocation-rows-validation-and-reconciliation
   - spec-m2-f12-rule-to-capability-mapping-and-token-configuration
-rules_touched: []
+rules_touched: [BR-258, BR-259, BR-260, BR-261, VAL-51, VAL-52]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

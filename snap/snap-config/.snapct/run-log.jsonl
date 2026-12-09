@@ -1,0 +1,17 @@
+{"ts":"2026-12-09T10:56:57Z","kind":"schema","version":1,"snapct_version":"3.4.0","run_id":"r-20261209-d28124","reason":"init"}
+{"ts":"2026-12-09T10:56:57Z","kind":"session","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","event":"started","snapct_version":"3.4.0","agent":"claude"}
+{"ts":"2026-12-09T11:02:22Z","kind":"task","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","id":"intake-0","event":"completed","track":"intake","name":"Scan planning folder, classify documents"}
+{"ts":"2026-12-09T11:02:22Z","kind":"gate","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","at":"intake-0 classification checkpoint","asked":"confirm classification table of 15 files","answered":"confirmed; Master PRD as master fsd, before-spec-updates and guidelines excluded"}
+{"ts":"2026-12-09T11:02:22Z","kind":"decision","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","question":"Where are the features given no FSDs","answer":"infer features from all docs, PRD wins","who":"operator"}
+{"ts":"2026-12-09T11:13:46Z","kind":"dispatch","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","agent":"isa-1a","model":"sonnet","tokens":{"total":66110},"elapsed_ms":49393}
+{"ts":"2026-12-09T11:13:46Z","kind":"dispatch","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","agent":"isa-1b","model":"sonnet","tokens":{"total":132457},"elapsed_ms":170927}
+{"ts":"2026-12-09T11:13:46Z","kind":"dispatch","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","agent":"isa-1c","model":"sonnet","tokens":{"total":120397},"elapsed_ms":158878}
+{"ts":"2026-12-09T11:13:46Z","kind":"task","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","id":"intake-1a","event":"completed","track":"intake"}
+{"ts":"2026-12-09T11:13:46Z","kind":"task","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","id":"intake-1b","event":"completed","track":"intake"}
+{"ts":"2026-12-09T11:13:46Z","kind":"task","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","id":"intake-1c","event":"completed","track":"intake"}
+{"ts":"2026-12-09T11:26:47Z","kind":"task","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","id":"intake-1e","event":"completed","track":"intake"}
+{"ts":"2026-12-09T11:26:47Z","kind":"gate","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","at":"intake-1e feature map checkpoint","asked":"confirm 52-feature map and page granularity","answered":"one page per feature; 51 pages, M3-F03 withdrawn has no page"}
+{"ts":"2026-12-09T11:36:12Z","kind":"task","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","id":"intake-2-cov","event":"completed","track":"intake"}
+{"ts":"2026-12-09T11:36:12Z","kind":"task","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","id":"intake-2c","event":"completed","track":"intake"}
+{"ts":"2026-12-09T11:36:12Z","kind":"skipped","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","id":"intake-2f","reason":"greenfield, no built lines"}
+{"ts":"2026-12-09T11:36:12Z","kind":"script","run_id":"r-20261209-d28124","session_id":"s-20261209-f44691","cmd":"check_lake.py --budgets --coverage --deps","exit":1,"critical":1,"warnings":950}

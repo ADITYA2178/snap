@@ -1,8 +1,14 @@
 ---
 id: SPEC-m2-f11-cross-step-journey-integrity
-companions: []
+companions:
+  - ../../context/features/m2-f11-cross-step-journey-integrity-deal-calendar.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f11-cross-step-journey-integrity-deal-calendar
+refs: [M2-F11-SF01, M2-F11-SF02, M2-F11-SF03]
+covers: [FR-292, FR-293, FR-294, FR-295, FR-296, FR-297, FR-298]
+acceptance: [M2-F11-AC01, M2-F11-AC02, M2-F11-AC03, M2-F11-AC04, M2-F11-AC05, M2-F11-AC06]
+planner_rules: [BR-127, BR-128]
 epic: FIBB-99263
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99263
 order: 25
@@ -12,7 +18,7 @@ depends_on_specs:
   - spec-m2-f05-uniqueness-wallet-counter-and-step-progression
   - spec-m2-f07-transfer-notes-compliance-controls-and-step-completion
   - spec-m2-f09-allocation-rows-validation-and-reconciliation
-rules_touched: []
+rules_touched: [BR-297, BR-298, BR-299, VAL-70, VAL-71, VAL-72, VAL-73, ST-19, ST-20]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

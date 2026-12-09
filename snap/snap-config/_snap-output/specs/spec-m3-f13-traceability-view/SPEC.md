@@ -1,8 +1,14 @@
 ---
 id: SPEC-m3-f13-traceability-view
-companions: []
+companions:
+  - ../../context/features/m3-f14-traceability-view.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f14-traceability-view
+refs: [M3-F14-SF01]
+covers: [FR-469, FR-470]
+acceptance: [M3-F14-AC01]
+planner_rules: []
 epic: FIBB-99255
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99255
 order: 43
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m3-f12-chain-orchestrator-reconciliation
   - spec-m3-f11-hash-chained-audit-trail
   - spec-m3-f02-obligations-resolution-and-overrides
-rules_touched: []
+rules_touched: [BR-144, BR-149, BR-150, BR-185, BR-186, BR-187, VAL-5]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

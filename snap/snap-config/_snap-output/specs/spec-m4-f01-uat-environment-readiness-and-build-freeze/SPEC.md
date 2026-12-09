@@ -1,15 +1,21 @@
 ---
 id: SPEC-m4-f01-uat-environment-readiness-and-build-freeze
-companions: []
+companions:
+  - ../../context/features/m4-f01-uat-environment-readiness-build-freeze.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m4-f01-uat-environment-readiness-build-freeze
+refs: [M4-F01-SF01, M4-F01-SF02, M4-F01-SF03]
+covers: [FR-600, FR-601, FR-602, FR-603]
+acceptance: [M4-F01-AC01, M4-F01-AC02]
+planner_rules: [BR-300]
 epic: FIBB-99277
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99277
 order: 45
 depends_on_specs:
   - spec-m1-f14-environments-cicd-and-key-vault-baseline
   - spec-m3-f13-traceability-view
-rules_touched: []
+rules_touched: [BR-262, BR-263, BR-264, BR-265, BR-266, VAL-53, VAL-54, ST-9]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

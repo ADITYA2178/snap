@@ -1,8 +1,14 @@
 ---
 id: SPEC-m2-f03-stakeholder-role-cards-and-derived-registrar
-companions: []
+companions:
+  - ../../context/features/m2-f03-stakeholder-role-cards-derived-registrar.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f03-stakeholder-role-cards-derived-registrar
+refs: [M2-F03-SF01, M2-F03-SF02, M2-F03-SF03]
+covers: [FR-233, FR-234, FR-235, FR-236, FR-237, FR-238, FR-239, FR-240]
+acceptance: [M2-F03-AC01, M2-F03-AC02, M2-F03-AC03]
+planner_rules: [BR-100, BR-106, BR-107, BR-108]
 epic: FIBB-99193
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99193
 order: 17
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m1-f09-jurisdictional-profile-and-dlt-gating
   - spec-m1-f03-termsheet-workspace-and-gating
   - spec-m2-f01-okta-sign-in-redirect-and-sso-session
-rules_touched: []
+rules_touched: [BR-233, BR-234, BR-235, VAL-34, VAL-35]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

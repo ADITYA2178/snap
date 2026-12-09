@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f10-transferability-rule-and-obligations-preview
-companions: []
+companions:
+  - ../../context/features/m1-f10-transferability-rule-obligations-preview.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f10-transferability-rule-obligations-preview
+refs: [M1-F10-SF01, M1-F10-SF02, M1-F10-SF03]
+covers: [FR-050, FR-051, FR-052]
+acceptance: [M1-F10-AC01, M1-F10-AC02, M1-F10-AC03]
+planner_rules: [BR-033, BR-034, BR-035]
 epic: FIBB-99174
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99174
 order: 10
 depends_on_specs:
   - spec-m1-f09-jurisdictional-profile-and-dlt-gating
-rules_touched: []
+rules_touched: [BR-218, BR-219, BR-220, BR-221, BR-222, VAL-25, VAL-26, VAL-27]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

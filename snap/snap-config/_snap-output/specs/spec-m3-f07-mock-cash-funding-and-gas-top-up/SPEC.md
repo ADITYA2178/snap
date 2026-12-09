@@ -1,15 +1,21 @@
 ---
 id: SPEC-m3-f07-mock-cash-funding-and-gas-top-up
-companions: []
+companions:
+  - ../../context/features/m3-f08-mock-cash-funding-gas-top-up.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f08-mock-cash-funding-gas-top-up
+refs: [M3-F08-SF01, M3-F08-SF02]
+covers: [FR-438, FR-439, FR-440, FR-440a]
+acceptance: [M3-F08-AC01, M3-F08-AC02]
+planner_rules: [BR-213, BR-214]
 epic: FIBB-99247
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99247
 order: 37
 depends_on_specs:
   - spec-m2-f15-allocated-investor-on-chain-registration
   - spec-m3-f06-mint-execution-under-b-and-d-approval
-rules_touched: []
+rules_touched: [BR-325, BR-326, BR-327, BR-328, BR-329, BR-330, BR-331, BR-332, VAL-84, VAL-85, ST-29, ST-30, ST-31]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

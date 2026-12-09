@@ -77,6 +77,8 @@ The header on other steps (M1-F12); editing Termsheet values (M1-F03).
 
 CC-1, CC-2, CC-4, CC-6, CC-7. PRD M2-F06 SF01, FR-260, AC01 (TS-071, TS-072). Depends on M2-F05 (the step is reached by continuing) and M1-F12 (header shell).
 
+**Traceability:** SF M2-F06-SF01; FR FR-260; AC M2-F06-AC01.
+
 ## Story 2: Eligibility Policy fixed to Professional Only
 
 **User Story**
@@ -139,6 +141,8 @@ Other eligibility policies; the notes and compliance switches (M2-F07); on-chain
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M2-F06 SF02, FR-261, BR-115, AC02 (TS-073). Depends on story 1.
+
+**Traceability:** SF M2-F06-SF02; FR FR-261; AC M2-F06-AC02; BR BR-115; Lake rules BR-230, BR-232, VAL-31, VAL-33.
 
 ## Story 3: Lock-up Days fixed at 0 with the Settlement date
 
@@ -207,6 +211,8 @@ On-chain enforcement of lock-up; the Termsheet dates themselves (M1-F03); the to
 
 CC-1 to CC-7. PRD M2-F06 SF03, FR-262, FR-263, BR-116, AC03, AC04 (TS-074, TS-075). Depends on story 1.
 
+**Traceability:** SF M2-F06-SF03; FR FR-262, FR-263; AC M2-F06-AC03, M2-F06-AC04; BR BR-116; Lake rules BR-165, BR-231, BR-232, VAL-32, VAL-33.
+
 ## Story 4: Lock-up Days info tooltip
 
 **User Story**
@@ -262,3 +268,5 @@ The Lock-up Days value and its validation (story 3).
 **References & Dependencies**
 
 CC-4, CC-6, CC-7. PRD M2-F06 SF03, FR-264, AC04 (TS-076). Depends on story 3.
+
+**Traceability:** SF M2-F06-SF03; FR FR-264; AC M2-F06-AC04; BR BR-116; Lake rules BR-231.

@@ -1,8 +1,14 @@
 ---
 id: SPEC-m3-f09-atomic-dvp-execution
-companions: []
+companions:
+  - ../../context/features/m3-f10-atomic-dvp-execution.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f10-atomic-dvp-execution
+refs: [M3-F10-SF01, M3-F10-SF02, M3-F10-SF03]
+covers: [FR-11, FR-448, FR-449, FR-450, FR-451, FR-452, FR-453]
+acceptance: [M3-F10-AC01, M3-F10-AC02, M3-F10-AC03, M3-F10-AC04]
+planner_rules: [BR-217, BR-218]
 epic: FIBB-99247
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99247
 order: 39
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m3-f08-settlement-approval-and-trade-grid
   - spec-m3-f07-mock-cash-funding-and-gas-top-up
   - spec-m3-f06-mint-execution-under-b-and-d-approval
-rules_touched: []
+rules_touched: [BR-142, BR-143, BR-146, BR-168, BR-227, BR-228, BR-229, ST-7, VAL-30]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

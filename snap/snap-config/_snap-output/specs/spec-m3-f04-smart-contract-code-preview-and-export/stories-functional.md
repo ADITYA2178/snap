@@ -76,6 +76,8 @@ The signed version (story 2); the downloads (story 3).
 
 CC-1 to CC-3, CC-7. PRD M3-F05 SF01, FR-423, AC01. Depends on M2-F12, M3-F04.
 
+**Traceability:** SF M3-F05-SF01; FR FR-422, FR-423; AC M3-F05-AC01; Lake rules BR-371, BR-372, VAL-116, ST-46.
+
 ## Story 2: After sign-off a new version embeds the signer and the Termsheet SHA
 
 **User Story**
@@ -132,6 +134,8 @@ The signing itself (M3-F04).
 **References & Dependencies**
 
 CC-1 to CC-3, CC-7. PRD M3-F05 SF01, FR-422 as amended, FR-423, AC01. Depends on M3-F04.
+
+**Traceability:** SF M3-F05-SF01; FR FR-422, FR-423; AC M3-F05-AC01; Lake rules BR-372, VAL-116, ST-46.
 
 ## Story 3: Copy, download the .sol file, or download one ZIP
 
@@ -190,6 +194,8 @@ The JSON export after deployment (story 6).
 
 CC-1, CC-3, CC-4, CC-7. PRD M3-F05 SF02, FR-425, AC03. Depends on story 1.
 
+**Traceability:** SF M3-F05-SF02; FR FR-425; AC M3-F05-AC03; Lake rules VAL-120.
+
 ## Story 4: The generated code reflects the manifest, compiles and escapes special characters
 
 **User Story**
@@ -246,6 +252,8 @@ Static analysis in CI (not run); the audit itself.
 **References & Dependencies**
 
 CC-2, CC-6, CC-7. PRD M3-F05 FR-424 as amended, FR-427, AC02. Depends on M2-F12.
+
+**Traceability:** SF M3-F05-SF01; FR FR-424, FR-427; AC M3-F05-AC02; Lake rules BR-165, BR-371, VAL-117.
 
 ## Story 5: The Code Deployment screen deploys through the M2-F14 request and shows progress
 
@@ -311,6 +319,8 @@ The deployment itself (M2-F14) and retry (M3-F15).
 
 CC-1, CC-4, CC-5, CC-7. PRD M3-F05 SF04, FR-426 as amended, BR-208, BR-209, AC04, AC05. Depends on M2-F14, M3-F04.
 
+**Traceability:** SF M3-F05-SF04; FR FR-426; AC M3-F05-AC04, M3-F05-AC05; BR BR-208, BR-209; Lake rules BR-373, BR-374, BR-375, VAL-118.
+
 ## Story 6: After deployment the address, explorer link and JSON export are available
 
 **User Story**
@@ -368,3 +378,5 @@ The evidence write-back (M2-F14).
 **References & Dependencies**
 
 CC-1, CC-3, CC-4, CC-7. PRD M3-F05 SF03, SF04, FR-425, FR-426, AC03. Depends on M2-F14.
+
+**Traceability:** SF M3-F05-SF03, M3-F05-SF04; FR FR-425, FR-426; AC M3-F05-AC03; BR BR-209; Lake rules BR-374, VAL-119.

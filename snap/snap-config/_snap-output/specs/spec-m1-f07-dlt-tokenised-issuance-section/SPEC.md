@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f07-dlt-tokenised-issuance-section
-companions: []
+companions:
+  - ../../context/features/m1-f07-dlt-tokenised-issuance-section.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f07-dlt-tokenised-issuance-section
+refs: [M1-F07-SF01, M1-F07-SF02, M1-F07-SF03, M1-F07-SF04]
+covers: [FR-036, FR-037, FR-038, FR-039]
+acceptance: [M1-F07-AC01, M1-F07-AC02]
+planner_rules: [BR-025, BR-026]
 epic: FIBB-99166
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99166
 order: 7
 depends_on_specs:
   - spec-m1-f03-termsheet-workspace-and-gating
-rules_touched: []
+rules_touched: [BR-193, BR-194, BR-195, BR-196, BR-197, VAL-10, VAL-11]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

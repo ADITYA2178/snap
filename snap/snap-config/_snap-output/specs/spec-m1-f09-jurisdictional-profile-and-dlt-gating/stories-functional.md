@@ -78,6 +78,8 @@ The Obligations calculation (M1-F13); the DLT popup and enabling the dropdowns (
 
 CC-1, CC-4, CC-6, CC-7. PRD M1-F09 SF01, FR-043, AC01 (TS-119). Depends on M1-F03 (Termsheet values and step rail).
 
+**Traceability:** SF M1-F09-SF01; FR FR-043; AC M1-F09-AC01; Lake rules BR-415.
+
 ## Story 2: DLT gating popup and switching back to No
 
 **User Story**
@@ -151,6 +153,8 @@ The option lists (story 3); Continue and advance (story 4); the Obligations prev
 
 CC-1 to CC-4, CC-7. PRD M1-F09 SF02, FR-044, FR-045, BR-029, AC02 (TS-120..122). Depends on story 1.
 
+**Traceability:** SF M1-F09-SF02; FR FR-044, FR-045; AC M1-F09-AC02; BR BR-029; Lake rules BR-411, BR-413, ST-60, VAL-137, VAL-139.
+
 ## Story 3: Dropdown options with descriptions
 
 **User Story**
@@ -217,6 +221,8 @@ Whether a transferability answer is permitted (M1-F10); the Obligations preview 
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-5, CC-7. PRD M1-F09 SF03, FR-046, BR-030, AC03 (TS-123, TS-124). Depends on story 2.
+
+**Traceability:** SF M1-F09-SF03; FR FR-046; AC M1-F09-AC03; BR BR-030, BR-032; Lake rules BR-412, BR-414, VAL-138.
 
 ## Story 4: Complete the profile, continue and go back to Terms
 
@@ -285,6 +291,8 @@ The Stakeholders step (M2); the Obligations calculation (M1-F13); the transferab
 
 CC-1 to CC-3, CC-6, CC-7. PRD M1-F09 SF04, FR-047, BR-031, AC04 (TS-128, TS-129). Depends on stories 1 to 3 and on M1-F03 (step rail and Termsheet).
 
+**Traceability:** SF M1-F09-SF04; FR FR-047; AC M1-F09-AC04; BR BR-031; Lake rules BR-413, BR-415, ST-61.
+
 ## Story 5: Unanswered dropdown keeps the profile blocked
 
 **User Story**
@@ -340,3 +348,5 @@ Showing the resolved preview numbers (M1-F13); the DLT popup (story 2); the tran
 **References & Dependencies**
 
 CC-1 to CC-3, CC-7. PRD M1-F09 SF05, FR-048, AC05 (TS-130). Depends on stories 1 and 2.
+
+**Traceability:** SF M1-F09-SF05; FR FR-048; AC M1-F09-AC05; BR BR-031; Lake rules BR-413, BR-415.

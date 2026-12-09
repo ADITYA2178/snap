@@ -1,14 +1,20 @@
 ---
 id: SPEC-m2-f02-okta-password-and-okta-verify-mfa
-companions: []
+companions:
+  - ../../context/features/m2-f02-okta-password-okta-verify-mfa-authentication.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f02-okta-password-okta-verify-mfa-authentication
+refs: [M2-F02-SF01, M2-F02-SF02, M2-F02-SF03, M2-F02-SF04, M2-F02-SF05]
+covers: [FR-218, FR-219, FR-220, FR-221, FR-222, FR-223, FR-224, FR-225, FR-226, FR-227, FR-228, FR-229, FR-230, FR-231, FR-232]
+acceptance: [M2-F02-AC01, M2-F02-AC02, M2-F02-AC03, M2-F02-AC04]
+planner_rules: [BR-104, BR-105]
 epic: FIBB-99157
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99157
 order: 16
 depends_on_specs:
   - spec-m2-f01-okta-sign-in-redirect-and-sso-session
-rules_touched: []
+rules_touched: [BR-152, BR-236, BR-237, BR-238, VAL-36, VAL-37, VAL-38]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

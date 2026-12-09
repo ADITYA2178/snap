@@ -75,6 +75,8 @@ The failure tests (stories 2 and 3).
 
 CC-1 to CC-3, CC-6. PRD M4-F03 SF01, FR-607, AC01. Depends on M4-F02, M3-F10.
 
+**Traceability:** SF M4-F03-SF01; FR FR-607; AC M4-F03-AC01; Lake rules BR-143, BR-347, BR-348.
+
 ## Story 2: A non-eligible trade is reverted, alerted and retried (T12), and approval or funds failures are handled (T13)
 
 **User Story**
@@ -133,6 +135,8 @@ The seven-scenario sweep (story 3).
 
 CC-1, CC-4, CC-6. PRD M4-F03 SF01, FR-607, AC01. Depends on story 1, M3-F11.
 
+**Traceability:** SF M4-F03-SF01; FR FR-607; AC M4-F03-AC01; Lake rules BR-143, BR-347.
+
 ## Story 3: All seven failure scenarios end safely, including the simulated-clock timeout
 
 **User Story**
@@ -189,6 +193,8 @@ The volume targets (story 4).
 
 CC-1, CC-5. PRD M4-F03 FR-607, AC02. Depends on M3-F11.
 
+**Traceability:** SF M4-F03-SF01; FR FR-607, FR-608; AC M4-F03-AC02; Lake rules BR-143, BR-350, VAL-93.
+
 ## Story 4: The volume targets and the safety metrics are shown from system records
 
 **User Story**
@@ -244,6 +250,8 @@ Production metrics.
 **References & Dependencies**
 
 CC-5. PRD M4-F03 FR-608, FR-609, AC02. Depends on stories 1 to 3, M3-F12.
+
+**Traceability:** SF M4-F03-SF02; FR FR-608, FR-609; AC M4-F03-AC02; Lake rules BR-146, BR-147, VAL-92, VAL-93.
 
 ## Story 5: Traceability and reconciliation (T14) pass on the UAT build, with the retest rule applied to fixes
 
@@ -302,3 +310,5 @@ A transaction-hash trace of obligations.
 **References & Dependencies**
 
 CC-1, CC-5. PRD M4-F03 SF02, FR-607, AC03. Depends on story 4, M3-F13, M3-F14.
+
+**Traceability:** SF M4-F03-SF02; FR FR-607; AC M4-F03-AC03; Lake rules BR-144, BR-349, VAL-94.

@@ -1,13 +1,19 @@
 ---
 id: SPEC-m1-f11-sign-in-and-session-audit
-companions: []
+companions:
+  - ../../context/features/m1-f11-sign-in-with-demo-credentials-session-audit.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f11-sign-in-with-demo-credentials-session-audit
+refs: [M1-F11-SF01, M1-F11-SF02, M1-F11-SF03]
+covers: [FR-053, FR-054, FR-055]
+acceptance: [M1-F11-AC01, M1-F11-AC02, M1-F11-AC03, M1-F11-AC04]
+planner_rules: [BR-036, BR-037]
 epic: FIBB-99157
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99157
 order: 11
 depends_on_specs: []
-rules_touched: []
+rules_touched: [BR-150, BR-362, BR-363, BR-364, BR-405, ST-40, ST-41, ST-42, VAL-110, VAL-111]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

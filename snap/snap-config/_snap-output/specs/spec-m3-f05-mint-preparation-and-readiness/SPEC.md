@@ -1,8 +1,14 @@
 ---
 id: SPEC-m3-f05-mint-preparation-and-readiness
-companions: []
+companions:
+  - ../../context/features/m3-f06-mint-preparation-readiness.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f06-mint-preparation-readiness
+refs: [M3-F06-SF01, M3-F06-SF02, M3-F06-SF03]
+covers: [FR-428, FR-429, FR-430, FR-431]
+acceptance: [M3-F06-AC01, M3-F06-AC02, M3-F06-AC03, M3-F06-AC04]
+planner_rules: [BR-210]
 epic: FIBB-99238
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99238
 order: 35
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m3-f04-smart-contract-code-preview-and-export
   - spec-m2-f14-erc-3643-suite-deployment-to-polygon-amoy
   - spec-m2-f15-allocated-investor-on-chain-registration
-rules_touched: []
+rules_touched: [BR-177, BR-178, BR-179, BR-180, BR-181, BR-182, BR-183, BR-184, VAL-2, VAL-3, VAL-4, ST-1, ST-2]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

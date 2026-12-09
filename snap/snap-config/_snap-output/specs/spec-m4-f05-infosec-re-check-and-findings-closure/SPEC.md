@@ -1,8 +1,14 @@
 ---
 id: SPEC-m4-f05-infosec-re-check-and-findings-closure
-companions: []
+companions:
+  - ../../context/features/m4-f05-infosec-re-check-findings-closure.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m4-f05-infosec-re-check-findings-closure
+refs: [M4-F05-SF01, M4-F05-SF02]
+covers: [FR-613, FR-614]
+acceptance: [M4-F05-AC01]
+planner_rules: []
 epic: FIBB-99270
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99270
 order: 49
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m2-f16-infosec-review-evidence-pack
   - spec-m3-f06-mint-execution-under-b-and-d-approval
   - spec-m3-f14-worker-signing-policy-and-chaininstruction-processing
-rules_touched: []
+rules_touched: [BR-169, BR-210, BR-211, BR-212, BR-213, VAL-22, ST-6, ST-69]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

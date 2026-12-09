@@ -76,6 +76,8 @@ Okta SSO and the fallback (M2); the Deal Calendar content (M1-F01); the header a
 
 CC-1 to CC-3, CC-6, CC-7. PRD M1-F11 SF01, FR-053, BR-036, BR-037, AC01. Depends on M1-F14 for environments and secrets and on M1-F01 for the Deal Calendar.
 
+**Traceability:** SF M1-F11-SF01; FR FR-053; AC M1-F11-AC01; BR BR-036, BR-037; Lake rules BR-150, BR-362, BR-363, BR-405, ST-40.
+
 ## Story 2: Refuse invalid credentials and unauthenticated access
 
 **User Story**
@@ -135,6 +137,8 @@ Okta (M2); session length and token lifetime values (CC-3); the audit record of 
 **References & Dependencies**
 
 CC-1 to CC-4, CC-6, CC-7. PRD M1-F11 SF03, FR-055, AC03, AC04. Depends on story 1.
+
+**Traceability:** SF M1-F11-SF03; FR FR-055; AC M1-F11-AC03, M1-F11-AC04; BR BR-037; Lake rules ST-42, VAL-110, VAL-111.
 
 ## Story 3: Session event audit and Sign out
 
@@ -199,3 +203,5 @@ Audit viewing screens and the tamper-evident audit log; the deal audit trail bey
 **References & Dependencies**
 
 CC-1, CC-2, CC-5 to CC-7. PRD M1-F11 SF02, FR-054, AC02, AC04. Depends on stories 1 and 2.
+
+**Traceability:** SF M1-F11-SF02; FR FR-054, FR-055; AC M1-F11-AC02, M1-F11-AC04; Lake rules BR-364, ST-41.

@@ -1,15 +1,21 @@
 ---
 id: SPEC-m2-f12-rule-to-capability-mapping-and-token-configuration
-companions: []
+companions:
+  - ../../context/features/m2-f12-rule-to-capability-mapping-token-configuration.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f12-rule-to-capability-mapping-token-configuration
+refs: [M2-F12-SF01, M2-F12-SF02, M2-F12-SF03]
+covers: [FR-299, FR-300, FR-301, FR-302, FR-303, FR-304]
+acceptance: [M2-F12-AC01, M2-F12-AC02]
+planner_rules: [BR-129, BR-130, BR-131]
 epic: FIBB-99202
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99202
 order: 26
 depends_on_specs:
   - spec-m1-f13-german-law-obligations-derivation
   - spec-m2-f07-transfer-notes-compliance-controls-and-step-completion
-rules_touched: []
+rules_touched: [BR-173, BR-174, BR-175, BR-176, VAL-1]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

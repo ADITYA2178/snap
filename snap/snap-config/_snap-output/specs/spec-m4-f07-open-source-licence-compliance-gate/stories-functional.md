@@ -75,6 +75,8 @@ Legal interpretation of a licence (CC-1).
 
 CC-1, CC-3. PRD M4-F07 SF01, FR-619, AC01. Depends on M2-F14.
 
+**Traceability:** SF M4-F07-SF01; FR FR-619; AC M4-F07-AC01; BR BR-302; Lake rules BR-170, BR-247, VAL-42.
+
 ## Story 2: The eleven NonCommercial modules are confirmed absent and the GPL separation check is recorded
 
 **User Story**
@@ -131,6 +133,8 @@ Writing the replacement modules.
 
 CC-1, CC-2. PRD M4-F07 SF01, BR-301. Depends on story 1.
 
+**Traceability:** SF M4-F07-SF01; BR BR-301; Lake rules BR-246, BR-248.
+
 ## Story 3: The CycloneDX SBOM for the contract layer is produced on each release candidate and included in the pack
 
 **User Story**
@@ -185,6 +189,8 @@ The application SBOM (M1-F14).
 **References & Dependencies**
 
 CC-4. PRD M4-F07 SF02, FR-620, AC02. Depends on M1-F14, story 1.
+
+**Traceability:** SF M4-F07-SF02; FR FR-620; AC M4-F07-AC02; Lake rules VAL-43.
 
 ## Story 4: The production-implementation decision paper is delivered and S&P's decision is recorded
 
@@ -241,3 +247,5 @@ Choosing the route (CC-6).
 **References & Dependencies**
 
 CC-5, CC-6. PRD M4-F07 SF03, FR-621. Depends on story 3.
+
+**Traceability:** SF M4-F07-SF03; FR FR-621; BR BR-302; Lake rules BR-247, BR-249.

@@ -1,0 +1,52 @@
+# SnapCT Ignore File
+# Directories and files listed here will be skipped during codebase scanning.
+# Syntax follows .gitignore conventions.
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+__pycache__/
+
+# Build output
+dist/
+build/
+out/
+target/
+.next/
+
+# SnapCT's own installed footprint — scan the app, not the tool that's
+# documenting it. Also enforced as a floor in snapct/tools/*.py, so this
+# still applies even if these lines are edited out.
+_snap-output/
+snapct-output/
+snapct/
+.claude/
+.snapct/
+
+# SnapCT self-test fixtures — whole fake projects (a Gemfile, a dozen
+# package.json files, an abp.json). Scanning them would fingerprint this
+# project as whichever framework a fixture declares. `snapct init` does not
+# copy them, so this line only matters if you cloned or copied them in.
+snapct/tools/fixtures/
+
+# Version control
+.git/
+
+# Environment and secrets
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/

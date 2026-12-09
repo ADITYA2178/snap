@@ -78,6 +78,8 @@ The signing and sending (M3-F15); the screen (M3).
 
 CC-1, CC-3, CC-4, CC-6, CC-7. PRD M2-F14 SF01, FR-309, FR-315, BR-135, BR-136, AC01. Depends on M2-F13.
 
+**Traceability:** SF M2-F14-SF01; FR FR-309, FR-315; AC M2-F14-AC01; BR BR-135, BR-136; Lake rules BR-386, BR-387, VAL-126.
+
 ## Story 2: Deployment progress is delivered as a status and percentage
 
 **User Story**
@@ -134,6 +136,8 @@ The progress screen (M3) and retry (M3-F15).
 
 CC-3 to CC-5, CC-7. PRD M2-F14 SF01, FR-309, AC01, D-021. Depends on story 1.
 
+**Traceability:** SF M2-F14-SF01; FR FR-309; AC M2-F14-AC01.
+
 ## Story 3: One ERC-3643 suite is deployed per deal from the manifest
 
 **User Story**
@@ -184,6 +188,8 @@ Mint, shared contracts and registration of investors (M3, M2-F15).
 **References & Dependencies**
 
 CC-1 to CC-3, CC-5, CC-7. PRD M2-F14 SF02, FR-310, BR-134, BR-135, AC01. Depends on M2-F12.
+
+**Traceability:** SF M2-F14-SF02; FR FR-310; AC M2-F14-AC01; BR BR-134, BR-135; Lake rules BR-385, BR-386, BR-390.
 
 ## Story 4: The chain adapter isolates the network and refuses a wrong or mainnet chain id
 
@@ -242,6 +248,8 @@ Production deployment.
 
 CC-2, CC-4, CC-5, CC-7. PRD M2-F14 SF03, FR-311, FR-312, BR-134, AC02. Depends on M1-F14, M1-F07.
 
+**Traceability:** SF M2-F14-SF03; FR FR-311, FR-312; AC M2-F14-AC02; BR BR-134; Lake rules BR-385, BR-388, VAL-125.
+
 ## Story 5: Deployment evidence is written back to the deal
 
 **User Story**
@@ -293,6 +301,8 @@ The display of the evidence in the Code Deployment screen (M3).
 
 CC-2 to CC-5, CC-7. PRD M2-F14 SF04, FR-313, AC01. Depends on story 3.
 
+**Traceability:** SF M2-F14-SF04; FR FR-313; AC M2-F14-AC01; Lake rules BR-389.
+
 ## Story 6: The supply cap is frozen at the allocation total divided by the Multiple denomination
 
 **User Story**
@@ -343,3 +353,5 @@ Mint (M3).
 **References & Dependencies**
 
 CC-1, CC-3 to CC-7. PRD M2-F14 SF05, FR-314, BR-135, AC03. Depends on M2-F09, M2-F13.
+
+**Traceability:** SF M2-F14-SF05; FR FR-314; AC M2-F14-AC03; BR BR-135; Lake rules BR-386, VAL-127.

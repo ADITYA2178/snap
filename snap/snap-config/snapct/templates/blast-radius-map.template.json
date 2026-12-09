@@ -1,0 +1,43 @@
+{
+  "generated": "[YYYY-MM-DD]",
+  "source_commit": "[git-commit-hash]",
+  "scope_note": "Snapshot for migration planning and pre-major-PR impact analysis. Re-run step-05 to refresh cross-module imports before significant changes. Not a substitute for nx/jest --findRelatedTests or similar static analysis tools in CI.",
+  "analysis": {
+    "edge_strategy": "[import-resolution | declared | symbol-heuristic | mixed]",
+    "languages_resolved": ["[ts]", "[js]"],
+    "files_scanned": "[N]",
+    "files_resolved": "[N]",
+    "boundary_coverage": { "mapped": "[N]", "total": "[N]", "excluded": "[N]" }
+  },
+  "module_boundaries": {
+    "[module-name]": {
+      "owns_files": {
+        "glob": "[src/modules/module-name/**]",
+        "type": "[feature-module | shared-utility | config | infrastructure | unclassified]"
+      },
+      "imports_from_shared": [
+        {
+          "file": "[src/common/some-utility.ts]",
+          "imported_by": [
+            "[src/modules/module-name/some-file.ts]"
+          ],
+          "evidence": "[import | declared | symbol]"
+        }
+      ],
+      "imports_from_modules": [
+        {
+          "module": "[other-module-name]",
+          "via": "[src/modules/other-module/exported-service.ts]",
+          "imported_by": [
+            "[src/modules/module-name/some-service.ts]"
+          ],
+          "evidence": "[import | declared | symbol]"
+        }
+      ],
+      "test_files": {
+        "unit": "[src/modules/module-name/**/*.spec.ts]",
+        "e2e": "[test/e2e/module-name/**/*.e2e-spec.ts]"
+      }
+    }
+  }
+}

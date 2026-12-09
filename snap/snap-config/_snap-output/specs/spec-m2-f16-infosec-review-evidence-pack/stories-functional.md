@@ -77,6 +77,8 @@ Fixing findings; the report for M3 and M4 (CC-6).
 
 CC-1, CC-2, CC-4, CC-6, CC-7. PRD M2-F17 SF02, FR-331, AC02, D-035. Depends on M1-F14.
 
+**Traceability:** SF M2-F17-SF02; FR FR-331; AC M2-F17-AC02; Lake rules BR-335, BR-336.
+
 ## Story 2: The control evidence matrix has a row for every control
 
 **User Story**
@@ -138,6 +140,8 @@ The evidence itself, produced by the owning features.
 
 CC-3, CC-4, CC-7. PRD M2-F17 SF01, FR-330, BR-143, AC01. Depends on M1-F14.
 
+**Traceability:** SF M2-F17-SF01; FR FR-330; AC M2-F17-AC01; BR BR-143; Lake rules BR-333, BR-337, VAL-86.
+
 ## Story 3: The pack includes the architecture and operations documents
 
 **User Story**
@@ -191,6 +195,8 @@ Writing the system architecture itself.
 **References & Dependencies**
 
 CC-3, CC-5, CC-6. PRD M2-F17 SF03, FR-332, AC02. Depends on M2-F14.
+
+**Traceability:** SF M2-F17-SF03; FR FR-332; AC M2-F17-AC02; Lake rules VAL-87.
 
 ## Story 4: Findings are logged and the pack meets the gate without secrets
 
@@ -247,3 +253,5 @@ Fixing findings; the re-check.
 **References & Dependencies**
 
 CC-3 to CC-7. PRD M2-F17 SF04, FR-333 as amended, BR-143 to BR-145, AC01. Depends on M2-F14.
+
+**Traceability:** SF M2-F17-SF04; FR FR-333; AC M2-F17-AC01, M2-F17-AC02; BR BR-143, BR-144, BR-145; Lake rules BR-333, BR-334, BR-335, VAL-87.

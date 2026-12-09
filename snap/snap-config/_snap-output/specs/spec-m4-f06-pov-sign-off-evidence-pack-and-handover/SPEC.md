@@ -1,8 +1,14 @@
 ---
 id: SPEC-m4-f06-pov-sign-off-evidence-pack-and-handover
-companions: []
+companions:
+  - ../../context/features/m4-f06-pov-sign-off-evidence-pack-handover.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m4-f06-pov-sign-off-evidence-pack-handover
+refs: [M4-F06-SF01, M4-F06-SF02, M4-F06-SF03]
+covers: [FR-615, FR-616, FR-617]
+acceptance: [M4-F06-AC01]
+planner_rules: []
 epic: FIBB-99277
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99277
 order: 50
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m4-f03-uat-wave-2-atomic-settlement
   - spec-m4-f05-infosec-re-check-and-findings-closure
   - spec-m4-f07-open-source-licence-compliance-gate
-rules_touched: []
+rules_touched: [BR-144, BR-145, BR-153, BR-255, BR-256, BR-257, VAL-48, VAL-49, VAL-50]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

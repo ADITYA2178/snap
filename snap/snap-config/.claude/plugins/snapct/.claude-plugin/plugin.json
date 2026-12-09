@@ -1,0 +1,9 @@
+{
+  "name": "snapct",
+  "version": "3.4.0",
+  "description": "SnapCT context lake generator \u2014 Carter, your codebase documentation agent.",
+  "author": {
+    "name": "Indexnine"
+  },
+  "hooks": "./hooks/hooks.json"
+}

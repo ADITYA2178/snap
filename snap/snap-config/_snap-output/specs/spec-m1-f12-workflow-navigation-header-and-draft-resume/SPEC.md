@@ -1,15 +1,21 @@
 ---
 id: SPEC-m1-f12-workflow-navigation-header-and-draft-resume
-companions: []
+companions:
+  - ../../context/features/m1-f12-workflow-navigation-deal-header-draft-save-resume.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f12-workflow-navigation-deal-header-draft-save-resume
+refs: [M1-F12-SF01, M1-F12-SF02, M1-F12-SF03, M1-F12-SF04, M1-F12-SF05, M1-F12-SF06]
+covers: [FR-056, FR-057, FR-058, FR-059, FR-060, FR-061]
+acceptance: [M1-F12-AC01, M1-F12-AC02, M1-F12-AC03, M1-F12-AC04, M1-F12-AC05]
+planner_rules: [BR-038, BR-039]
 epic: FIBB-99183
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99183
 order: 12
 depends_on_specs:
   - spec-m1-f02-open-and-create-deal
   - spec-m1-f03-termsheet-workspace-and-gating
-rules_touched: []
+rules_touched: [BR-144, BR-151, BR-155, BR-275, BR-276, BR-277, ST-11, VAL-62, VAL-63]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

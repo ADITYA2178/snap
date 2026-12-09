@@ -1,14 +1,20 @@
 ---
 id: SPEC-m2-f09-allocation-rows-validation-and-reconciliation
-companions: []
+companions:
+  - ../../context/features/m2-f09-allocation-rows-validation-reconciliation.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f09-allocation-rows-validation-reconciliation
+refs: [M2-F09-SF01, M2-F09-SF02, M2-F09-SF03, M2-F09-SF04]
+covers: [FR-278, FR-279, FR-280, FR-281, FR-282, FR-283, FR-284, FR-285, FR-286]
+acceptance: [M2-F09-AC01, M2-F09-AC02, M2-F09-AC03, M2-F09-AC04, M2-F09-AC05]
+planner_rules: [BR-122, BR-123, BR-124]
 epic: FIBB-99208
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99208
 order: 23
 depends_on_specs:
   - spec-m2-f08-allocation-record-and-system-generated-fields
-rules_touched: []
+rules_touched: [BR-160, BR-166, BR-416, BR-417, BR-418, BR-419, BR-420, BR-421, BR-430, VAL-140, VAL-141, VAL-142, VAL-143, VAL-144, VAL-145, VAL-146, ST-63, ST-64, ST-65, ST-66, ST-67, ST-68]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

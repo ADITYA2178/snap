@@ -69,6 +69,8 @@ A screen, panel or new step; linking obligations to chain transactions.
 
 CC-1 to CC-4. PRD M3-F14 SF01, FR-469, AC01. Depends on M3-F02, M2-F12.
 
+**Traceability:** SF M3-F14-SF01; FR FR-469; AC M3-F14-AC01; Lake rules BR-144, BR-149, BR-150, BR-185, BR-186.
+
 ## Story 2: An overridden obligation returns its rule and override status only
 
 **User Story**
@@ -118,6 +120,8 @@ Editing or withdrawing an override (M3-F02).
 **References & Dependencies**
 
 CC-2, CC-3. PRD M3-F14 FR-469; user answers. Depends on story 1, M3-F02.
+
+**Traceability:** SF M3-F14-SF01; FR FR-469; Lake rules BR-187.
 
 ## Story 3: The trace carries the audit verify result, and unauthenticated calls are refused
 
@@ -173,3 +177,5 @@ A Verify now action or a verify screen.
 **References & Dependencies**
 
 CC-1, CC-3. PRD M3-F14 FR-470, AC01. Depends on M3-F12.
+
+**Traceability:** FR FR-470; AC M3-F14-AC01; Lake rules BR-144, VAL-5.

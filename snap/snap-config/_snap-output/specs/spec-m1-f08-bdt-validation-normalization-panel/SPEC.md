@@ -1,8 +1,14 @@
 ---
 id: SPEC-m1-f08-bdt-validation-normalization-panel
-companions: []
+companions:
+  - ../../context/features/m1-f08-bdt-validation-normalization-panel.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f08-bdt-validation-normalization-panel
+refs: [M1-F08-SF01, M1-F08-SF02, M1-F08-SF03]
+covers: [FR-040, FR-041, FR-042]
+acceptance: [M1-F08-AC01, M1-F08-AC02]
+planner_rules: [BR-027, BR-028]
 epic: FIBB-99166
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99166
 order: 8
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m1-f03-termsheet-workspace-and-gating
   - spec-m1-f04-identifier-isin-lei-validation
   - spec-m1-f05-economic-terms-validation
-rules_touched: []
+rules_touched: [BR-239, BR-240, BR-241, BR-242, BR-243, BR-244, BR-245, ST-8, VAL-39, VAL-40, VAL-41]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

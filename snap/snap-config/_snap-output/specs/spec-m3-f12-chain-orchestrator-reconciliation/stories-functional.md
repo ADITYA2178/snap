@@ -74,6 +74,8 @@ The matching (story 3).
 
 CC-2. PRD M3-F13 SF01, FR-465. Depends on M3-F12.
 
+**Traceability:** SF M3-F13-SF01; FR FR-465; Lake rules BR-168, BR-317.
+
 ## Story 2: Forged logs are rejected
 
 **User Story**
@@ -134,6 +136,8 @@ Matching to instructions (story 3).
 
 CC-2. PRD M3-F13 SF01, FR-466, AC01. Depends on story 1.
 
+**Traceability:** SF M3-F13-SF01; FR FR-466; AC M3-F13-AC01; Lake rules BR-168, BR-318, VAL-82, VAL-83.
+
 ## Story 3: Every instruction is matched to exactly one event across the four event groups
 
 **User Story**
@@ -188,6 +192,8 @@ Alerts (story 4); the worker and the pipeline (M3-F15).
 **References & Dependencies**
 
 CC-3. PRD M3-F13 SF02, FR-467, FR-468. Depends on story 2, M3-F11.
+
+**Traceability:** SF M3-F13-SF02; FR FR-467, FR-468; Lake rules BR-319, BR-320.
 
 ## Story 4: Missing and unexpected events raise alerts
 
@@ -251,6 +257,8 @@ A reconciliation screen (CC-5).
 
 CC-3 to CC-5. PRD M3-F13 SF03, FR-467. Depends on story 3.
 
+**Traceability:** SF M3-F13-SF03; FR FR-467; Lake rules BR-323.
+
 ## Story 5: A completed deal reconciles to 100%, and the result is written to the audit chain
 
 **User Story**
@@ -311,3 +319,5 @@ A screen for the result (CC-5); validation on the UAT build (M4).
 **References & Dependencies**
 
 CC-1, CC-3 to CC-6. PRD M3-F13 FR-468, AC02. Depends on stories 3 and 4, M3-F12.
+
+**Traceability:** SF M3-F13-SF02; FR FR-468; AC M3-F13-AC02; Lake rules BR-321, BR-322, BR-324.

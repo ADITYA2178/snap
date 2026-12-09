@@ -78,6 +78,8 @@ Okta enrolment and provisioning; password rules and reset; retry and lock-out li
 
 CC-1, CC-3 to CC-7. PRD M2-F02 SF01, FR-218..221, AC01 (TS-021..025). Depends on M2-F01 (username submission).
 
+**Traceability:** SF M2-F02-SF01; FR FR-218, FR-219, FR-220, FR-221; AC M2-F02-AC01; Lake rules BR-236, BR-238, VAL-36, VAL-37.
+
 ## Story 2: Security method selection
 
 **User Story**
@@ -139,6 +141,8 @@ Other factor types; Okta enrolment of a device; the code and push outcomes (stor
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M2-F02 SF02, FR-222..225, BR-104, BR-105, AC02 (TS-026..029). Depends on story 1.
 
+**Traceability:** SF M2-F02-SF02; FR FR-222, FR-223, FR-224, FR-225; AC M2-F02-AC02; BR BR-104, BR-105; Lake rules BR-236, BR-237.
+
 ## Story 3: Okta Verify code verification
 
 **User Story**
@@ -199,6 +203,8 @@ Retry and lock-out limits (CC-4); push verification (story 4); Okta enrolment.
 **References & Dependencies**
 
 CC-1 to CC-5, CC-7. PRD M2-F02 SF03, FR-226..229, AC03 (TS-030..033). Depends on story 2.
+
+**Traceability:** SF M2-F02-SF03; FR FR-226, FR-227, FR-228, FR-229; AC M2-F02-AC03; Lake rules BR-236, BR-237, VAL-38.
 
 ## Story 4: Okta Verify push verification and the full sign-in journey
 
@@ -265,3 +271,5 @@ Session establishment, the return and sign out (M2-F01); other factor types; Okt
 **References & Dependencies**
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M2-F02 SF04, SF05, FR-230..232, BR-104, AC04 (TS-034..036). Depends on story 2 and on M2-F01 (return and session).
+
+**Traceability:** SF M2-F02-SF04, M2-F02-SF05; FR FR-230, FR-231, FR-232; AC M2-F02-AC04; BR BR-104; Lake rules BR-152, BR-236, BR-237, BR-238.

@@ -76,6 +76,8 @@ A prescribed identifier pattern beyond incrementing and unique; user entry of id
 
 CC-1, CC-2, CC-4, CC-5, CC-6. PRD M1-F04 SF01, FR-022 and AC01 as amended (TS-046..049). Depends on M1-F03 story 2 (generated read-only Deal ID and Tranche ID on the Termsheet). This story owns the generation and uniqueness rule that M1-F03 story 2 defers to M1-F04.
 
+**Traceability:** SF M1-F04-SF01; FR FR-022; AC M1-F04-AC01; BR BR-015; Lake rules BR-300, BR-304, VAL-74.
+
 
 ## Story 2: ISIN validation
 
@@ -157,6 +159,8 @@ Modulus-10 check digit and ISIN existence lookup (non-goals); showing results in
 **References & Dependencies**
 
 CC-1, CC-2, CC-3, CC-4, CC-5, CC-6, CC-7. PRD M1-F04 SF02, FR-023, BR-012, BR-013, AC02 as amended (TS-050..054, check-digit cases removed). Depends on M1-F03 for the counter and Continue. M1-F03 story 5 Load Test Data loads a valid ISIN with status 'Normalized'.
+
+**Traceability:** SF M1-F04-SF02; FR FR-023; AC M1-F04-AC02; BR BR-012, BR-013; Lake rules BR-160, BR-301, BR-302, VAL-75, VAL-77, ST-21, ST-22, ST-23.
 
 
 ## Story 3: Issuer LEI validation
@@ -240,6 +244,8 @@ LEI checksum validation (D-024); LEI existence lookup; the optional Bill & Deliv
 
 CC-1, CC-2, CC-3, CC-4, CC-5, CC-6, CC-7. PRD M1-F04 SF03, FR-024, BR-012, BR-013, AC03 (TS-055..059). Depends on M1-F03 for the counter and Continue. Story 4 reuses this LEI rule.
 
+**Traceability:** SF M1-F04-SF03; FR FR-024; AC M1-F04-AC03; BR BR-012, BR-013; Lake rules BR-160, BR-301, BR-302, VAL-76, VAL-77, ST-21, ST-22, ST-23.
+
 
 ## Story 4: Optional Bill & Deliver Agent LEI validation
 
@@ -311,3 +317,5 @@ The Bill & Deliver Agent name and its mandatory rule (BR-015, M1-F05..F07 and M1
 **References & Dependencies**
 
 CC-1, CC-2, CC-3, CC-4, CC-5, CC-6, CC-7. PRD M1-F04 SF04, FR-025, BR-014, AC04 (TS-060..063). Depends on story 3 (shared LEI rule and messages) and on M1-F03 for the counter and Continue.
+
+**Traceability:** SF M1-F04-SF04; FR FR-025; AC M1-F04-AC04; BR BR-014, BR-015; Lake rules BR-160, BR-301, BR-303, BR-304, VAL-76, VAL-77, ST-22, ST-23.

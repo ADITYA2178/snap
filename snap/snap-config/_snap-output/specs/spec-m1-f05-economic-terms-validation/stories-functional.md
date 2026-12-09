@@ -96,6 +96,8 @@ Normalizing or reformatting the amount; accepting M, K or B shorthand; any relat
 
 CC-1 to CC-7. PRD M1-F05 SF01, FR-026, FR-027, BR-016 and AC01, AC02 as amended (TS-064..067). Depends on M1-F03 (Termsheet screen, Blocking errors counter, Continue).
 
+**Traceability:** SF M1-F05-SF01; FR FR-026, FR-027; AC M1-F05-AC01, M1-F05-AC02; BR BR-016; Lake rules BR-160, BR-351, VAL-95, VAL-96, VAL-105, ST-37.
+
 ## Story 2: Minimum and Multiple denominations validation
 
 **User Story**
@@ -189,6 +191,8 @@ None beyond the product owner's rule that each value is at least 1000.
 
 CC-1 to CC-7. PRD M1-F05 SF02, FR-028, BR-016, BR-017 and AC03 as amended (TS-068..072). Depends on M1-F03.
 
+**Traceability:** SF M1-F05-SF02; FR FR-028; AC M1-F05-AC03; BR BR-016, BR-017; Lake rules BR-351, BR-352, VAL-97, VAL-98, VAL-99, VAL-100, VAL-105, ST-37.
+
 ## Story 3: Reoffer Price as percentage of par
 
 **User Story**
@@ -257,6 +261,8 @@ An upper limit on the price; showing the normalized value in the BDT panel (M1-F
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M1-F05 SF03, FR-029, BR-018 and AC04 (TS-073..076). Depends on M1-F03. The PRD's mention of normalizable values handled via the BDT panel belongs to M1-F08.
+
+**Traceability:** SF M1-F05-SF03; FR FR-029; AC M1-F05-AC04; BR BR-018; Lake rules BR-353, BR-355, VAL-101, VAL-102, VAL-105, ST-35, ST-37.
 
 ## Story 4: Fixed Coupon Rate validation and normalization
 
@@ -332,6 +338,8 @@ Floating coupon terms support; showing the normalized rate in the BDT panel (M1-
 
 CC-1 to CC-7. PRD M1-F05 SF04, FR-030, BR-018 and AC05 as amended (TS-077..080). Depends on M1-F03.
 
+**Traceability:** SF M1-F05-SF04; FR FR-030; AC M1-F05-AC05; BR BR-018; Lake rules BR-355, VAL-103, VAL-104, VAL-105, ST-36, ST-37.
+
 ## Story 5: Currency choice limited to EUR and USD
 
 **User Story**
@@ -372,3 +380,5 @@ Making Currency mandatory; removing the EUR default; additional currencies; curr
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-5, CC-6. PRD M1-F05 BR-019 (V2 Implemented, D-008). Depends on M1-F03.
+
+**Traceability:** BR BR-019; Lake rules BR-354.

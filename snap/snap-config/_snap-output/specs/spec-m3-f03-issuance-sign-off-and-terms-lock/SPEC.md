@@ -1,15 +1,21 @@
 ---
 id: SPEC-m3-f03-issuance-sign-off-and-terms-lock
-companions: []
+companions:
+  - ../../context/features/m3-f04-issuance-sign-off-terms-lock.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f04-issuance-sign-off-terms-lock
+refs: [M3-F04-SF01, M3-F04-SF02, M3-F04-SF03]
+covers: [FR-415, FR-416, FR-417, FR-418, FR-419, FR-420]
+acceptance: [M3-F04-AC01, M3-F04-AC02, M3-F04-AC03, M3-F04-AC04]
+planner_rules: [BR-202, BR-206, BR-207]
 epic: FIBB-99223
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99223
 order: 33
 depends_on_specs:
   - spec-m3-f01-review-step
   - spec-m3-f02-obligations-resolution-and-overrides
-rules_touched: []
+rules_touched: [BR-148, BR-406, BR-407, BR-408, BR-409, BR-410, VAL-132, VAL-133, VAL-134, VAL-135, VAL-136, ST-59]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

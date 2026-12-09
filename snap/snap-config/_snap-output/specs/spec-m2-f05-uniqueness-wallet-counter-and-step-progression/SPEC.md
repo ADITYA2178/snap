@@ -1,15 +1,21 @@
 ---
 id: SPEC-m2-f05-uniqueness-wallet-counter-and-step-progression
-companions: []
+companions:
+  - ../../context/features/m2-f05-uniqueness-wallet-counter-step-progression.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f05-uniqueness-wallet-counter-step-progression
+refs: [M2-F05-SF01, M2-F05-SF02, M2-F05-SF03, M2-F05-SF04]
+covers: [FR-251, FR-252, FR-253, FR-254, FR-255, FR-256, FR-257, FR-258, FR-259]
+acceptance: [M2-F05-AC01, M2-F05-AC02, M2-F05-AC03, M2-F05-AC04, M2-F05-AC05, M2-F05-AC06]
+planner_rules: [BR-111, BR-112, BR-113, BR-114]
 epic: FIBB-99193
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99193
 order: 19
 depends_on_specs:
   - spec-m2-f03-stakeholder-role-cards-and-derived-registrar
   - spec-m2-f04-stakeholder-field-validation
-rules_touched: []
+rules_touched: [BR-204, BR-205, BR-206, BR-207, BR-208, BR-209, VAL-16, VAL-17, VAL-18, VAL-19, VAL-20, VAL-21, ST-4, ST-5]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

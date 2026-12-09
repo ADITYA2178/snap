@@ -75,6 +75,8 @@ The Obligations step (M3-F02) and the Code Preview (M3-F05); the rail itself (M1
 
 CC-1 to CC-3, CC-7. PRD M3-F01 SF02, FR-403, AC03. Depends on M1-F12, M2-F11.
 
+**Traceability:** SF M3-F01-SF02; FR FR-403; AC M3-F01-AC03; Lake rules ST-27.
+
 ## Story 2: The five summary tiles equal the stored deal state
 
 **User Story**
@@ -137,6 +139,8 @@ Recording obligations and overrides (M3-F02).
 
 CC-1, CC-2, CC-4 to CC-7. PRD M3-F01 SF03, FR-404 as amended, AC04. Depends on M1-F12.
 
+**Traceability:** SF M3-F01-SF03; FR FR-404; AC M3-F01-AC04; Lake rules BR-312, BR-314, BR-315, BR-316.
+
 ## Story 3: Final Review of Terms shows the stored terms read-only
 
 **User Story**
@@ -196,6 +200,8 @@ The field rules (M1).
 
 CC-1, CC-2, CC-4, CC-5, CC-7. PRD M3-F01 SF01, FR-400, AC01. Depends on M1-F12.
 
+**Traceability:** SF M3-F01-SF01; FR FR-400; AC M3-F01-AC01; Lake rules BR-312.
+
 ## Story 4: Stakeholders and DLT details are shown without contract fields
 
 **User Story**
@@ -249,6 +255,8 @@ The stakeholder rules (M2-F03 to M2-F05); the DLT rules (M1-F07).
 
 CC-2, CC-4 to CC-7. PRD M3-F01 SF01, FR-400, AC01. Depends on M1-F12.
 
+**Traceability:** SF M3-F01-SF01; FR FR-400; AC M3-F01-AC01; Lake rules BR-311.
+
 ## Story 5: The Override Commentary Register lists each override
 
 **User Story**
@@ -300,6 +308,8 @@ Recording an override (M3-F02).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-7. PRD M3-F01 FR-402, AC04. Depends on M3-F02.
+
+**Traceability:** SF M3-F01-SF01; FR FR-402; AC M3-F01-AC04.
 
 ## Story 6: Edit opens the originating step and Review never changes data
 
@@ -356,3 +366,5 @@ The sign-off action (M3-F04); the step rules after an edit (earlier specs).
 **References & Dependencies**
 
 CC-1 to CC-3, CC-7. PRD M3-F01 SF02, FR-403, BR-200, AC03. Depends on M1-F12, M3-F04 for sign-off.
+
+**Traceability:** SF M3-F01-SF02; FR FR-403; AC M3-F01-AC03; BR BR-200; Lake rules BR-310, BR-312, BR-313, ST-28.

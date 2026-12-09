@@ -74,6 +74,8 @@ Chaining (story 2).
 
 CC-2. PRD M3-F12 SF01, FR-460, AC02. Depends on M1-F11, M3-F11.
 
+**Traceability:** SF M3-F12-SF01; FR FR-460; AC M3-F12-AC02; Lake rules BR-155.
+
 ## Story 2: The worker appends hash-chained entries from a genesis entry
 
 **User Story**
@@ -130,6 +132,8 @@ The worker itself (M3-F15).
 
 CC-2, CC-3. PRD M3-F12 SF02, FR-461, AC02. Depends on story 1.
 
+**Traceability:** SF M3-F12-SF02; FR FR-12, FR-461; AC M3-F12-AC02; Lake rules BR-154, BR-267, BR-268, ST-10.
+
 ## Story 3: The application database user cannot update or delete audit rows
 
 **User Story**
@@ -179,6 +183,8 @@ The tamper test as a privileged user (story 6).
 **References & Dependencies**
 
 CC-2, CC-3. PRD M3-F12 FR-462. Depends on story 1.
+
+**Traceability:** SF M3-F12-SF01; FR FR-462; Lake rules BR-153.
 
 ## Story 4: The latest hash is anchored to S3 Object Lock at each step's completion
 
@@ -235,6 +241,8 @@ Verifying the anchor (story 6).
 
 CC-2, CC-4. PRD M3-F12 SF03, FR-463. Depends on story 2.
 
+**Traceability:** SF M3-F12-SF03; FR FR-463; Lake rules BR-269.
+
 ## Story 5: One API exports audit rows for a start date and an end date
 
 **User Story**
@@ -289,6 +297,8 @@ A screen or download button (CC-5).
 **References & Dependencies**
 
 CC-1, CC-5, CC-6. PRD M3-F12 US01; user answers. Depends on story 2.
+
+**Traceability:** FR FR-464; Lake rules VAL-57.
 
 ## Story 6: The verify job fails on any altered row, with the tamper test as evidence
 
@@ -350,3 +360,5 @@ A verify button or screen (CC-5).
 **References & Dependencies**
 
 CC-1, CC-4, CC-5. PRD M3-F12 SF04, FR-464, AC01. Depends on stories 2 and 4.
+
+**Traceability:** SF M3-F12-SF04; FR FR-464; AC M3-F12-AC01; Lake rules VAL-55, VAL-56.

@@ -1,0 +1,831 @@
+# SnapCT machine state — the source of truth for task tracking.
+#
+# Written by the agent and read by `snapct status`. Every task's status, timestamps
+# and dependencies live here and ONLY here; `state-manifest.md` is the human-readable
+# companion holding the audit log and the decisions log.
+#
+# Rules:
+#   - Set a task to "in-progress" BEFORE starting it, and write this file to disk.
+#   - Set it to "done" (or "failed" with a note) after, and write this file again.
+#   - status values: pending | in-progress | done | skipped | failed
+#   - Never delete a task. Skipping is a status, not a deletion.
+#   - Keep this file valid YAML. `snapct status` parses it; a broken file breaks
+#     resume for the whole run.
+#
+# Per-task telemetry. Every task that completes carries a `metrics:` block, written in
+# the same disk write that sets it to "done" or "failed". This is part of the
+# task-completion contract, not an optional extra: `npx @snap/snapct stats` reports a
+# missing block as a gap, and a run with gaps cannot be used as a sizing baseline.
+# (Lakes built before telemetry existed have none; that is history, not a licence.)
+#
+#     - id: "arch-1"
+#       status: "done"
+#       started_at: "2026-08-31T09:12:04Z"
+#       completed_at: "2026-08-31T09:31:47Z"
+#       metrics:
+#         started_at: "..."      # optional — omit and stats uses the task's own
+#         finished_at: "..."     # started_at / completed_at above
+#                                # fractional seconds are allowed and wanted on
+#                                # anything short: "2026-08-31T09:12:04.233Z"
+#         dispatches: 3          # sub-agent dispatches this task made, shards included
+#         scratch_bytes: 41230   # bytes written under .scratch/ for this task
+#         tokens: {in: 128400, out: 6100}   # or {total: 134500} — see below
+#
+#   THE WINDOW IS THIS TASK'S OWN. Whichever pair stats ends up reading — the task's
+#   timestamps or the `metrics:` overrides — records when THIS task started and when it
+#   finished. When several tasks are dispatched together in a `parallel_group`, do not
+#   write the batch's window onto each member: five members all reading 09:00 → 14:00
+#   says five five-hour tasks where there was one five-hour batch, and no arithmetic
+#   downstream can undo it. `stats` detects and reports that pattern.
+#
+#   RESOLUTION. Whole-second timestamps are fine for a task that took minutes and
+#   useless for one that took milliseconds — a script call at 233ms and one at 151ms
+#   both record as zero, and their batch reports as having taken no time at all. Write
+#   fractional seconds ("2026-08-31T09:12:04.233Z") whenever the platform gives them to
+#   you. Nothing that reads these needs changing; `stats` already renders milliseconds.
+#
+#   The batch's own window needs no separate record — `stats` derives it as the union of
+#   its members' windows, and reports it beside their sum so the overlap is visible.
+#   Wall clock does not divide: five concurrent hours are five hours, not one each. What
+#   makes per-module cost derivable is tokens, which are additive and per-dispatch —
+#   which is why the block above is written on every task rather than on some of them.
+#
+#   `tokens:` ONLY where the platform actually reports sub-agent usage. Omit the key
+#   entirely elsewhere — never estimate it. Use whichever shape the platform gives you:
+#   `{in, out}` when it reports a split, or `{total: N}` when it reports one combined
+#   figure per sub-agent (Claude Code's Task result does exactly this). Never split a
+#   total into a made-up in/out — that is fabricated telemetry.
+#   `dispatches` and `scratch_bytes` are always available and are the portable proxies.
+#
+# Migrating a lake built with SnapCT 2.x? See SNAPCT.md § State management —
+# the agent converts the old state-manifest.md task blocks into this file once,
+# on first resume, then works from here.
+
+schema_version: "1.0.0"
+
+project: "snap-config"
+use_case: "greenfield"
+target_root: ""
+framework: ""
+created: "2026-12-09"
+last_updated: "2026-12-09"
+last_session_id: "s-20261209-f44691"
+overall_status: "review"  # not-started | in-progress | review | complete
+
+# ─── Tracks ───────────────────────────────────────────────────────────────
+# TRACK 0: Pre-flight Discovery (step-00-discovery.md)
+discovery:
+  step_file: "snapct/steps/step-00-discovery.md"
+
+  tasks:
+    - id: "disco-0"
+      name: "Confirm use case (brownfield / rewrite / greenfield)"
+      status: "done"
+      depends_on: []
+      output: "config.yaml use_case field"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: ""
+
+    - id: "disco-1"
+      name: "Detect target project location"
+      status: "skipped"
+      depends_on: ["disco-0"]
+      output: "config.yaml target_root"
+      started_at: null
+      completed_at: null
+      notes: "greenfield"
+
+    - id: "disco-1b"
+      name: "Build repository map (repo_map.py)"
+      status: "skipped"
+      depends_on: ["disco-1"]
+      output: "{output_root}/.cache/repo-map.json"
+      started_at: null
+      completed_at: null
+      notes: "greenfield"
+
+    - id: "disco-2"
+      name: "Detect tech stack and versions"
+      status: "skipped"
+      depends_on: ["disco-1b"]
+      output: "config.yaml framework, language, language_version, framework_version, stack_hints"
+      started_at: null
+      completed_at: null
+      notes: "greenfield"
+
+    - id: "disco-3"
+      name: "Stack compatibility check and user confirmation"
+      status: "skipped"
+      depends_on: ["disco-2"]
+      output: "Compatibility report surfaced to user; user confirmed config and confirmed to proceed"
+      started_at: null
+      completed_at: null
+      notes: "greenfield"
+
+    - id: "disco-4"
+      name: "Configure phase plan based on use case"
+      status: "done"
+      depends_on: ["disco-3"]
+      output: "Phase tasks marked skipped/active per use_case in this manifest"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: "brownfield and rewrite: mark every intake task skipped. greenfield: mark the prd, architecture, modules and how-tos tasks skipped"
+
+# TRACK 1g: Greenfield intake (step-01g-intake.md) — use_case: greenfield only
+# Replaces Phase 1. For brownfield and rewrite every task below is set to "skipped" in
+# disco-4. For greenfield the prd, architecture, modules and how-tos tasks are set to
+# "skipped" instead. A state.yaml with no `intake` track is read as "not applicable".
+# Merge mode (a brownfield lake with no prd/sources.md): the track runs for a brownfield lake
+# when the user runs `intake`; intake-2f is "skipped" for a greenfield lake.
+intake:
+  step_file: "snapct/steps/step-01g-intake.md"
+  output_dir: "{output_root}/prd/"
+  features_dir: "{output_root}/features/"
+
+  tasks:
+    - id: "intake-0"
+      name: "Scan planning folder, classify documents (checkpoint)"
+      status: "done"
+      depends_on: ["disco-0"]
+      output_section: "prd/sources.md (document table)"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      verified_by_user: true
+      notes: "planning_scan.py, then the person confirms type, version and rank of each file"
+
+    - id: "intake-1a"
+      name: "Shared docs agent: personas, roles, glossary"
+      status: "done"
+      depends_on: ["intake-0"]
+      output_section: "prd/personas/*.md, prd/glossary.md"
+      parallel_group: "intake-scan"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: ""
+      metrics:
+        dispatches: 1
+        scratch_bytes: 12551
+        tokens: {total: 66110}
+
+    - id: "intake-1b"
+      name: "Shared docs agent: product rules, constraints, integrations, NFR, assumptions"
+      status: "done"
+      depends_on: ["intake-0"]
+      output_section: "prd/product-rules.md, constraints.md, integrations.md, nfr.md, assumptions-log.md"
+      parallel_group: "intake-scan"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: ""
+      metrics:
+        dispatches: 1
+        scratch_bytes: 45161
+        tokens: {total: 132457}
+
+    - id: "intake-1c"
+      name: "Feature inventory agent: feature map, dependencies, release plan"
+      status: "done"
+      depends_on: ["intake-0"]
+      output_section: "scan result only — feeds the feature map checkpoint"
+      parallel_group: "intake-scan"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: ""
+      metrics:
+        dispatches: 1
+        scratch_bytes: 76280
+        tokens: {total: 120397}
+
+    - id: "intake-1e"
+      name: "Feature map checkpoint"
+      status: "done"
+      depends_on: ["intake-1a", "intake-1b", "intake-1c"]
+      output_section: "prd/index.md (feature map)"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      verified_by_user: true
+      notes: "One page per feature (F-nn). Features with no FSD get a row, not a page"
+
+    - id: "intake-2-cov"
+      name: "Coverage checklists (gate before the page agents)"
+      status: "done"
+      depends_on: ["intake-1e"]
+      output_section: ".scratch/intake/coverage.md"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: ""
+
+    - id: "intake-2c"
+      name: "Feature page agents, one per FSD, in parallel"
+      status: "done"
+      depends_on: ["intake-2-cov"]
+      output_dir: "{output_root}/features/"
+      parallel_group: null
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: "Every line is written as planned"
+      metrics:
+        dispatches: 51
+        scratch_bytes:   126828
+
+    - id: "intake-2f"
+      name: "Decision checkpoint (merge mode and update mode)"
+      status: "skipped"
+      depends_on: ["intake-2c"]
+      output_section: "features/*.md and prd/personas/*.md (plan: fields, confirmations), prd/intake-changes.md"
+      started_at: null
+      completed_at: null
+      verified_by_user: false
+      notes: "greenfield: no built lines, no decision checkpoint"
+
+    - id: "intake-2d"
+      name: "Product journey agent"
+      status: "done"
+      depends_on: ["intake-2c"]
+      output_section: "prd/product-journeys/*.md + journey table in prd/index.md"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: "6 product journeys UJ-95..UJ-100 (4 PRD journeys + 2 lifecycle-derived), 0 waiting rows"
+
+    - id: "intake-2e"
+      name: "Dependency table and source register"
+      status: "done"
+      depends_on: ["intake-2c", "intake-2f"]
+      output_section: "prd/index.md (dependency table), prd/sources.md"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      notes: "Dependency table (52 rows, 95 deps) and source register (1441 IDs) complete"
+
+    - id: "intake-3"
+      name: "Review: gap analysis, conflicts report, consistency check"
+      status: "done"
+      depends_on: ["intake-2d", "intake-2e"]
+      output_section: "all"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      review_findings: null
+      notes: "Gap analysis and conflicts report in prd/index.md; NFR rows merged (41); 2 rules added"
+
+    - id: "intake-4"
+      name: "Finalize: lake index, lake.yaml, open questions"
+      status: "done"
+      depends_on: ["intake-3"]
+      output_section: "lake-index.yaml, lake.yaml"
+      started_at: "2026-12-09T00:00:00Z"
+      completed_at: "2026-12-09T00:00:00Z"
+      verified_by_user: false
+      notes: "Lake index and lake.yaml written; user chose to answer open questions later with resolve"
+
+# TRACK 1: PRD Generation (step-01-prd.md)
+prd:
+  template_files:
+    - "snapct/templates/prd-index.template.md"
+    - "snapct/templates/user-role.template.md"
+    - "snapct/templates/product-journey.template.md"
+    - "snapct/templates/feature.template.md"
+    - "snapct/templates/product-rules.template.md"
+    - "snapct/templates/system-constraint-set.template.md"
+    - "snapct/templates/integration-point-set.template.md"
+    - "snapct/templates/nfr-set.template.md"
+    - "snapct/templates/assumptions-log.template.md"
+  output_dir: "{output_root}/prd/"
+  # personas/, product-journeys/, product-rules.md, glossary.md and the consolidated set files
+  # under prd/; one page per feature under features/ (a sibling of prd/, not inside it)
+  features_dir: "{output_root}/features/"
+
+  tasks:
+    - id: "prd-0"
+      name: "Orient and confirm scope"
+      status: "skipped"
+      depends_on: []
+      output_section: "prd/index.md (executive summary)"
+      started_at: null
+      completed_at: null
+      verified_by_user: false
+      notes: ""
+
+    - id: "prd-1a"
+      name: "Sub-agent A: Entry points and auth"
+      status: "skipped"
+      depends_on: ["prd-0"]
+      output_section: "prd/personas/*.md"
+      parallel_group: "prd-scan"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "prd-1b"
+      name: "Sub-agent B: Business logic and rules"
+      status: "skipped"
+      depends_on: ["prd-0"]
+      output_section: "scan result only — routed to the feature pages and product-rules.md"
+      parallel_group: "prd-scan"
+      started_at: null
+      completed_at: null
+      notes: "Writes no file. Its rules are routed by source_file at the feature-map checkpoint."
+
+    - id: "prd-1c"
+      name: "Sub-agent C: Integrations, data, and NFR signals"
+      status: "skipped"
+      depends_on: ["prd-0"]
+      output_section: "prd/integrations.md"
+      parallel_group: "prd-scan"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "prd-1e"
+      name: "Feature map checkpoint (a person confirms or edits the map)"
+      status: "skipped"
+      depends_on: ["prd-1a", "prd-1b", "prd-1c"]
+      output_section: "prd/index.md §4 (feature map)"
+      started_at: null
+      completed_at: null
+      verified_by_user: false
+      features_confirmed: null    # number of features in the confirmed map
+      entry_points_owned_once: null
+      notes: "Step 1.5. Halts until a person confirms. Nothing below runs before it. In an unattended run it takes the proposed map and logs it as an assumption."
+
+    - id: "prd-2b"
+      name: "Write prd/product-rules.md — rules every feature obeys"
+      status: "skipped"
+      depends_on: ["prd-1e"]
+      output_section: "prd/product-rules.md"
+      started_at: null
+      completed_at: null
+      confidence_summary: null
+      notes: "Written before the feature agents so they can cite these IDs. Extended after wave 2."
+
+    - id: "prd-2-fr-checklist"
+      name: "Build coverage checklists A and B (mandatory gate before the feature agents)"
+      status: "skipped"
+      depends_on: ["prd-1e"]
+      output_section: "prd/entry-point-inventory.md + permission model elements"
+      started_at: null
+      completed_at: null
+      notes: "Step 1.6 — mandatory coverage gate. prd-2c (the feature spec agents) must not start until this is done."
+
+    - id: "prd-2a"
+      name: "Fill prd/personas/*.md — personas and permissions"
+      status: "skipped"
+      depends_on: ["prd-1a"]
+      output_section: "prd/personas/*.md"
+      started_at: null
+      completed_at: null
+      confidence_summary: null    # e.g. "5 verified, 1 needs-confirmation, 0 assumed"
+      notes: ""
+
+    - id: "prd-2c"
+      name: "Feature spec agents (wave 2) — one features/{slug}.md each, in parallel"
+      status: "skipped"
+      depends_on: ["prd-2a", "prd-2b", "prd-2-fr-checklist"]     # needs personas + product rules + coverage gate
+      output_section: "features/*.md"
+      started_at: null
+      completed_at: null
+      confidence_summary: null
+      notes: "One sub-agent per feature (snapct/steps/agents/phase1-sa-feature.md). Afterwards: route product-rule candidates, check ownership, ids.py release + verify."
+
+    - id: "prd-1d"
+      name: "Sub-agent D: product journeys (wave 3)"
+      status: "skipped"
+      depends_on: ["prd-2c"]
+      output_section: "prd/product-journeys/*.md + journey table in prd/index.md"
+      parallel_group: null
+      started_at: null
+      completed_at: null
+      notes: "Dispatched after every feature page exists. Writes one product journey per file; writes the journey table to prd/index.md."
+
+    - id: "prd-2d"
+      name: "Fill prd/constraints.md — system constraints"
+      status: "skipped"
+      depends_on: ["prd-1b", "prd-1c"]
+      output_section: "prd/constraints.md"
+      started_at: null
+      completed_at: null
+      confidence_summary: null
+      notes: ""
+
+    - id: "prd-2-nfr"
+      name: "Fill prd/nfr.md — Non-Functional Requirements"
+      status: "skipped"
+      depends_on: ["prd-1c"]
+      output_section: "prd/nfr.md"
+      started_at: null
+      completed_at: null
+      confidence_summary: null
+      notes: ""
+
+    - id: "prd-2f"
+      name: "Fill prd/integrations.md — integration points"
+      status: "skipped"
+      depends_on: ["prd-1c"]
+      output_section: "prd/integrations.md"
+      started_at: null
+      completed_at: null
+      confidence_summary: null
+      notes: ""
+
+    - id: "prd-2h"
+      name: "Fill prd/product-journeys/*.md (one file per journey, from Sub-agent D)"
+      status: "skipped"
+      depends_on: ["prd-1d"]
+      output_dir: "{output_root}/prd/product-journeys/"
+      started_at: null
+      completed_at: null
+      notes: "Uses snapct/templates/product-journey.template.md, one file per discovered journey"
+
+    - id: "prd-2i"
+      name: "Fill prd/glossary.md"
+      status: "skipped"
+      depends_on: ["prd-2c"]
+      output_section: "prd/glossary.md"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "prd-2g"
+      name: "Fill prd/assumptions-log.md"
+      status: "skipped"
+      depends_on: ["prd-2a", "prd-2b", "prd-2c", "prd-2d", "prd-2-nfr", "prd-2f", "prd-2h", "prd-2i"]
+      output_section: "prd/assumptions-log.md"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "prd-3"
+      name: "Self-review and consistency check"
+      status: "skipped"
+      depends_on: ["prd-2g"]
+      output_section: "all"
+      started_at: null
+      completed_at: null
+      review_findings: null       # list of issues found
+      notes: ""
+
+    - id: "prd-4"
+      name: "User review and finalization"
+      status: "skipped"
+      depends_on: ["prd-3"]
+      output_section: "metadata"
+      started_at: null
+      completed_at: null
+      verified_by_user: false
+      notes: ""
+
+# TRACK 2: Architecture Documentation (step-02-architecture.md)
+architecture:
+  templates:
+    - "snapct/templates/architecture-index.template.md"
+    - "snapct/templates/data-model-index.template.md"
+    - "snapct/templates/data-entity.template.md"
+    - "snapct/templates/api-index.template.md"
+    - "snapct/templates/api-endpoint.template.md"
+    - "snapct/templates/deployment-guide.template.md"
+    - "snapct/templates/coding-conventions.template.md"
+    - "snapct/templates/modules-index.template.md"
+    - "snapct/templates/blast-radius-map.template.json"
+  output_files:
+    - "{output_root}/architecture/index.md"
+    - "{output_root}/architecture/deployment.md"
+    - "{output_root}/architecture/coding-conventions.md"
+    - "{output_root}/data-model/index.md"
+    - "{output_root}/data-model/entities/*.md"
+    - "{output_root}/api/index.md"
+    - "{output_root}/api/endpoints/*.md"
+    - "{output_root}/modules/index.md"
+    - "{output_root}/blast-radius-map.json"
+  
+  tasks:
+    - id: "arch-0"
+      name: "Orient and confirm scope"
+      status: "skipped"
+      depends_on: []
+      output_section: "architecture/index.md (system overview)"
+      started_at: null
+      completed_at: null
+      verified_by_user: false
+      notes: ""
+
+    - id: "arch-0b"
+      name: "Pre-digest pass: per-directory digests (SA-0, 1-3 instances)"
+      status: "skipped"
+      depends_on: ["arch-0"]
+      output: "{output_root}/.cache/digests/*.md"
+      started_at: null
+      completed_at: null
+      notes: "Skipped-with-note when repo-map.json is unavailable; the SA wave then reads source directly"
+
+    - id: "arch-1a"
+      name: "Sub-agent SA-1: Structure and stack"
+      status: "skipped"
+      depends_on: ["arch-0b"]
+      output_sections: ["§2", "§3", "§12", "§14"]
+      parallel_group: "arch-scan"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-1b"
+      name: "Sub-agent SA-2: APIs and flows"
+      status: "skipped"
+      depends_on: ["arch-0b"]
+      output_sections: ["§4", "§6", "§7", "§10", "§11"]
+      parallel_group: "arch-scan"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-1c"
+      name: "Sub-agent SA-3: Data and entities"
+      status: "skipped"
+      depends_on: ["arch-0b"]
+      output_sections: ["§8", "§9", "§13", "§18"]
+      parallel_group: "arch-scan"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-1d"
+      name: "Sub-agent SA-4: Security, infrastructure, and deployment topology"
+      status: "skipped"
+      depends_on: ["arch-0b"]
+      output_sections: ["§5", "§15", "§16", "§17"]
+      parallel_group: "arch-scan"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-1e"
+      name: "Sub-agent SA-5: Codebase assessment (tech debt, anti-patterns, security)"
+      status: "skipped"
+      depends_on: ["arch-0b"]
+      output_file: "{output_root}/assessment-report.md"
+      parallel_group: "arch-scan"
+      started_at: null
+      completed_at: null
+      notes: "Prescriptive report — the one document that surfaces issues, not just facts"
+
+    - id: "arch-2a"
+      name: "Fill architecture/index.md: §2 Tech stack + §3 Folder structure"
+      status: "skipped"
+      depends_on: ["arch-1a"]
+      output_file: "{output_root}/architecture/index.md"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-2b"
+      name: "Fill architecture/index.md: §4 High-level flow + §5 Service connectivity"
+      status: "skipped"
+      depends_on: ["arch-1b", "arch-1d"]
+      output_file: "{output_root}/architecture/index.md"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-2c"
+      name: "Fill data-model/: index.md (ER diagram, table inventory, coupling analysis) + entities/*.md"
+      status: "skipped"
+      depends_on: ["arch-1c"]
+      output_dir: "{output_root}/data-model/"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-2d"
+      name: "Fill api/: index.md (API inventory, common patterns) + endpoints/*.md (with sequence diagrams)"
+      status: "skipped"
+      depends_on: ["arch-1b", "arch-1c"]
+      output_dir: "{output_root}/api/"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-2e"
+      name: "Fill architecture/index.md: §6 System data flow + §7 User data flow + §8 Dependencies"
+      status: "skipped"
+      depends_on: ["arch-1b"]
+      output_file: "{output_root}/architecture/index.md"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-2f"
+      name: "Fill architecture/index.md §9 Security, and architecture/patterns.md (design patterns)"
+      status: "skipped"
+      depends_on: ["arch-1a", "arch-1c", "arch-1d"]
+      output_files:
+        - "{output_root}/architecture/index.md"
+        - "{output_root}/architecture/patterns.md"
+      started_at: null
+      completed_at: null
+      notes: "Design patterns go to a SEPARATE architecture/patterns.md (type: Design Pattern Set), per step-02 fill-order item 13 and steps/agents/phase2-sa-3.md; index.md §10 summarises and links to it. check_lake.py lists architecture/patterns.md in COMPANION_DOCS, so a lake without it is incomplete."
+
+    - id: "arch-2g"
+      name: "Fill architecture/deployment.md: local setup, infra, deployment diagram, env vars, CI/CD"
+      status: "skipped"
+      depends_on: ["arch-1a", "arch-1d"]
+      output_file: "{output_root}/architecture/deployment.md"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-2h"
+      name: "Fill architecture/coding-conventions.md: code org, naming, patterns, testing, API conventions"
+      status: "skipped"
+      depends_on: ["arch-1a", "arch-1c"]
+      output_file: "{output_root}/architecture/coding-conventions.md"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-2i"
+      name: "Fill modules/index.md: module list, flow diagrams, dependency matrix, extraction order"
+      status: "skipped"
+      depends_on: ["arch-1b", "arch-1c"]
+      output_file: "{output_root}/modules/index.md"
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "arch-2j"
+      name: "Generate blast-radius-map.json (merge SA-1 ownership + SA-2 imports + test globs)"
+      status: "skipped"
+      depends_on: ["arch-1a", "arch-1b"]
+      output_file: "{output_root}/blast-radius-map.json"
+      started_at: null
+      completed_at: null
+      notes: "Merges SA-1 module_file_ownership + SA-2 cross_module_imports; adds test file globs per module. Refreshable later via step-05-blast-radius-refresh.md."
+
+    - id: "arch-2k"
+      name: "Sub-agent SA-6: agents-candidates.md (under 40 AGENTS.md lines for Snap's snap-project-context)"
+      status: "skipped"
+      depends_on: ["arch-1e", "arch-2i", "arch-2j"]
+      output_file: "{output_root}/agents-candidates.md"
+      started_at: null
+      completed_at: null
+      notes: "Brownfield only. Companion document, not indexed. Distils the assessment report, blast-radius map and conventions."
+
+    - id: "arch-3"
+      name: "Self-review: diagrams valid, cross-references between documents consistent"
+      status: "skipped"
+      depends_on: ["arch-2a", "arch-2b", "arch-2c", "arch-2d", "arch-2e", "arch-2f", "arch-2g", "arch-2h", "arch-2i", "arch-2j", "arch-2k"]
+      started_at: null
+      completed_at: null
+      review_findings: null
+      notes: ""
+
+    - id: "arch-4"
+      name: "User review and finalization"
+      status: "skipped"
+      depends_on: ["arch-3"]
+      started_at: null
+      completed_at: null
+      verified_by_user: false
+      notes: ""
+
+# TRACK 2b: Module deep-dives (step-03-modules.md) — populated after architecture
+modules:
+  template_file: "snapct/templates/module.template.md"
+  output_dir: "{output_root}/modules/"
+  
+  # This section is populated AFTER architecture.md is complete.
+  # The agent discovers modules during arch-1b and lists them here.
+  # The user then selects which modules to document.
+  
+  discovered_modules: []
+  # Example after discovery:
+  # discovered_modules:
+  #   - name: "orders"
+  #     description: "Order management and lifecycle"
+  #     priority: "high"
+  #     selected: true
+  #   - name: "payments"
+  #     description: "Payment processing and gateway integration"
+  #     priority: "high"
+  #     selected: true
+  #   - name: "users"
+  #     description: "User accounts and authentication"
+  #     priority: "medium"
+  #     selected: false
+  #     skip_reason: "stable; no migration work planned this quarter"
+  #   - name: "notifications"
+  #     description: "Email and push notification dispatch"
+  #     priority: "low"
+  #     selected: false
+  #     skip_reason: "out of scope — confirmed with the team 2026-08-31"
+  #
+  # `skip_reason` is what separates a deliberate scope decision from an
+  # oversight, and it is the only thing that can tell them apart later. A
+  # module with `selected: false` and no `skip_reason` is a gap. step-04's
+  # CC-B06 reports the first as info and the second as a warning, so a large
+  # repo can be documented selectively without burying the verification
+  # report in warnings that are each technically correct and none of them
+  # defects. Record it machine-readable here — the prose note in
+  # state-manifest.md is for the human; this is what the check reads.
+
+  tasks: []
+  # Tasks are generated dynamically after module selection.
+  # For each selected module, the following tasks are created:
+  #
+  # - id: "mod-[name]-1a"
+  #   name: "Sub-agent A: [name] APIs and logic"
+  #   parallel_group: "mod-[name]-scan"
+  #   ...
+  # - id: "mod-[name]-1b"
+  #   name: "Sub-agent B: [name] data and config"
+  #   parallel_group: "mod-[name]-scan"
+  #   ...
+  # - id: "mod-[name]-2"
+  #   name: "Fill [name] module template"
+  #   depends_on: ["mod-[name]-1a", "mod-[name]-1b"]
+  #   ...
+  # - id: "mod-[name]-3"
+  #   name: "Review [name] module doc"
+  #   depends_on: ["mod-[name]-2"]
+  #   ...
+
+# TRACK 3: Verification and Versioning (step-04-verification.md)
+verification:
+  step_file: "snapct/steps/step-04-verification.md"
+  template_file: "snapct/templates/verification-report.template.md"
+  output_file: "{output_root}/verification-report.md"
+  version_file: "{output_root}/lake.yaml"
+  
+  tasks:
+    - id: "verify-1"
+      name: "Cross-document verification (PRD ↔ Architecture)"
+      status: "pending"
+      depends_on: ["prd-4", "arch-4", "intake-4"]    # PRD and architecture finalized, or intake for greenfield (skipped tasks count as settled)
+      output_file: "{output_root}/verification-report.md"
+      started_at: null
+      completed_at: null
+      findings_summary: null              # e.g. "2 critical, 5 warnings, 3 info"
+      notes: ""
+
+    - id: "verify-2"
+      name: "User review of verification findings"
+      status: "pending"
+      depends_on: ["verify-1"]
+      started_at: null
+      completed_at: null
+      verified_by_user: false
+      notes: ""
+
+    - id: "verify-3"
+      name: "Update lake.yaml and finalize baseline"
+      status: "pending"
+      depends_on: ["verify-2"]
+      output_file: "{output_root}/lake.yaml"
+      started_at: null
+      completed_at: null
+      notes: "Run lake_yaml.py write --status verified --verification-result pass --bump minor if verification passed"
+
+# TRACK 4: Guides (step-10-how-tos.md) — OPTIONAL Phase 5
+# Asked after verify-3 passes. If the operator says "skip" (or an unattended run takes the
+# default), every task below is set to "skipped" — never deleted.
+how-tos:
+  step_file: "snapct/steps/step-10-how-tos.md"
+  output_dir: "{output_root}/how-to/"
+
+  tasks:
+    - id: "how-1"
+      name: "Phase 5 question and gate (verified lake, open questions)"
+      status: "skipped"
+      depends_on: ["verify-3"]
+      started_at: null
+      completed_at: null
+      notes: "Ask: Generate developer how-to guides now? (yes / skip — default: skip)"
+
+    - id: "how-2"
+      name: "Research the lake for guide material"
+      status: "skipped"
+      depends_on: ["how-1"]
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "how-3"
+      name: "Select the guides to write"
+      status: "skipped"
+      depends_on: ["how-2"]
+      started_at: null
+      completed_at: null
+      notes: ""
+
+    - id: "how-4"
+      name: "Write the guides into how-to/"
+      status: "skipped"
+      depends_on: ["how-3"]
+      output_file: "{output_root}/how-to/"
+      started_at: null
+      completed_at: null
+      notes: "Each guide's frontmatter records lake_version and source_commits"
+
+    - id: "how-5"
+      name: "Check paths, commands and examples; write how-to/README.md"
+      status: "skipped"
+      depends_on: ["how-4"]
+      started_at: null
+      completed_at: null
+      notes: "Not part of Phase 4 verification"

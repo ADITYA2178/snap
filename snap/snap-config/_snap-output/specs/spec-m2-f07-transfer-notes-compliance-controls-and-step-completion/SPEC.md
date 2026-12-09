@@ -1,14 +1,20 @@
 ---
 id: SPEC-m2-f07-transfer-notes-compliance-controls-and-step-completion
-companions: []
+companions:
+  - ../../context/features/m2-f07-transfer-notes-compliance-controls-step-completion.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f07-transfer-notes-compliance-controls-step-completion
+refs: [M2-F07-SF01, M2-F07-SF02, M2-F07-SF03]
+covers: [FR-265, FR-266, FR-267, FR-268, FR-269, FR-270, FR-271]
+acceptance: [M2-F07-AC01, M2-F07-AC02, M2-F07-AC03]
+planner_rules: [BR-117, BR-118, BR-119]
 epic: FIBB-99202
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99202
 order: 21
 depends_on_specs:
   - spec-m2-f06-eligibility-policy-and-lock-up-controls
-rules_touched: []
+rules_touched: [BR-153, BR-165, BR-286, BR-287, BR-288, VAL-68, ST-14, ST-15, ST-16]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

@@ -1,8 +1,14 @@
 ---
 id: SPEC-m4-f04-end-to-end-hardening-and-regression
-companions: []
+companions:
+  - ../../context/features/m4-f04-end-to-end-hardening-regression.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m4-f04-end-to-end-hardening-regression
+refs: [M4-F04-SF01, M4-F04-SF02, M4-F04-SF03]
+covers: [FR-610, FR-611, FR-612]
+acceptance: [M4-F04-AC01, M4-F04-AC02]
+planner_rules: []
 epic: FIBB-99277
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99277
 order: 48
@@ -11,7 +17,7 @@ depends_on_specs:
   - spec-m4-f01-uat-environment-readiness-and-build-freeze
   - spec-m4-f02-uat-wave-1-deal-setup-through-mint
   - spec-m4-f03-uat-wave-2-atomic-settlement
-rules_touched: []
+rules_touched: [BR-214, BR-215, BR-216, BR-217, VAL-23, VAL-24]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

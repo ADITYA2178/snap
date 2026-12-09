@@ -95,6 +95,8 @@ The Trade Date and Settlement Date generation (M1-F03); the Blocking errors coun
 
 CC-1 to CC-4, CC-6 to CC-8. PRD M1-F06 SF01, FR-031, BR-020 and AC01 as amended (TS-085..088). Depends on M1-F03 (Termsheet screen, Trade Date, Blocking errors counter, Continue).
 
+**Traceability:** SF M1-F06-SF01; FR FR-031; AC M1-F06-AC01; BR BR-020; Lake rules BR-160, BR-376, BR-383, VAL-121, VAL-122.
+
 ## Story 2: Offering Type options and fixed Governing Law
 
 **User Story**
@@ -158,6 +160,8 @@ A default Offering Type; a Germany-only Listing Venue and moving Governing Law (
 
 CC-1 to CC-3, CC-5 to CC-8. PRD M1-F06 SF02, FR-032, BR-021, BR-024 and AC02 (TS-089..092). Depends on M1-F03 (Termsheet screen, Blocking errors counter).
 
+**Traceability:** SF M1-F06-SF02; FR FR-032; AC M1-F06-AC02; BR BR-021, BR-024; Lake rules BR-160, BR-377, BR-380, BR-382, BR-383, VAL-124.
+
 ## Story 3: Product Type classification
 
 **User Story**
@@ -217,6 +221,8 @@ Additional product types (SSA, ABS; D-025); a default Product Type; showing the 
 **References & Dependencies**
 
 CC-1 to CC-8. PRD M1-F06 SF03, FR-033, BR-022 and AC03 (TS-093..099). Depends on M1-F03 (Termsheet screen, Instrument & issuer section, Blocking errors counter, Continue, Load Test Data uses a permitted Product Type).
+
+**Traceability:** SF M1-F06-SF03; FR FR-033; AC M1-F06-AC03; BR BR-022; Lake rules BR-160, BR-378, BR-382, BR-383, VAL-123, VAL-124.
 
 ## Story 4: Use of Proceeds categories
 
@@ -282,6 +288,8 @@ Free-text use of proceeds (D-025); additional categories; showing the value in t
 
 CC-1 to CC-3, CC-5 to CC-8. PRD M1-F06 SF04, FR-034, BR-023 and AC04 (TS-113..118), default per the product owner. Depends on M1-F03 (Termsheet screen, Blocking errors counter, Continue).
 
+**Traceability:** SF M1-F06-SF04; FR FR-034; AC M1-F06-AC04; BR BR-023; Lake rules BR-160, BR-379, BR-382, BR-383, VAL-124.
+
 ## Story 5: Day Count Convention and Coupon Frequency enumerations
 
 **User Story**
@@ -338,3 +346,5 @@ Free-text entry; additional values; the Fixed Coupon Rate (M1-F05); showing the 
 **References & Dependencies**
 
 CC-1, CC-2, CC-5 to CC-8. PRD M1-F06 SF05 and FR-035 (Discussions V2 Implemented); defaults per the product owner. Depends on M1-F03 (Termsheet screen).
+
+**Traceability:** SF M1-F06-SF05; FR FR-035; Lake rules BR-160, BR-382, BR-384, VAL-124.

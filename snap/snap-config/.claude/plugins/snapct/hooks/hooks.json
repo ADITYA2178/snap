@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx --no-install @snap/snapct status --json 2>/dev/null || true",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const{execFileSync}=require('child_process'),fs=require('fs');try{if(!fs.existsSync('snapct/config.yaml')||!fs.existsSync('snapct/state.yaml'))process.exit(0);if(!/within_task_flush:\\s*true/.test(fs.readFileSync('snapct/config.yaml','utf8')))process.exit(0);const out=execFileSync('npx',['--no-install','@snap/snapct','status','--json'],{encoding:'utf8',stdio:['ignore','pipe','ignore']});const s=JSON.parse(out);if((s.totals&&s.totals['in-progress'])>0)console.log('SnapCT: '+s.totals['in-progress']+' task(s) still marked in-progress in snapct/state.yaml'+(s.next_task?' ('+s.next_task.id+')':'')+'. Flush partial scratch and update the task before ending the session \u2014 within_task_flush is on.');}catch(e){}\" 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

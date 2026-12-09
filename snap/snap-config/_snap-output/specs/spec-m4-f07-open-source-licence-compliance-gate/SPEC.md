@@ -1,14 +1,20 @@
 ---
 id: SPEC-m4-f07-open-source-licence-compliance-gate
-companions: []
+companions:
+  - ../../context/features/m4-f07-open-source-licence-compliance-gate.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m4-f07-open-source-licence-compliance-gate
+refs: [M4-F07-SF01, M4-F07-SF02, M4-F07-SF03]
+covers: [FR-619, FR-620, FR-621]
+acceptance: [M4-F07-AC01, M4-F07-AC02]
+planner_rules: [BR-301, BR-302]
 epic: FIBB-99270
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99270
 order: 51
 depends_on_specs:
   - spec-m2-f14-erc-3643-suite-deployment-to-polygon-amoy
-rules_touched: []
+rules_touched: [BR-170, BR-246, BR-247, BR-248, BR-249, VAL-42, VAL-43]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

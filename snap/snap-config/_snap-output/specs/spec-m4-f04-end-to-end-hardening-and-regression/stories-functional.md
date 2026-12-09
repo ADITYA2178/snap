@@ -74,6 +74,8 @@ Security tests (M4-F05).
 
 CC-1, CC-2, CC-5. PRD M4-F04 SF01, FR-610. Depends on M4-F01, M4-F02, M4-F03.
 
+**Traceability:** SF M4-F04-SF01; FR FR-610; Lake rules BR-216, BR-217.
+
 ## Story 2: The nightly stability is measured at above 90% over the final two sprints
 
 **User Story**
@@ -130,6 +132,8 @@ Fixing the application defects found (M4-F02, M4-F03).
 
 CC-3. PRD M4-F04 SF02, FR-611, AC01. Depends on story 1.
 
+**Traceability:** SF M4-F04-SF02; FR FR-611; AC M4-F04-AC01; Lake rules BR-214, BR-215, VAL-23.
+
 ## Story 3: The 15-minute demonstration run completes cleanly on the release candidate
 
 **User Story**
@@ -185,6 +189,8 @@ The closing demonstration for S&P.
 **References & Dependencies**
 
 CC-2, CC-5. PRD M4-F04 FR-612, AC02. Depends on story 1, M4-F01.
+
+**Traceability:** FR FR-612; AC M4-F04-AC02; Lake rules VAL-24.
 
 ## Story 4: The final regression gates the release freeze, and the release is tagged with a recorded pipeline block
 
@@ -244,3 +250,5 @@ Security remediation (M4-F05).
 **References & Dependencies**
 
 CC-4, CC-5. PRD M4-F04 SF03. Depends on stories 1 to 3, M4-F01.
+
+**Traceability:** SF M4-F04-SF03; Lake rules BR-216.

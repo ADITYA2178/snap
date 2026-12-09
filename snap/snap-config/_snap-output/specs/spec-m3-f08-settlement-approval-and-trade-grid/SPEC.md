@@ -1,15 +1,21 @@
 ---
 id: SPEC-m3-f08-settlement-approval-and-trade-grid
-companions: []
+companions:
+  - ../../context/features/m3-f09-settlement-approval-trade-grid.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f09-settlement-approval-trade-grid
+refs: [M3-F09-SF01, M3-F09-SF02, M3-F09-SF03, M3-F09-SF04, M3-F09-SF05]
+covers: [FR-14, FR-18, FR-441, FR-442, FR-443, FR-444, FR-445, FR-447]
+acceptance: [M3-F09-AC01, M3-F09-AC02, M3-F09-AC03, M3-F09-AC04]
+planner_rules: [BR-215, BR-216]
 epic: FIBB-99247
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99247
 order: 38
 depends_on_specs:
   - spec-m3-f06-mint-execution-under-b-and-d-approval
   - spec-m3-f07-mock-cash-funding-and-gas-top-up
-rules_touched: []
+rules_touched: [BR-338, BR-339, BR-340, BR-341, BR-342, BR-343, ST-32, ST-33, ST-34, VAL-88, VAL-89, VAL-90]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

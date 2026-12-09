@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f09-jurisdictional-profile-and-dlt-gating
-companions: []
+companions:
+  - ../../context/features/m1-f09-jurisdictional-profile-questionnaire-dlt-gating.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f09-jurisdictional-profile-questionnaire-dlt-gating
+refs: [M1-F09-SF01, M1-F09-SF02, M1-F09-SF03, M1-F09-SF04, M1-F09-SF05]
+covers: [FR-043, FR-044, FR-045, FR-046, FR-047, FR-048]
+acceptance: [M1-F09-AC01, M1-F09-AC02, M1-F09-AC03, M1-F09-AC04, M1-F09-AC05]
+planner_rules: [BR-029, BR-030, BR-031, BR-032]
 epic: FIBB-99174
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99174
 order: 9
 depends_on_specs:
   - spec-m1-f03-termsheet-workspace-and-gating
-rules_touched: []
+rules_touched: [BR-411, BR-412, BR-413, BR-414, BR-415, ST-60, ST-61, VAL-137, VAL-138, VAL-139]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

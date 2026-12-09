@@ -82,6 +82,8 @@ KMS signing keys, the chain adapter and production deployment (M2); release cand
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M1-F14 SF01, FR-066, FR-067, AC01 and the Definition of Done. No dependency on another M1 spec.
 
+**Traceability:** SF M1-F14-SF01; FR FR-066, FR-067; AC M1-F14-AC01; BR BR-044; Lake rules BR-272, BR-273.
+
 ## Story 2: Keep secrets out of the repository and CI
 
 **User Story**
@@ -140,6 +142,8 @@ Signing keys per on-chain role and KMS signing (M2); the milestone security repo
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M1-F14 SF02, FR-068, BR-043, AC02. Depends on story 1 for the pipeline.
 
+**Traceability:** SF M1-F14-SF02; FR FR-068; AC M1-F14-AC02; BR BR-043; Lake rules BR-271, BR-274, VAL-58.
+
 ## Story 3: Reject non-synthetic fixtures in the data-load script
 
 **User Story**
@@ -193,6 +197,8 @@ The demo deal dataset content and the obligation extract (other specs); masking 
 **References & Dependencies**
 
 CC-1, CC-4, CC-6, CC-7. PRD M1-F14 SF03, FR-069, BR-042, AC03. Depends on story 1.
+
+**Traceability:** SF M1-F14-SF03; FR FR-069; AC M1-F14-AC03; BR BR-042; Lake rules BR-270, VAL-59.
 
 ## Story 4: Confirm TLS, WAF-fronted CloudFront and private subnets
 
@@ -251,6 +257,8 @@ Production network design; penetration testing; the milestone security report pa
 **References & Dependencies**
 
 CC-1, CC-2, CC-5, CC-7. PRD M1-F14 SF04, FR-070, AC04. Depends on story 1.
+
+**Traceability:** SF M1-F14-SF04; FR FR-070; AC M1-F14-AC04.
 
 ## Story 5: Dependency pinning, SBOM, Dependabot and the vulnerability gate
 
@@ -324,3 +332,5 @@ The milestone security report pack (Wiz, Checkmarx, Dependabot, CodeQL) from M2;
 **References & Dependencies**
 
 CC-1 to CC-3, CC-6, CC-7. PRD M1-F14 SF05, FR-071, AC05. Depends on story 1.
+
+**Traceability:** SF M1-F14-SF05; FR FR-071; AC M1-F14-AC05; Lake rules VAL-60.

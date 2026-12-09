@@ -1,0 +1,20 @@
+# lake.yaml — written by snapct/tools/lake_yaml.py. Do not edit by hand.
+contract: "2.1.0"
+snapct_version: "3.4.0"
+generated: 2026-12-09
+branch: unknown
+use_case: greenfield
+plan_revision: 1
+planning:
+  root: docs
+source_commits: {}
+lake_version: "0.1.0"
+status: in-progress
+last_verified: "not yet verified"
+verification_result: "not yet run"
+profiles:
+  rules: { budget: 1500 }
+  feature: { budget: 10000 }
+  overview: { budget: 22000, files: [prd/index.md, prd/personas/, prd/product-journeys/, prd/product-rules.md, prd/nfr.md] }
+  requirements: { files: [overview, features/] }
+features: features/

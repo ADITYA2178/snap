@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f02-open-and-create-deal
-companions: []
+companions:
+  - ../../context/features/m1-f02-open-existing-deal-create-new-deal.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f02-open-existing-deal-create-new-deal
+refs: [M1-F02-SF01, M1-F02-SF02, M1-F02-SF03]
+covers: [FR-011, FR-012, FR-013]
+acceptance: [M1-F02-AC01, M1-F02-AC02]
+planner_rules: [BR-006, BR-007]
 epic: FIBB-99161
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99161
 order: 2
 depends_on_specs:
   - spec-m1-f01-deal-calendar-browse
-rules_touched: []
+rules_touched: [BR-152, BR-202, BR-203, VAL-15]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

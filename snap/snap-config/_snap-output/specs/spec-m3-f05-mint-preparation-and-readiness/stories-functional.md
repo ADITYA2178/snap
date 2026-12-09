@@ -72,6 +72,8 @@ The approval and the mint action (M3-F07).
 
 CC-1 to CC-3, CC-6, CC-7. PRD M3-F06 SF01, FR-428 as amended, AC02. Depends on M3-F05, M2-F14, M2-F15.
 
+**Traceability:** SF M3-F06-SF01; FR FR-428; AC M3-F06-AC02; BR BR-210; Lake rules BR-177, BR-178, BR-184, VAL-2, ST-1, ST-2.
+
 ## Story 2: Each condition is evaluated on the server from the stored state
 
 **User Story**
@@ -132,6 +134,8 @@ The refusal of a request (story 5).
 
 CC-1 to CC-4, CC-7. PRD M3-F06 SF01, FR-428, AC02. Depends on M3-F05, M2-F14, M2-F15.
 
+**Traceability:** SF M3-F06-SF01; FR FR-428; AC M3-F06-AC02; BR BR-210; Lake rules BR-177, VAL-2, ST-1.
+
 ## Story 3: The supply is the Final Issuance Amount in wei and equals the frozen cap
 
 **User Story**
@@ -187,6 +191,8 @@ The mint transaction (M3-F07).
 **References & Dependencies**
 
 CC-3, CC-5, CC-7. PRD M3-F06 SF03, FR-430 as amended, BR-210, AC01. Depends on M2-F14.
+
+**Traceability:** SF M3-F06-SF03; FR FR-430; AC M3-F06-AC01; BR BR-210; Lake rules BR-179, BR-180, VAL-3, ST-2.
 
 ## Story 4: The Mint Instruction Snapshot is shown only when READY
 
@@ -246,6 +252,8 @@ The values shown after execution (M3-F07).
 **References & Dependencies**
 
 CC-1 to CC-3, CC-5 to CC-7. PRD M3-F06 SF02, FR-429, AC04. Depends on M3-F04, M2-F14.
+
+**Traceability:** SF M3-F06-SF02; FR FR-429; AC M3-F06-AC04; BR BR-210; Lake rules BR-181, BR-183.
 
 ## Story 5: A mint request for a deal that is not ready is refused and audited
 
@@ -309,3 +317,5 @@ The approval, the mint and the idempotency (M3-F07).
 **References & Dependencies**
 
 CC-1 to CC-3, CC-6, CC-7. PRD M3-F06 FR-431, AC02, AC03. Depends on M3-F04.
+
+**Traceability:** SF M3-F06-SF01; FR FR-431; AC M3-F06-AC02, M3-F06-AC03; BR BR-210; Lake rules BR-182, VAL-4.

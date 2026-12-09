@@ -1,0 +1,117 @@
+# SnapCT Configuration
+# Written during pre-flight discovery (step-00-discovery.md).
+# You can edit it manually at any time. Re-run /snapct-build to apply changes.
+
+project:
+  name: "snap-config"
+  repository: "[not detected — set manually]"
+  branch: "main"
+  target_root: "[auto-detected or ask user]"      # path to the project being analyzed, from where you run SnapCT ("." or "../api")
+  language: "[auto-detected]"
+  language_version: "[auto-detected]"        # from Gemfile: ruby '>=3.1.2'
+  framework: "[auto-detected]"
+  framework_version: "[auto-detected]"       # from Gemfile.lock
+  use_case: "greenfield"              # confirmed by user: brownfield | rewrite | greenfield
+                                      # greenfield = no code yet; the lake is built from planning
+                                      # documents (see preferences.planning_root)
+  module_patterns: []                # auto-detected in step-00 (blast_radius_refresh.py --discover globs)
+                                      # e.g.: ["src/modules/*", "src/bg-modules/*"]
+                                      # multi-repo: list per-repo patterns, e.g. ["backend/src/modules/*", "frontend/src/features/*"]
+  module_exclusions: []              # directories matched by module_patterns to skip (generated code, fixtures, vendored dirs)
+                                      # each entry: {pattern: "<glob, matched against the dir's path relative to target_root>", reason: "<why excluded>"}
+                                      # e.g.:
+                                      # module_exclusions:
+                                      #   - pattern: "src/modules/__generated__"
+                                      #     reason: "auto-generated code"
+                                      #   - pattern: "src/modules/__mocks__"
+                                      #     reason: "test fixtures"
+
+preferences:
+  operator_name: ""                 # what Carter calls you, asked once on the first run.
+                                    # Used in conversation and nowhere else — never in a
+                                    # generated document, the run log, or a run report.
+                                    # A PRD that says "as Aashish requested" cannot be
+                                    # forwarded to a client. check_lake.py enforces this.
+                                    # Leave empty and Carter says "you".
+  goal: ""                          # what you want out of this lake, in your words —
+                                    # "migrating off the monolith", "assessment for a
+                                    # proposal", "onboarding new engineers". Context Carter
+                                    # carries into what he emphasises; it never changes
+                                    # which documents are produced. That is `use_case`.
+  output_root: "../_snap-output/context"
+                                    # where the context lake is written and read. A relative path
+                                    # is taken from the snapct/ folder, so the default is
+                                    # <workspace root>/_snap-output/context/. Snap reads the lake
+                                    # from here in place — there is no copy step. Every script
+                                    # reads this key; none carries a path of its own.
+  planning_root: "../docs"                 # greenfield only. The folder that holds the PO or PM planning
+                                    # documents (brief, FSDs, notes). Empty = not set: there is no
+                                    # default and no fixed folder name. Intake asks you for it and
+                                    # writes your answer here. A relative path is taken from the
+                                    # snapct/ folder, like output_root; an absolute path also works.
+                                    # SnapCT only reads this folder, except for pasted text it saves
+                                    # under notes/. An unattended run stops while this is empty.
+  intake_precedence: "fsd > fsd-overview > brief > supporting > note"
+                                    # greenfield only. Which document wins when two disagree,
+                                    # highest first. A conflict is never settled silently: it
+                                    # becomes a question. Intake copies this into the classification
+                                    # table, where you can change it for one run.
+  include_assessment: true          # SA-5 writes assessment-report.md; true for both use cases
+                                    # (rewrite framing: "do not carry forward")
+  pii_scanning: true                # active for all use cases — sub-agents fill pii-log.md
+  writing_rules: "snapct/writing-rules.md"
+                                    # how generated documents are written — plain English for a
+                                    # non-native reader, one idea per sentence, technical depth
+                                    # over ornament. Edit that file to change the rules, point
+                                    # this at your own file, or set `none` to disable.
+  mode: interactive                 # interactive (default): Carter asks when a decision is the
+                                    # user's to make.
+                                    # unattended: takes each question's documented default, logs it
+                                    # as an assumption, and continues — for scheduled and headless
+                                    # runs. Four decisions are never taken this way and still stop
+                                    # the run; see SNAPCT.md - Unattended mode.
+  checkpoints: full                 # full: checkpoint every 3-4 tasks (default)
+                                    # minimal: checkpoint only at phase boundaries
+                                    # (unattended implies minimal)
+  within_task_flush: true           # flush partial scratch + resume marker mid-task when a single
+                                    # long task's working context grows large (independent of the
+                                    # task-count checkpoint above). See SNAPCT.md State management.
+
+  refresh_full_rebuild_pct: 30      # `refresh lake` offers a full rebuild instead of an incremental
+                                    # one when more than this % of mapped files changed. See
+                                    # snapct/steps/step-09-refresh.md.
+
+# Sub-agent dispatch tuning. See SNAPCT.md — Parallel task handling (Scan-scope budget).
+dispatch:
+  max_files_per_agent: 1500         # if a sub-agent's estimated scan exceeds this many files,
+                                    # shard it by directory/repo into same-role instances (sa-2#a,
+                                    # sa-2#b, …), each writing its own namespaced scratch file.
+  scan_model: "sonnet"              # model tier for scan-type sub-agents, on platforms that support
+                                    # per-dispatch model selection (Claude Code: pass model: "sonnet"
+                                    # on the Task call). Set to "main" to disable routing and dispatch
+                                    # every sub-agent on the session's main model. See SNAPCT.md —
+                                    # Sub-agent dispatch model → Model routing for which SAs qualify
+                                    # as "scan-type". Silently ignored on platforms without
+                                    # per-dispatch model selection.
+
+phases:
+  prd: false
+  architecture: false                # partial for rewrite (SA-2 + SA-3 + SA-5 assessment)
+  modules:
+    selected: []                    # skipped for rewrite
+  verification: true
+  blast_radius: false               # skipped for rewrite
+
+# Stack-specific hints for Carter's sub-agents.
+stack_hints:
+  entry_points: "[auto-detected]"
+  schema: "[auto-detected]"
+  migrations: "[auto-detected]"
+  auth: "[auto-detected]"
+  authz: "[auto-detected]"
+  test_framework: "[auto-detected]"
+  test_glob: "[auto-detected]"
+  autoloading: "[auto-detected]"
+  asset_pipeline: "[auto-detected]"
+  frontend: "[auto-detected]"
+  database: "[auto-detected]"

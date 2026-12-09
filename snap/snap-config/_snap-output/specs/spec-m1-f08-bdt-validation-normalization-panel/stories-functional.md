@@ -86,6 +86,8 @@ The field validation rules and messages (M1-F04..F07); the Blocking errors logic
 
 CC-1 to CC-5, CC-7. PRD M1-F08 SF01, FR-040, BR-028, AC01 (TS-104). Depends on M1-F03 for the counter and Continue, and on M1-F04..F07 for the validated fields, their rules and notes.
 
+**Traceability:** SF M1-F08-SF01; FR FR-040; AC M1-F08-AC01; BR BR-028; Lake rules BR-239, BR-240, VAL-39, VAL-40, VAL-41.
+
 ## Story 2: Pending Normalisation status for normalizable values
 
 **User Story**
@@ -159,6 +161,8 @@ Rewriting the values (story 3); the format rules that decide whether a value is 
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M1-F08 SF02, FR-041 as amended, AC01 as amended (TS-104). Depends on story 1 and on M1-F04 (ISIN and LEI rules), M1-F05 (coupon and Reoffer Price rules) which also describe the pending state per field; this story owns the panel status and the guarantee that pending is non-blocking.
+
+**Traceability:** SF M1-F08-SF02; FR FR-041; AC M1-F08-AC01; BR BR-027; Lake rules BR-239, BR-241, BR-243, VAL-40.
 
 ## Story 3: Normalize pending fields when Continue is pressed
 
@@ -237,3 +241,5 @@ A bulk-normalize button, its label and a success message; normalizing whole-amou
 **References & Dependencies**
 
 CC-1 to CC-7. PRD M1-F08 SF03, FR-042 as amended, BR-027, AC02 as amended (TS-105, TS-106). Depends on stories 1 and 2 and on M1-F03 (Continue and step advance). M1-F03 Load Test Data shows a valid ISIN with status 'Normalized'; that status is the one defined here. The decision for the open cases listed under 'Needs your input' applies to this story.
+
+**Traceability:** SF M1-F08-SF03; FR FR-042; AC M1-F08-AC02; BR BR-027; Lake rules BR-239, BR-242, BR-243, BR-244, BR-245, ST-8, VAL-40.

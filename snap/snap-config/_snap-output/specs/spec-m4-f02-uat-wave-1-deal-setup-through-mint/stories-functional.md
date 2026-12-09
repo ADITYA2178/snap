@@ -73,6 +73,8 @@ Rewriting the scripts; T11 to T14 (M4-F03).
 
 CC-1, CC-3, CC-5. PRD M4-F02 SF01, FR-604, FR-605. Depends on M4-F01.
 
+**Traceability:** SF M4-F02-SF01; FR FR-604, FR-605; Lake rules BR-171, BR-223.
+
 ## Story 2: Each test passes with evidence attached to its record
 
 **User Story**
@@ -128,6 +130,8 @@ Evidence for T11 to T14 (M4-F03).
 
 CC-4, CC-5. PRD M4-F02 AC01. Depends on story 1.
 
+**Traceability:** SF M4-F02-SF01; AC M4-F02-AC01; Lake rules VAL-28.
+
 ## Story 3: Defects are triaged daily with severities and a named fix date for mediums
 
 **User Story**
@@ -182,6 +186,8 @@ Fixing the defects (story 4).
 **References & Dependencies**
 
 CC-2, CC-3. PRD M4-F02 SF02, FR-606. Depends on story 1.
+
+**Traceability:** SF M4-F02-SF02; FR FR-606; Lake rules BR-224, BR-225, BR-226.
 
 ## Story 4: Release candidate 2 carries the agreed fixes, failed tests are re-run, and the exit review is recorded
 
@@ -239,3 +245,5 @@ Wave 2 and the S&P retest (M4-F03).
 **References & Dependencies**
 
 CC-3, CC-5. PRD M4-F02 AC02, FR-606. Depends on stories 2 and 3, M4-F01.
+
+**Traceability:** SF M4-F02-SF02; FR FR-606; AC M4-F02-AC02; Lake rules BR-225, VAL-29.

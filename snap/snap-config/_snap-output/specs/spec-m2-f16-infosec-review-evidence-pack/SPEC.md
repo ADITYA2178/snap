@@ -1,15 +1,21 @@
 ---
 id: SPEC-m2-f16-infosec-review-evidence-pack
-companions: []
+companions:
+  - ../../context/features/m2-f17-infosec-review-evidence-pack.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f17-infosec-review-evidence-pack
+refs: [M2-F17-SF01, M2-F17-SF02, M2-F17-SF03, M2-F17-SF04]
+covers: [FR-330, FR-331, FR-332, FR-333]
+acceptance: [M2-F17-AC01, M2-F17-AC02]
+planner_rules: [BR-143, BR-144, BR-145]
 epic: FIBB-99270
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99270
 order: 30
 depends_on_specs:
   - spec-m1-f14-environments-cicd-and-key-vault-baseline
   - spec-m2-f14-erc-3643-suite-deployment-to-polygon-amoy
-rules_touched: []
+rules_touched: [BR-333, BR-334, BR-335, BR-336, BR-337, VAL-86, VAL-87]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

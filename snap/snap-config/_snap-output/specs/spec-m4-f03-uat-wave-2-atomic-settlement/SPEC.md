@@ -1,8 +1,14 @@
 ---
 id: SPEC-m4-f03-uat-wave-2-atomic-settlement
-companions: []
+companions:
+  - ../../context/features/m4-f03-uat-wave-2-atomic-settlement-t11-t14.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m4-f03-uat-wave-2-atomic-settlement-t11-t14
+refs: [M4-F03-SF01, M4-F03-SF02]
+covers: [FR-607, FR-608, FR-609]
+acceptance: [M4-F03-AC01, M4-F03-AC02, M4-F03-AC03]
+planner_rules: []
 epic: FIBB-99277
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99277
 order: 47
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m4-f02-uat-wave-1-deal-setup-through-mint
   - spec-m3-f10-settlement-failure-handling-and-retry
   - spec-m3-f13-traceability-view
-rules_touched: []
+rules_touched: [BR-143, BR-144, BR-146, BR-147, BR-347, BR-348, BR-349, BR-350, VAL-92, VAL-93, VAL-94]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

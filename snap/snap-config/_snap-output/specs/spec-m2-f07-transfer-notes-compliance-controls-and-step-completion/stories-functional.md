@@ -85,6 +85,8 @@ Plain-text storage and script safety (story 2); the switches (story 3); step com
 
 CC-1 to CC-4, CC-7. PRD M2-F07 SF01, FR-265, FR-266, BR-117, AC01 (TS-077, TS-078). Depends on M2-F06 (the step).
 
+**Traceability:** SF M2-F07-SF01; FR FR-265, FR-266; AC M2-F07-AC01; BR BR-117; Lake rules BR-286, VAL-68.
+
 ## Story 2: Plain-text storage of the transfer note
 
 **User Story**
@@ -142,6 +144,8 @@ The Review display (story 5); the length limit (story 1).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-7. PRD M2-F07 SF01, FR-267, BR-117, AC01 (TS-079). Depends on story 1.
+
+**Traceability:** SF M2-F07-SF01; FR FR-267; AC M2-F07-AC01; BR BR-117; Lake rules BR-286.
 
 ## Story 3: Compliance enforcement controls
 
@@ -207,6 +211,8 @@ On-chain enforcement of freeze, forced transfer or lock-up; KYC and AML controls
 **References & Dependencies**
 
 CC-1 to CC-3, CC-5, CC-7. PRD M2-F07 SF02, FR-268, BR-118, AC02 (TS-080). Depends on M2-F06 (the step).
+
+**Traceability:** SF M2-F07-SF02; FR FR-268; AC M2-F07-AC02; BR BR-118; Lake rules BR-165, BR-287, ST-14.
 
 ## Story 4: Complete the step and keep the captured values
 
@@ -276,6 +282,8 @@ The Review display and the sign-off lock (story 5); the audit of each save of th
 
 CC-1 to CC-3, CC-6, CC-7. PRD M2-F07 SF03, FR-269, FR-270, AC03 (TS-081, TS-082). Depends on stories 1 to 3 and on M1-F12 (rail and audit).
 
+**Traceability:** SF M2-F07-SF03; FR FR-269, FR-270; AC M2-F07-AC03; Lake rules BR-165, BR-286, BR-288, ST-15.
+
 ## Story 5: Review display and read-only lock after sign-off
 
 **User Story**
@@ -332,3 +340,5 @@ The content of the Review step and the sign-off transition (later M3 specs).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-7. PRD M2-F07 SF03, FR-270, FR-271, BR-119, AC03 (TS-083). Depends on story 4 and on the later Review and sign-off specs (M3).
+
+**Traceability:** SF M2-F07-SF03; FR FR-271; AC M2-F07-AC03; BR BR-119; Lake rules BR-153, ST-16.

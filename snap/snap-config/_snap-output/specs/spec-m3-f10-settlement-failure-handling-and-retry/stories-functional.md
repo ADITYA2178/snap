@@ -76,6 +76,8 @@ The retry (story 4); the audit trail (M3-F12).
 
 CC-1, CC-2, CC-4. PRD M3-F11 SF01, SF02, FR-454, BR-220, AC01. Depends on M3-F10.
 
+**Traceability:** SF M3-F11-SF01, M3-F11-SF02; FR FR-15, FR-454; AC M3-F11-AC01; BR BR-220; Lake rules BR-394, VAL-128.
+
 ## Story 2: An investor with short funds is notified, and the trade shows notified
 
 **User Story**
@@ -132,6 +134,8 @@ Sending to a real mailbox beyond the recorded log.
 
 CC-2, CC-4, CC-6. PRD M3-F11 SF02, FR-458. Depends on story 1.
 
+**Traceability:** SF M3-F11-SF02; FR FR-458; Lake rules BR-395, ST-51.
+
 ## Story 3: Infrastructure failures retry 3 times and then fail; reverts and inventory failures are not retried
 
 **User Story**
@@ -187,6 +191,8 @@ A stuck or dropped transaction re-send (CC-6).
 **References & Dependencies**
 
 CC-2, CC-3, CC-5. PRD M3-F11 SF03, FR-455, AC02. Depends on M3-F10.
+
+**Traceability:** SF M3-F11-SF03; FR FR-455; AC M3-F11-AC02; Lake rules BR-167, BR-392.
 
 ## Story 4: The Deal User retries a failed trade on the same trade ID
 
@@ -249,6 +255,8 @@ Re-initiating an expired trade (CC-6).
 **References & Dependencies**
 
 CC-1, CC-3, CC-6. PRD M3-F11 SF04, FR-456. Depends on story 1.
+
+**Traceability:** SF M3-F11-SF04; FR FR-456; AC M3-F11-AC01; Lake rules BR-392, BR-393, ST-52, VAL-129.
 
 ## Story 5: A retry never creates a second transaction, and all seven failure scenarios end safely
 
@@ -314,3 +322,5 @@ Re-sending with the same nonce and more gas (CC-6).
 **References & Dependencies**
 
 CC-2, CC-3, CC-6. PRD M3-F11 FR-459, BR-219, AC03. Depends on stories 1 to 4.
+
+**Traceability:** FR FR-459; AC M3-F11-AC03; BR BR-219; Lake rules BR-143, BR-167, BR-392, BR-393, ST-50.

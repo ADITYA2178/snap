@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f05-economic-terms-validation
-companions: []
+companions:
+  - ../../context/features/m1-f05-economic-terms-validation.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f05-economic-terms-validation
+refs: [M1-F05-SF01, M1-F05-SF02, M1-F05-SF03, M1-F05-SF04]
+covers: [FR-026, FR-027, FR-028, FR-029, FR-030]
+acceptance: [M1-F05-AC01, M1-F05-AC02, M1-F05-AC03, M1-F05-AC04, M1-F05-AC05]
+planner_rules: [BR-016, BR-017, BR-018, BR-019]
 epic: FIBB-99166
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99166
 order: 5
 depends_on_specs:
   - spec-m1-f03-termsheet-workspace-and-gating
-rules_touched: []
+rules_touched: [BR-160, BR-351, BR-352, BR-353, BR-354, BR-355, VAL-95, VAL-96, VAL-97, VAL-98, VAL-99, VAL-100, VAL-101, VAL-102, VAL-103, VAL-104, VAL-105, ST-35, ST-36, ST-37]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

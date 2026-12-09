@@ -1,14 +1,20 @@
 ---
 id: SPEC-m2-f04-stakeholder-field-validation
-companions: []
+companions:
+  - ../../context/features/m2-f04-stakeholder-field-validation.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f04-stakeholder-field-validation
+refs: [M2-F04-SF01, M2-F04-SF02, M2-F04-SF03]
+covers: [FR-241, FR-242, FR-243, FR-244, FR-245, FR-246, FR-247, FR-248, FR-249, FR-250]
+acceptance: [M2-F04-AC01, M2-F04-AC02, M2-F04-AC03]
+planner_rules: [BR-109, BR-110]
 epic: FIBB-99193
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99193
 order: 18
 depends_on_specs:
   - spec-m2-f03-stakeholder-role-cards-and-derived-registrar
-rules_touched: []
+rules_touched: [BR-160, BR-166, BR-198, BR-199, BR-200, BR-201, VAL-12, VAL-13, VAL-14]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

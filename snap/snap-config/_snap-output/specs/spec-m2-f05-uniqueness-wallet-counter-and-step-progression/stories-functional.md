@@ -82,6 +82,8 @@ The LEI and wallet uniqueness (stories 2 and 3); the format of the fields (M2-F0
 
 CC-1 to CC-5, CC-7. PRD M2-F05 SF01, FR-251, BR-111, AC01 (TS-054..056). Depends on M2-F03 and M2-F04.
 
+**Traceability:** SF M2-F05-SF01; FR FR-251; AC M2-F05-AC01; BR BR-111; Lake rules BR-204, BR-209, VAL-16.
+
 ## Story 2: LEI uniqueness across the seven roles
 
 **User Story**
@@ -139,6 +141,8 @@ The LEI format rule and its cleaning (M2-F04).
 **References & Dependencies**
 
 CC-1 to CC-5, CC-7. PRD M2-F05 SF01, FR-252, BR-112, AC02 (TS-057..059). Depends on story 1 and M2-F04.
+
+**Traceability:** SF M2-F05-SF01; FR FR-252; AC M2-F05-AC02; BR BR-112; Lake rules BR-205, BR-209, VAL-17.
 
 ## Story 3: Wallet uniqueness and the wallet counter
 
@@ -211,6 +215,8 @@ The wallet format and the Copy action (M2-F04).
 
 CC-1 to CC-5, CC-7. PRD M2-F05 SF01, SF02, FR-253..256, BR-113, AC03, AC04 (TS-060..066). Depends on story 1 and M2-F04.
 
+**Traceability:** SF M2-F05-SF01, M2-F05-SF02; FR FR-253, FR-254, FR-255, FR-256; AC M2-F05-AC03, M2-F05-AC04; BR BR-113; Lake rules BR-206, BR-208, BR-209, VAL-18, VAL-19, VAL-21.
+
 ## Story 4: Continue gating with the blocking reason
 
 **User Story**
@@ -270,6 +276,8 @@ The format rules (M2-F04); the cards (M2-F03); the complete case (story 5).
 **References & Dependencies**
 
 CC-1, CC-2, CC-5, CC-6, CC-7. PRD M2-F05 SF03, FR-257, BR-114, AC05 (TS-067, TS-068). Depends on stories 1 to 3.
+
+**Traceability:** SF M2-F05-SF03; FR FR-257; AC M2-F05-AC05; BR BR-114; Lake rules BR-207, VAL-20.
 
 ## Story 5: Step completion, retention on return and revert on a bad edit
 
@@ -339,3 +347,5 @@ The Transfer Controls content (M2-F06); the rail and Back and Continue shell (M1
 **References & Dependencies**
 
 CC-1, CC-2, CC-5 to CC-7. PRD M2-F05 SF04, FR-258, FR-259, BR-114, AC06 (TS-069, TS-070). Depends on stories 3 and 4 and on M1-F12 (rail).
+
+**Traceability:** SF M2-F05-SF04; FR FR-258, FR-259; AC M2-F05-AC06; BR BR-114; Lake rules BR-207, VAL-21, ST-4, ST-5.

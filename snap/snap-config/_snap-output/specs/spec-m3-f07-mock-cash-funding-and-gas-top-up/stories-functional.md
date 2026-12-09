@@ -75,6 +75,8 @@ Funding the wallets (stories 2 to 4); the UI label in the settlement steps (M3-F
 
 CC-1, CC-2, CC-6, CC-7. PRD M3-F08 SF01, FR-440, AC02. Depends on M2-F15.
 
+**Traceability:** SF M3-F08-SF01; FR FR-440; AC M3-F08-AC02; Lake rules BR-328, BR-331.
+
 ## Story 2: Funding starts automatically and covers only registered investor wallets
 
 **User Story**
@@ -132,6 +134,8 @@ The amounts (stories 3 and 4).
 
 CC-1, CC-3, CC-7. PRD M3-F08 SF01, FR-438, BR-213, AC01. Depends on M2-F15, M3-F07.
 
+**Traceability:** SF M3-F08-SF01; FR FR-438; AC M3-F08-AC01; BR BR-213; Lake rules BR-325, BR-327.
+
 ## Story 3: Each investor wallet receives EURD equal to its Allocation Amount
 
 **User Story**
@@ -188,6 +192,8 @@ The exact settlement amount (M3-F10).
 
 CC-1, CC-4 to CC-7. PRD M3-F08 SF01, FR-438, BR-213, AC01. Depends on story 2.
 
+**Traceability:** SF M3-F08-SF01; FR FR-438; AC M3-F08-AC01; BR BR-213; Lake rules BR-325, BR-326, VAL-84.
+
 ## Story 4: Each registered investor wallet is topped up to 0.2 POL
 
 **User Story**
@@ -242,6 +248,8 @@ Gas for the worker's own signing.
 **References & Dependencies**
 
 CC-1, CC-4, CC-6, CC-7. PRD M3-F08 SF02, FR-439, AC01. Depends on story 2.
+
+**Traceability:** SF M3-F08-SF02; FR FR-439; AC M3-F08-AC01; Lake rules BR-325, BR-327, VAL-85.
 
 ## Story 5: Each wallet has a funding status and failures are bounded
 
@@ -304,3 +312,5 @@ The retry mechanics (M3-F15); the settlement checks (M3-F10).
 **References & Dependencies**
 
 CC-1, CC-5 to CC-7. PRD M3-F08 SF01, SF02, FR-440a, BR-214, AC01. Depends on M3-F15.
+
+**Traceability:** SF M3-F08-SF01, M3-F08-SF02; FR FR-440a; AC M3-F08-AC01; BR BR-214; Lake rules BR-329, BR-330, BR-332, ST-29, ST-30, ST-31.

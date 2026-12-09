@@ -74,6 +74,8 @@ The recording (story 2) and the obligation block (story 4).
 
 CC-1, CC-4, CC-5, CC-7. PRD M3-F04 SF01, FR-415, FR-416, AC01, AC02. Depends on M3-F01, M3-F02.
 
+**Traceability:** SF M3-F04-SF01; FR FR-415, FR-416; AC M3-F04-AC01, M3-F04-AC02; Lake rules VAL-132, VAL-133, BR-410.
+
 ## Story 2: Signing records the signer, UTC timestamp and the Termsheet SHA
 
 **User Story**
@@ -125,6 +127,8 @@ The hash content (story 3); the lock (story 5).
 **References & Dependencies**
 
 CC-1 to CC-5, CC-7. PRD M3-F04 SF02, FR-417, FR-420, AC02. Depends on M3-F01, M3-F02.
+
+**Traceability:** SF M3-F04-SF02; FR FR-417, FR-420; AC M3-F04-AC02; Lake rules BR-409, VAL-134, VAL-136, ST-59.
 
 ## Story 3: The terms hash covers the five deal-setup steps and can be recomputed
 
@@ -182,6 +186,8 @@ The hash embedded in generated code (M3-F05).
 
 CC-3, CC-6, CC-7. PRD M3-F04 SF03, BR-206, BR-207, AC04. Depends on stories 1 and 2.
 
+**Traceability:** SF M3-F04-SF03; FR FR-417; AC M3-F04-AC04; BR BR-206, BR-207; Lake rules BR-406, BR-407, VAL-134.
+
 ## Story 4: An open mandatory obligation blocks sign-off
 
 **User Story**
@@ -233,6 +239,8 @@ The obligation actions (M3-F02).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-7. PRD M3-F04 FR-419, BR-202. Depends on M3-F02.
+
+**Traceability:** SF M3-F04-SF02; FR FR-419; BR BR-202; Lake rules BR-148.
 
 ## Story 5: A signed deal is locked and final
 
@@ -296,3 +304,5 @@ The step rules themselves (earlier specs); the Code Preview (M3-F05).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-6, CC-7. PRD M3-F04 SF02, FR-418, AC03. Depends on stories 2 and 4.
+
+**Traceability:** SF M3-F04-SF02; FR FR-418; AC M3-F04-AC03; Lake rules BR-409, VAL-135, ST-59.

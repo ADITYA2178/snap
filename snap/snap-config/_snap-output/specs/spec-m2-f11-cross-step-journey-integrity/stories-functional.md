@@ -80,6 +80,8 @@ The field rules of each step (M1, M2-F03 to M2-F05); the Register Type change (s
 
 CC-1 to CC-4, CC-7. PRD M2-F11 SF01, FR-292, FR-293, AC01 (TS-097). Depends on M1-F01, M2-F05.
 
+**Traceability:** SF M2-F11-SF01; FR FR-292; AC M2-F11-AC01, M2-F11-AC02; Lake rules BR-297, VAL-70.
+
 ## Story 2: Changing Register Type takes Stakeholders back to incomplete
 
 **User Story**
@@ -139,6 +141,8 @@ Invalidation for any upstream value other than Register Type.
 
 CC-1 to CC-4, CC-7. PRD M2-F11 SF01, FR-293, BR-128, AC02 (TS-098). Depends on M2-F05.
 
+**Traceability:** SF M2-F11-SF01; FR FR-293; AC M2-F11-AC02; BR BR-128; Lake rules BR-298, ST-19.
+
 ## Story 3: Transfer Controls chain completes with a transfer note
 
 **User Story**
@@ -191,6 +195,8 @@ The field rules of Transfer Controls (M2-F06, M2-F07).
 **References & Dependencies**
 
 CC-1 to CC-4, CC-7. PRD M2-F11 SF02, FR-294, FR-295, AC03 (TS-099). Depends on M1-F10, M2-F07.
+
+**Traceability:** SF M2-F11-SF02; FR FR-294; AC M2-F11-AC03; BR BR-127; Lake rules BR-297.
 
 ## Story 4: Invalid input and Unrestricted block the next step
 
@@ -263,6 +269,8 @@ The validation rules and message wording themselves.
 
 CC-1 to CC-5, CC-7. PRD M2-F11 SF02, FR-296, BR-127, AC04 (TS-100, TS-101). Depends on M1-F10, M2-F05.
 
+**Traceability:** SF M2-F11-SF02; FR FR-295, FR-296; AC M2-F11-AC04; BR BR-127; Lake rules BR-297, VAL-70, VAL-71.
+
 ## Story 5: Allocation happy path reaches Review with identifiers unchanged
 
 **User Story**
@@ -317,6 +325,8 @@ The content of the Review step and the sign-off (M3).
 
 CC-1 to CC-7. PRD M2-F11 SF03, FR-297, AC05 (TS-102, TS-103). Depends on M2-F09; later M3 Review spec.
 
+**Traceability:** SF M2-F11-SF03; FR FR-297; AC M2-F11-AC05; Lake rules BR-297, VAL-73.
+
 ## Story 6: Tampered, incomplete and under-allocated allocations never reach Review
 
 **User Story**
@@ -370,3 +380,5 @@ The DvP failure scenarios (M3).
 **References & Dependencies**
 
 CC-1 to CC-5, CC-7. PRD M2-F11 SF03, FR-298, AC06 (TS-104). Depends on M2-F08, M2-F09.
+
+**Traceability:** SF M2-F11-SF03; FR FR-298; AC M2-F11-AC06; Lake rules BR-297, BR-299, VAL-72, VAL-73, ST-20.

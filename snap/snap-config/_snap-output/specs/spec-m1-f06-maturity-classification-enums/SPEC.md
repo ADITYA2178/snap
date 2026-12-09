@@ -1,14 +1,20 @@
 ---
 id: SPEC-m1-f06-maturity-classification-enums
-companions: []
+companions:
+  - ../../context/features/m1-f06-maturity-classification-enumerated-fields.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m1-f06-maturity-classification-enumerated-fields
+refs: [M1-F06-SF01, M1-F06-SF02, M1-F06-SF03, M1-F06-SF04, M1-F06-SF05]
+covers: [FR-031, FR-032, FR-033, FR-034, FR-035]
+acceptance: [M1-F06-AC01, M1-F06-AC02, M1-F06-AC03, M1-F06-AC04]
+planner_rules: [BR-020, BR-021, BR-022, BR-023, BR-024]
 epic: FIBB-99166
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99166
 order: 6
 depends_on_specs:
   - spec-m1-f03-termsheet-workspace-and-gating
-rules_touched: []
+rules_touched: [BR-160, BR-376, BR-377, BR-378, BR-379, BR-380, BR-382, BR-383, BR-384, VAL-121, VAL-122, VAL-123, VAL-124]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

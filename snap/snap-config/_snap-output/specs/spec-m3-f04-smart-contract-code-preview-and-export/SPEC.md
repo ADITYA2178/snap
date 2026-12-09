@@ -1,8 +1,14 @@
 ---
 id: SPEC-m3-f04-smart-contract-code-preview-and-export
-companions: []
+companions:
+  - ../../context/features/m3-f05-smart-contract-code-preview-export.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f05-smart-contract-code-preview-export
+refs: [M3-F05-SF01, M3-F05-SF02, M3-F05-SF03, M3-F05-SF04]
+covers: [FR-422, FR-423, FR-424, FR-425, FR-426, FR-427]
+acceptance: [M3-F05-AC01, M3-F05-AC02, M3-F05-AC03, M3-F05-AC04, M3-F05-AC05]
+planner_rules: [BR-208, BR-209]
 epic: FIBB-99230
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99230
 order: 34
@@ -10,7 +16,7 @@ depends_on_specs:
   - spec-m3-f03-issuance-sign-off-and-terms-lock
   - spec-m2-f12-rule-to-capability-mapping-and-token-configuration
   - spec-m2-f14-erc-3643-suite-deployment-to-polygon-amoy
-rules_touched: []
+rules_touched: [BR-165, BR-371, BR-372, BR-373, BR-374, BR-375, VAL-116, VAL-117, VAL-118, VAL-119, VAL-120, ST-46]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

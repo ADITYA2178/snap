@@ -1,14 +1,20 @@
 ---
 id: SPEC-m3-f06-mint-execution-under-b-and-d-approval
-companions: []
+companions:
+  - ../../context/features/m3-f07-mint-execution-under-b-d-approval.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f07-mint-execution-under-b-d-approval
+refs: [M3-F07-SF01, M3-F07-SF02, M3-F07-SF03]
+covers: [FR-432, FR-433, FR-434, FR-435, FR-436, FR-437]
+acceptance: [M3-F07-AC01, M3-F07-AC02, M3-F07-AC03, M3-F07-AC04]
+planner_rules: [BR-211, BR-212]
 epic: FIBB-99238
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99238
 order: 36
 depends_on_specs:
   - spec-m3-f05-mint-preparation-and-readiness
-rules_touched: []
+rules_touched: [BR-422, BR-423, BR-424, BR-425, BR-426, BR-427, BR-428, VAL-147, VAL-148, VAL-149, VAL-150, ST-70, ST-71, ST-72, ST-73]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

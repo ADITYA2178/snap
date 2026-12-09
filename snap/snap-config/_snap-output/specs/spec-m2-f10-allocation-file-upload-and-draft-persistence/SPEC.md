@@ -1,15 +1,21 @@
 ---
 id: SPEC-m2-f10-allocation-file-upload-and-draft-persistence
-companions: []
+companions:
+  - ../../context/features/m2-f10-allocation-file-upload-draft-persistence.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m2-f10-allocation-file-upload-draft-persistence
+refs: [M2-F10-SF01, M2-F10-SF02]
+covers: [FR-287, FR-288, FR-289, FR-290, FR-291]
+acceptance: [M2-F10-AC01, M2-F10-AC02]
+planner_rules: [BR-125, BR-126]
 epic: FIBB-99208
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99208
 order: 24
 depends_on_specs:
   - spec-m2-f08-allocation-record-and-system-generated-fields
   - spec-m2-f09-allocation-rows-validation-and-reconciliation
-rules_touched: []
+rules_touched: [BR-278, BR-279, BR-280, BR-281, BR-282, BR-283, BR-284, BR-285, VAL-64, VAL-65, VAL-66, VAL-67, ST-12, ST-13]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

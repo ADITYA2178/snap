@@ -80,6 +80,8 @@ The rows, validation, reconciliation and Continue gating (M2-F09); upload and dr
 
 CC-1, CC-3, CC-6, CC-7. PRD M2-F08 SF01, FR-272 as amended, AC01 (TS-084). Depends on M2-F07 (the step before).
 
+**Traceability:** SF M2-F08-SF01; FR FR-272; AC M2-F08-AC01; Lake rules BR-190, VAL-6.
+
 ## Story 2: System identifiers and record creation
 
 **User Story**
@@ -138,6 +140,8 @@ The identifier rules of the Termsheet (M1-F04); the tamper rejection (story 6).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4 to CC-7. PRD M2-F08 SF02, FR-273, BR-120, AC02 (TS-085). Depends on story 1 and on M1-F03 (identifiers).
+
+**Traceability:** SF M2-F08-SF02; FR FR-273; AC M2-F08-AC02; BR BR-120; Lake rules BR-188, BR-190, VAL-9.
 
 ## Story 3: Allocation Version and Allocation Source
 
@@ -199,6 +203,8 @@ Increasing the version on a new file version (M2-F10); other allocation sources.
 
 CC-1 to CC-4, CC-6, CC-7. PRD M2-F08 SF03, FR-274, FR-275, BR-121, AC03, AC04 (TS-086, TS-087). Depends on story 2.
 
+**Traceability:** SF M2-F08-SF03; FR FR-274, FR-275; AC M2-F08-AC03, M2-F08-AC04; BR BR-121; Lake rules BR-188, BR-189, BR-191, VAL-9.
+
 ## Story 4: Allocation Date & Time and the deal dates
 
 **User Story**
@@ -259,6 +265,8 @@ Editing the Termsheet dates (M1-F03); the tamper rejection (story 6).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-6, CC-7. PRD M2-F08 SF04, FR-276, FR-277 as amended, AC05, AC06 (TS-088, TS-089). Depends on story 2 and on M1-F03 (Termsheet dates).
+
+**Traceability:** SF M2-F08-SF04; FR FR-276, FR-277; AC M2-F08-AC05, M2-F08-AC06; Lake rules BR-188, VAL-7, VAL-8.
 
 ## Story 5: Load Test Data
 
@@ -330,6 +338,8 @@ The content of the demo dataset (M1-F14 data and the demo deal); validation and 
 
 CC-1, CC-2, CC-6, CC-7. User addition replacing the PRD's Save Draft and Next (memlog direction). Depends on story 1 and on M2-F09 (evaluation of the loaded values).
 
+**Traceability:** SF M2-F08-SF01; FR FR-272; AC M2-F08-AC01; Lake rules BR-188, VAL-6.
+
 ## Story 6: Server rejection of tampered system-generated values
 
 **User Story**
@@ -390,3 +400,5 @@ The behaviour of the screen when edits are attempted (stories 2 to 4).
 **References & Dependencies**
 
 CC-1, CC-2, CC-4, CC-7. PRD M2-F08 BR-120, AC02..AC06. Depends on stories 2 to 4.
+
+**Traceability:** SF M2-F08-SF02, M2-F08-SF03, M2-F08-SF04; AC M2-F08-AC02, M2-F08-AC03, M2-F08-AC04, M2-F08-AC05, M2-F08-AC06; BR BR-120; Lake rules BR-188.

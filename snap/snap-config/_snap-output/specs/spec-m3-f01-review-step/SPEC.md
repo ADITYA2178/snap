@@ -1,15 +1,21 @@
 ---
 id: SPEC-m3-f01-review-step
-companions: []
+companions:
+  - ../../context/features/m3-f01-review-step.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m3-f01-review-step
+refs: [M3-F01-SF01, M3-F01-SF02, M3-F01-SF03]
+covers: [FR-400, FR-402, FR-403, FR-404]
+acceptance: [M3-F01-AC01, M3-F01-AC02, M3-F01-AC03, M3-F01-AC04]
+planner_rules: [BR-200]
 epic: FIBB-99223
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99223
 order: 31
 depends_on_specs:
   - spec-m1-f12-workflow-navigation-header-and-draft-resume
   - spec-m2-f11-cross-step-journey-integrity
-rules_touched: []
+rules_touched: [BR-310, BR-311, BR-312, BR-313, BR-314, BR-315, BR-316, ST-27, ST-28]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

@@ -1,14 +1,20 @@
 ---
 id: SPEC-m4-f02-uat-wave-1-deal-setup-through-mint
-companions: []
+companions:
+  - ../../context/features/m4-f02-uat-wave-1-deal-setup-through-mint-t1-t10.md
 sources:
   - ../../../docs/02-master-prd/Master_PRD.md
+feature: m4-f02-uat-wave-1-deal-setup-through-mint-t1-t10
+refs: [M4-F02-SF01, M4-F02-SF02]
+covers: [FR-604, FR-605, FR-606]
+acceptance: [M4-F02-AC01, M4-F02-AC02]
+planner_rules: []
 epic: FIBB-99277
 epic_url: https://teamipreo.atlassian.net/jira/browse/FIBB-99277
 order: 46
 depends_on_specs:
   - spec-m4-f01-uat-environment-readiness-and-build-freeze
-rules_touched: []
+rules_touched: [BR-171, BR-223, BR-224, BR-225, BR-226, VAL-28, VAL-29]
 ---
 
 > **Canonical contract.** This SPEC and the files in `companions:` are the complete, preservation-validated contract for what to build, test, and validate. Source documents listed in frontmatter are for traceability — consult them only if you need narrative rationale or prose color this contract intentionally omits.

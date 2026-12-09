@@ -1,0 +1,28 @@
+- id: "1"
+  title: Deployment is blocked while a mandatory obligation is open
+  description: >-
+    An obligation is met when its satisfying step is Complete; an open one blocks deployment (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Deployment is blocked until the saved allocation reconciles
+  description: >-
+    Saved rows total must equal the saved Final Issuance Amount, recomputed on the server; no rows or no target is not reconciled (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The gate is evaluated on the server and names every failed check
+  description: >-
+    Server decision on every deploy request, read-only readiness check, all failed checks named, client claims ignored (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: A blocked attempt is audited and an unauthenticated call is refused
+  description: >-
+    Blocked attempts audited with user, failed checks and timestamp; unauthenticated calls refused (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

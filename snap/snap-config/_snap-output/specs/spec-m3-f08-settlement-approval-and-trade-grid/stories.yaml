@@ -1,0 +1,49 @@
+- id: "1"
+  title: One trade per allocation, summing to the minted supply
+  description: >-
+    One trade per allocation row at Step 12, quantity in wei, summing to the minted supply (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Step 12 shows each trade's details and approval status
+  description: >-
+    Per investor allocation, token quantity, LEI, investor-approved time, Bonds to deliver and status words (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: B&D approves delivery trade by trade
+  description: >-
+    Per-trade Approve records approver and timestamp, is audited and sets B&D APPROVED (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The investor's cash approval is guided and detected from the chain
+  description: >-
+    Scripted-wallet instructions per trade, investor cash approval detected from finalized events, no investor portal (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: The funds check refuses a trade the investor cannot pay for
+  description: >-
+    EURD balance and approval at least the Allocation Amount, otherwise the trade is refused (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: Step 13 shows the counters and grid and initiates the trades that are ready
+  description: >-
+    Counters and READY or SETTLED grid, Initiate Settlement disabled until both approvals exist, passing trades initiated independently (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "7"
+  title: An initiated trade waits for the investor's acceptance and times out after 3 days
+  description: >-
+    Awaiting acceptance, acceptance detected, other trades not blocked, timeout after 3 days (CAP-5, CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,35 @@
+- id: "1"
+  title: Step 2 initial state and Obligations preview
+  description: >-
+    Read-only Governing law, Issuer and Update, Yes/No radio, three empty disabled dropdowns, disabled Continue, Obligations preview and note (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: DLT gating popup and switching back to No
+  description: >-
+    Popup on No, OK sets Yes and enables the dropdowns, switching back re-raises it, server rejects No (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Dropdown options with descriptions
+  description: >-
+    Exact options and verbatim descriptions for the three dropdowns, selection and server check (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Complete the profile, continue and go back to Terms
+  description: >-
+    Continue advances to Stakeholders and marks Complete, reopen keeps selections, Back to Terms keeps terms, save failure toaster (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Unanswered dropdown keeps the profile blocked
+  description: >-
+    Preview unresolved, Continue disabled and Stakeholders unreachable while any dropdown is unanswered (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

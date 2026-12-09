@@ -1,0 +1,35 @@
+- id: "1"
+  title: Registration starts after deployment and creates an identity per wallet
+  description: >-
+    Automatic start after confirmed deployment, an identity for each allocated wallet and the B&D wallet, status pending, registered or failed (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Each identity receives an eligible-investor claim signed by the claim-issuer key
+  description: >-
+    Eligible investor claim signed by the claim-issuer KMS key only (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Each wallet is registered in the Identity Registry with recorded tx hashes
+  description: >-
+    Token-agent-only registry write, identity, claim and registry tx hashes recorded and audited (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: A revert fails the wallet with no retry and a registered wallet is never registered again
+  description: >-
+    Revert fails the wallet with no retry; already-registered wallets skipped; infrastructure retry by M3-F15 (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: A re-upload reconciles the registry with the new list
+  description: >-
+    New wallets registered, dropped wallets removed, unchanged wallets left alone, all audited with tx hashes (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

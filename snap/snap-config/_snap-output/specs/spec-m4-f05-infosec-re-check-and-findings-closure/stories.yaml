@@ -1,0 +1,28 @@
+- id: "1"
+  title: The control matrix extends to all 19 controls, each passing with evidence
+  description: >-
+    Matrix with S-01 to S-19, evidence per row, no deferral without written agreement (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Every finding has a closure entry, with no high finding open, signed by the product owner
+  description: >-
+    Closure log entry per finding, closure rules, no high open, signed by the product owner (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The contract security evidence covers the four paths using the Hardhat tests and the manual audit record
+  description: >-
+    Access control, supply cap, no partial DvP and unregistered revert evidence plus manual audit (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The consolidated report is generated on the pull request to main, submitted with release candidate 1 and regenerated on the final release
+  description: >-
+    Consolidated four-tool report per pull request, with release candidate 1 and the final release (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,35 @@
+- id: "1"
+  title: The unchanged build is promoted to UAT through CI/CD only, and the smoke test passes
+  description: >-
+    Build promoted once and unchanged by CI/CD with a smoke test of the app, services, RPC and contracts (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: UAT is seeded with synthetic data and the demo deal data, and the base wallets are funded
+  description: >-
+    Seeded synthetic data and demo deal data, no pre-created deal, deployer, B&D and EURD wallets funded (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Tester accounts exist in Okta and the entry check confirms each tester can sign in
+  description: >-
+    Okta tester accounts created by S&P and an entry check that each tester can sign in (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The reset runbook returns the environment to the seeded state with new wallets
+  description: >-
+    Reset runbook restoring the database, leaving the chain, generating new wallets (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: The change freeze blocks promotion during sign-off, and every lift is recorded
+  description: >-
+    Pipeline-enforced freeze with named approver lift recorded (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

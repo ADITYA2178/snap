@@ -1,0 +1,28 @@
+- id: "1"
+  title: A pull request to main produces one consolidated security report
+  description: >-
+    One internal report per pull request to main listing CodeQL, Dependabot, Wiz and Checkmarx with tool, commit, date, counts and link (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: The control evidence matrix has a row for every control
+  description: >-
+    One row per control S-01 to S-14 and S-16 with method, evidence and status; later-milestone controls and S-14 marked taken in M3 (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The pack includes the architecture and operations documents
+  description: >-
+    Architecture specification, data flow, diagram, IAM/KMS matrix, secrets inventory and CI/CD controls evidence (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Findings are logged and the pack meets the gate without secrets
+  description: >-
+    Finding log, gate entry with zero open high CodeQL findings, no secrets and synthetic data only (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,35 @@
+- id: "1"
+  title: The acknowledgement enables Sign and Lock and the signer is the logged-in user
+  description: >-
+    Sign and Lock disabled until the acknowledgement is checked; signer name is the logged-in user and not editable (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Signing records the signer, UTC timestamp and the Termsheet SHA
+  description: >-
+    Signer, UTC timestamp and SHA-256 hash recorded and shown read-only with the Termsheet SHA label (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The terms hash covers the five deal-setup steps and can be recomputed
+  description: >-
+    SHA-256 over Termsheet, Jurisdictional Profile, Stakeholders, Transfer Controls and Allocation in a fixed order, recomputable (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: An open mandatory obligation blocks sign-off
+  description: >-
+    Server refuses sign-off while a mandatory obligation is open; nothing is recorded or locked (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: A signed deal is locked and final
+  description: >-
+    Status SIGNED, upstream steps read-only with the lock message, server rejects writes, Edit links disabled, no reopen or re-sign (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

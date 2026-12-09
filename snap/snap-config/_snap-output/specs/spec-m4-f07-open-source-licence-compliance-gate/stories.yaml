@@ -1,0 +1,28 @@
+- id: "1"
+  title: The SPDX scan fails the release gate on a NonCommercial or unlabelled file and blocks promotion everywhere
+  description: >-
+    SPDX scan over contract sources and vendored dependencies, release gate fails and blocks all promotion with no override (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: The eleven NonCommercial modules are confirmed absent and the GPL separation check is recorded
+  description: >-
+    Absence of the eleven NonCommercial modules and the Java and Angular separation check recorded (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The CycloneDX SBOM for the contract layer is produced on each release candidate and included in the pack
+  description: >-
+    CycloneDX contract SBOM regenerated per release candidate and added to the M1-F14 SBOM (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The production-implementation decision paper is delivered and S&P's decision is recorded
+  description: >-
+    Three-route decision paper with evidence, cost and recommendation, S&P decision recorded (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,21 @@
+- id: "1"
+  title: Sign in with demo credentials and land on the Deal Calendar
+  description: >-
+    Username, password and Sign in for the single demo user, with the Deal Calendar always the landing page (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Refuse invalid credentials and unauthenticated access
+  description: >-
+    Invalid username or password message, no session, deny-by-default server calls and redirect to the sign-in screen (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Session event audit and Sign out
+  description: >-
+    Sign out from the avatar menu and audit records for sign-in, failed sign-in and sign-out (CAP-2, CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

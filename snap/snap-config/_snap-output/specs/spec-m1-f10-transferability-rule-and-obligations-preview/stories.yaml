@@ -1,0 +1,21 @@
+- id: "1"
+  title: Unrestricted transferability popup and block
+  description: >-
+    Popup, Total obligations '-', Continue disabled, Blocked / All after OK and server rejection of Unrestricted (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Whitelist Only preview resolution and step note
+  description: >-
+    Preview 2 total and 2 blocking with Whitelist Only, correcting from Unrestricted, and the step note (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Consistent result across answer combinations
+  description: >-
+    Same 2 / 2 or Blocked / All result for all Representation and Register combinations, Blocked wins when others are unanswered (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

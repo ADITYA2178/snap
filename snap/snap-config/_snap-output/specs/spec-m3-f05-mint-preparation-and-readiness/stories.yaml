@@ -1,0 +1,35 @@
+- id: "1"
+  title: Step 11 shows the readiness conditions and READY state
+  description: >-
+    Four conditions shown met or not met, READY only when all met, Mint action disabled otherwise (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Each condition is evaluated on the server from the stored state
+  description: >-
+    Signed deal, deployed suite, completed investor registration and reconciled allocation evaluated on the server (CAP-1, CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The supply is the Final Issuance Amount in wei and equals the frozen cap
+  description: >-
+    Supply is the Final Issuance Amount times 10^18 and equals the supply cap frozen at deployment (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The Mint Instruction Snapshot is shown only when READY
+  description: >-
+    Snapshot with identifiers, token address, B&D wallet, supply in wei, issuance amount and Termsheet SHA, only at READY (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: A mint request for a deal that is not ready is refused and audited
+  description: >-
+    Unsigned or not-ready mint requests refused with failed conditions named and audited; unauthenticated calls return nothing (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

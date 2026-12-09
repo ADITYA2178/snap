@@ -1,0 +1,35 @@
+- id: "1"
+  title: EURD is a test token marked as testnet and not real cash
+  description: >-
+    One EURD ERC-20 test token deployed once on Amoy, minter-only, name or metadata marking it testnet and not real cash (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Funding starts automatically and covers only registered investor wallets
+  description: >-
+    Funding starts automatically on mint confirmation for registered investor wallets only, not the B&D wallet (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Each investor wallet receives EURD equal to its Allocation Amount
+  description: >-
+    Each investor wallet receives EURD equal to its Allocation Amount in the token's smallest unit, never funded twice (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Each registered investor wallet is topped up to 0.2 POL
+  description: >-
+    Each registered investor wallet topped up to 0.2 POL, wallets already holding it left alone (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Each wallet has a funding status and failures are bounded
+  description: >-
+    Per-wallet status pending, funded or failed, funded needs EURD and POL, retries at most 3, failed stays failed until an operator acts (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

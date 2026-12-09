@@ -1,0 +1,35 @@
+- id: "1"
+  title: Transfer Notes with the 128-character limit
+  description: >-
+    Optional note up to 128 characters, counter, cap on type and paste, server length check (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Plain-text storage of the transfer note
+  description: >-
+    Note redisplayed exactly as typed, script-like text shown as plain text and never executed (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Compliance enforcement controls
+  description: >-
+    Wallet Registration Required, Freeze Wallet Capability and Forced Transfer Capability start Off and switch independently (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Complete the step and keep the captured values
+  description: >-
+    Continue completes the step, values survive navigation and reload, step-completion audit and save failure toaster (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Review display and read-only lock after sign-off
+  description: >-
+    Values shown on Review and every field read-only with the locked message after sign-off; depends on later specs (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

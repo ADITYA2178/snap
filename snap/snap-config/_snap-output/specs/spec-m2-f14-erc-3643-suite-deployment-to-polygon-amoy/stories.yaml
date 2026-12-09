@@ -1,0 +1,42 @@
+- id: "1"
+  title: A deploy request behind an open gate is accepted once per deal
+  description: >-
+    202 with operation id, one transaction for change, queued instruction and audit row, refusal when gate closed or already deployed (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Deployment progress is delivered as a status and percentage
+  description: >-
+    Status and percentage over SSE with polling fallback through queued, sending, confirmed and failed (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: One ERC-3643 suite is deployed per deal from the manifest
+  description: >-
+    Token, Identity Registry, claim registries and compliance modules through the T-REX factory from the M2-F12 manifest (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The chain adapter isolates the network and refuses a wrong or mainnet chain id
+  description: >-
+    Configuration-only network settings; mainnet or other chain id refused without the controlled flag, nothing written, refusal audited (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Deployment evidence is written back to the deal
+  description: >-
+    Suite addresses, deployment ID, tx hash and timestamp written to the deal on confirmation (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: The supply cap is frozen at the allocation total divided by the Multiple denomination
+  description: >-
+    Cap frozen at allocation total divided by Multiple denomination; non-whole result refused before sending (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,21 @@
+- id: "1"
+  title: Open an existing deal from its row or Open button
+  description: >-
+    Open from the Open button or any point on the row: Termsheet step, breadcrumb with Deal ID, correct Issuer/Governing Law/Status, SIGNED non-editable (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Return to the Deal Calendar through the breadcrumb
+  description: >-
+    Clicking 'Deal Calendar' in the breadcrumb returns to the calendar listing all N deals (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Create a new draft deal
+  description: >-
+    Create New Deal opens a new draft on the Termsheet with Deal ID breadcrumb, empty mandatory fields, Continue disabled and 'N deals' unchanged on return (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,42 @@
+- id: "1"
+  title: Deal carries from the Deal Calendar to a complete stakeholder set
+  description: >-
+    Deal values and statuses carry from the Deal Calendar to a complete stakeholder set, both registrar types (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Changing Register Type takes Stakeholders back to incomplete
+  description: >-
+    Register Type change empties the registrar card, counter 6 / 7, Continue disabled, Complete removed (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Transfer Controls chain completes with a transfer note
+  description: >-
+    Transfer Controls defaults, settlement date and transfer note complete the step (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Invalid input and Unrestricted block the next step
+  description: >-
+    Invalid ISIN, invalid wallet and Unrestricted block the next step until fixed (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Allocation happy path reaches Review with identifiers unchanged
+  description: >-
+    Generated record fields, two valid rows, MATCH, Continue to Review with Deal, Tranche and Correlation IDs unchanged (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: Tampered, incomplete and under-allocated allocations never reach Review
+  description: >-
+    Tampering keeps system values; incomplete rows and MISMATCH with signed difference never reach Review (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

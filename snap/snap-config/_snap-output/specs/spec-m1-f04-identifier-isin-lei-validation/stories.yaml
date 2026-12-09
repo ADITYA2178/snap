@@ -1,0 +1,28 @@
+- id: "1"
+  title: Generated, read-only, unique identifiers
+  description: >-
+    Deal ID, Tranche ID and Correlation ID are system-generated in an incrementing sequence, read-only, unique; server rejects duplicates and symbol ids (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: ISIN validation
+  description: >-
+    ISIN of 2 upper-case letters plus 10 digits with exact messages, normalization, required rule and server rejection (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Issuer LEI validation
+  description: >-
+    Issuer LEI of 20 characters (18 alphanumeric plus 2 digits) with messages, normalization, required rule and server rejection (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Optional Bill & Deliver Agent LEI validation
+  description: >-
+    Optional agent LEI validated only when supplied; invalid sets Blocking errors to 1 and disables Continue, clearing restores (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,35 @@
+- id: "1"
+  title: Maturity Date validation against the Trade Date
+  description: >-
+    Maturity Date chosen with a date picker, mandatory, at least 1 year after the Trade Date, with the exact error message (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Offering Type options and fixed Governing Law
+  description: >-
+    Offering Type offers Domestic and Regulation S only, optional; Governing Law fixed to German law, read-only (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Product Type classification
+  description: >-
+    Mandatory Product Type with exactly three options, retained and saved with the draft (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Use of Proceeds categories
+  description: >-
+    Nine fixed categories with Energy_Efficiency default, optional, no free text, saved with the draft (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Day Count Convention and Coupon Frequency enumerations
+  description: >-
+    Fixed lists with defaults 30/360 method and Annually; server rejects out-of-list values (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

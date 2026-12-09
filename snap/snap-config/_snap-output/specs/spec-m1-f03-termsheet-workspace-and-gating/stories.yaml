@@ -1,0 +1,35 @@
+- id: "1"
+  title: Termsheet screen structure and header
+  description: >-
+    New draft opens on the Termsheet with banner, legend, six sections, asterisks on mandatory fields, header and actions, no Save Draft (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Auto-generated identifiers and dates
+  description: >-
+    System-generated Deal ID and Tranche ID; Trade and Settlement Date at draft creation, read-only; Maturity Date empty and editable (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Continue gating with Blocking errors and value retention
+  description: >-
+    Continue disabled while mandatory fields are empty, Blocking errors counter, stay on step, values retained across sections (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Derived instrument name
+  description: >-
+    Read-only derived name shows '-' until Issuer Name, Fixed Coupon Rate and Maturity Date are present, then recomposes on change (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Load Test Data and complete the Termsheet step
+  description: >-
+    Load Test Data from the backend API with toaster on failure, disabled for SIGNED deals; valid deal advances on Continue with data retained (CAP-5, CAP-6).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

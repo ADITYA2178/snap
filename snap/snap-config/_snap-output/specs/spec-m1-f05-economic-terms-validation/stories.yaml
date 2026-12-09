@@ -1,0 +1,35 @@
+- id: "1"
+  title: Expected Tranche Issuance Amount validation
+  description: >-
+    Whole amount in digits retained as entered, zero accepted, shorthand/decimal/negative/empty rejected with exact messages (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Minimum and Multiple denominations validation
+  description: >-
+    Mandatory whole thousands of at least 1000, with exact messages for thousands, below-1000, shorthand, negative and empty (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Reoffer Price as percentage of par
+  description: >-
+    Reoffer Price as % of par with trailing percent sign reduced, empty and non-decimal handling (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Fixed Coupon Rate validation and normalization
+  description: >-
+    Required coupon rate, numeric accepted, percentage normalized to decimal with notes, non-numeric rejected (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Currency choice limited to EUR and USD
+  description: >-
+    Currency offers only EUR and USD with EUR default; server rejects others (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,35 @@
+- id: "1"
+  title: The indexer reads finalized blocks only and resumes from its cursor
+  description: >-
+    Finalized blocks only and a PostgreSQL cursor to resume without gaps or repeats (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Forged logs are rejected
+  description: >-
+    Wrong contract, wrong signature, duplicate hash and log index and non-finalized block all rejected (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Every instruction is matched to exactly one event across the four event groups
+  description: >-
+    One instruction one event for deployment, registry, mint and settlement; retries and dropped transactions (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Missing and unexpected events raise alerts
+  description: >-
+    Missing and unexpected events, including a successful outsider transfer, alert by log and email (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: A completed deal reconciles to 100%, and the result is written to the audit chain
+  description: >-
+    On-demand and automatic reconciliation to 100% with counts written to the audit chain (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

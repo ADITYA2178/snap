@@ -1,0 +1,35 @@
+- id: "1"
+  title: A failed trade shows its reason code, with a banner, a log entry and an operator email
+  description: >-
+    Reason codes on Steps 12 and 13, banner, log entry and operator email on a revert (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: An investor with short funds is notified, and the trade shows notified
+  description: >-
+    Cash-short failure writes an investor message to the notification log and shows notified (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Infrastructure failures retry 3 times and then fail; reverts and inventory failures are not retried
+  description: >-
+    Up to 3 automatic retries for KMS or RPC faults; reverts and inventory failures never auto-retried (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The Deal User retries a failed trade on the same trade ID
+  description: >-
+    Per-trade Retry on the same trade ID; none for expired or Settled trades (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: A retry never creates a second transaction, and all seven failure scenarios end safely
+  description: >-
+    Idempotency and the seven Amoy failure scenarios ending safely (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

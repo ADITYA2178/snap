@@ -1,0 +1,28 @@
+- id: "1"
+  title: Deal header carried from the Termsheet
+  description: >-
+    Issuer, governing law and today's date against Updated on Transfer Controls (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Eligibility Policy fixed to Professional Only
+  description: >-
+    Pre-selected disabled Professional Only, edits refused, server rejection and storage on first continue (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Lock-up Days fixed at 0 with the Settlement date
+  description: >-
+    Disabled 0, read-only Settlement date, refused edits, server rejection and storage on first continue (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Lock-up Days info tooltip
+  description: >-
+    Tooltip text on hover and keyboard focus, hidden when leaving (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

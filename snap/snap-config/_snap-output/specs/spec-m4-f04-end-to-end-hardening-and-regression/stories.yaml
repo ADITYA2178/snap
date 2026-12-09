@@ -1,0 +1,28 @@
+- id: "1"
+  title: T1 to T14 run as automated regression from a clean deploy, nightly on QA and once on UAT
+  description: >-
+    Automated T1 to T14 with scripted wallet and simulated clock from a clean deploy (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: The nightly stability is measured at above 90% over the final two sprints
+  description: >-
+    Stable nights over nights run in Sprints 9 and 10, first-attempt passes only, above 90% (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The 15-minute demonstration run completes cleanly on the release candidate
+  description: >-
+    Timed 15-minute run of the seeded demo deal on the release candidate (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The final regression gates the release freeze, and the release is tagged with a recorded pipeline block
+  description: >-
+    Final regression before freeze, failed test blocks unless approved, release tag and recorded pipeline block (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

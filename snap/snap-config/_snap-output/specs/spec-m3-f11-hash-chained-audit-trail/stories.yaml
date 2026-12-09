@@ -1,0 +1,42 @@
+- id: "1"
+  title: Every state change writes a pending audit row in the same commit
+  description: >-
+    Pending audit row in the same database transaction as every state change (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: The worker appends hash-chained entries from a genesis entry
+  description: >-
+    Worker-only append with previous SHA-256, genesis entry, M1 rows untouched (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The application database user cannot update or delete audit rows
+  description: >-
+    UPDATE and DELETE revoked for the application database user (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The latest hash is anchored to S3 Object Lock at each step's completion
+  description: >-
+    Latest hash anchored to S3 Object Lock, governance mode, 90 days, per step completion (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: One API exports audit rows for a start date and an end date
+  description: >-
+    Export API by start and end date with no front end (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: The verify job fails on any altered row, with the tamper test as evidence
+  description: >-
+    On-demand verify with alter, delete, re-order and anchor mismatch cases; tamper test evidence (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

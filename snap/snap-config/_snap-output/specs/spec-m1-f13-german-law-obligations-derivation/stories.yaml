@@ -1,0 +1,21 @@
+- id: "1"
+  title: Load the German-law obligation set from the static extract
+  description: >-
+    Seed script loads the fixed German-law obligation set and rejects a missing or invalid extract with a specific reason (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Evaluate the profile into explained obligations
+  description: >-
+    Total and Blocking counts consistent with BR-033, each obligation with source rule, status and reason (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Persist the counts and recompute on each answer change
+  description: >-
+    Store the totals with the deal, recompute on each answer change, failure toaster and stored counts on reopen (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

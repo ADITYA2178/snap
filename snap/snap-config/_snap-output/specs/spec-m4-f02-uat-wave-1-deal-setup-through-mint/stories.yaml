@@ -1,0 +1,28 @@
+- id: "1"
+  title: S&P users execute T1 to T10 from a clean deploy against the agreed scripts
+  description: >-
+    Scripted execution of the ten tests from a clean deploy, passes only on a clean run (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Each test passes with evidence attached to its record
+  description: >-
+    Screenshot per test and Amoy transaction hash for on-chain tests (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Defects are triaged daily with severities and a named fix date for mediums
+  description: >-
+    Daily triage with agreed severities, decisions recorded, named fix date for mediums (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Release candidate 2 carries the agreed fixes, failed tests are re-run, and the exit review is recorded
+  description: >-
+    Release candidate 2 with fixes, targeted re-runs and a recorded exit review (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,42 @@
+- id: "1"
+  title: The obligation list shows each obligation with its status and reason
+  description: >-
+    Obligations with source rule, explanation, status, mandatory or overridable status and the Obligations open count (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: An obligation is marked complete only while its step is Complete
+  description: >-
+    Mark complete accepted only while the satisfying step is Complete; met obligations no longer block the gate (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: An override with commentary and evidence is accepted and recorded
+  description: >-
+    Commentary plus an evidence file of at most 2 MB accepted and recorded with user and timestamp (CAP-3, CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: An incomplete or invalid override is refused with a specific reason
+  description: >-
+    Missing commentary, missing file, oversize or wrong-type file refused with a specific reason (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Every override attempt is audited
+  description: >-
+    Accepted and refused attempts audited with the acting user in the same commit (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: The register shows accepted overrides, which are final
+  description: >-
+    Override Commentary Register with Overrides logged count, accepted overrides final, evidence in S3 Object Lock (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

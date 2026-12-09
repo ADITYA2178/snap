@@ -1,0 +1,28 @@
+- id: "1"
+  title: The evidence pack holds the recorded demonstration, hashes, test results and audit anchor evidence
+  description: >-
+    Recorded demo, hashes, T1 to T14 results, audit anchor evidence and M4-F07 SBOM by reference (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: The seven runbooks are delivered
+  description: >-
+    Seven runbooks following the behaviour as built (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The handover documents are delivered, and the external wording is approved by S&P
+  description: >-
+    As-built architecture, operations guide, security reference, known limitations, differing decisions, wording approval (CAP-2, CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: UAT exit is reviewed and the sign-off block is executed by both parties
+  description: >-
+    UAT exit conditions and the signed sign-off block by both parties (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

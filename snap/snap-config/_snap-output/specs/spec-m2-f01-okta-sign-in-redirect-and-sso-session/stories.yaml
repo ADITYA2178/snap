@@ -1,0 +1,35 @@
+- id: "1"
+  title: Redirect to Okta Sign In and the username-first screen
+  description: >-
+    Redirect of an unauthenticated user to the Okta Sign In page, username-only screen, Keep me signed in pre-fill and required-field error (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Submit the username and reject an unprovisioned one
+  description: >-
+    Valid work email sent to Okta unchanged; unprovisioned username shows an error and never reaches SSO (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: SSO hand-off and identity verification
+  description: >-
+    SSO page, Verifying your identity, Back to sign in, check within 5 seconds and failed check handling (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Return to the application, establish the session and audit
+  description: >-
+    Signing in to SPGlobal, Completing sign-in, session within 15 seconds, sign-in audit, deny-by-default and session failure handling (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Land on the Deal Calendar, stay signed in and sign out
+  description: >-
+    Deal Calendar landing, session kept on refresh, Sign out to Okta Sign In with audit (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

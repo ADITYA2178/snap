@@ -1,0 +1,28 @@
+- id: "1"
+  title: Fixed mapping of obligations and Transfer Controls values to the five capabilities
+  description: >-
+    Whitelist transfer, Registrar approval, always Mint authority, switch-driven Freeze wallet, no Transfer lock (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Values outside the five capabilities are rejected and unmapped obligations are listed
+  description: >-
+    Settings outside the five are rejected; unmapped obligations add nothing and are listed (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: One capability manifest per deal is assembled and replaced on change
+  description: >-
+    Server assembles one manifest once Transfer Controls is Complete and mandatory obligations are resolved, and replaces it on change (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The contract package is generated from pre-reviewed modules only and nothing is deployed
+  description: >-
+    Back-end package of manifest, ABI and deploy script from pre-reviewed modules only, nothing deployed (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

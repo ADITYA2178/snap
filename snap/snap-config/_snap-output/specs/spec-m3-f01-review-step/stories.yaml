@@ -1,0 +1,42 @@
+- id: "1"
+  title: Review opens as Step 7 with Back and Continue
+  description: >-
+    Step 7 of 13 heading, title, subtitle, Back to Obligations and Continue to the Code Preview (CAP-1, CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: The five summary tiles equal the stored deal state
+  description: >-
+    Obligations open, Stakeholders complete, DLT mode, Wallets captured and Overrides logged equal the stored state (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Final Review of Terms shows the stored terms read-only
+  description: >-
+    Instrument, Economics, Dates and Legal / Distribution values equal the stored Termsheet and Jurisdictional values (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Stakeholders and DLT details are shown without contract fields
+  description: >-
+    Seven stored stakeholder roles and the DLT fields, with no contract address, public key or DTI (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: The Override Commentary Register lists each override
+  description: >-
+    Each recorded override with obligation, commentary, who and when, or an empty state (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: Edit opens the originating step and Review never changes data
+  description: >-
+    Edit links open the owning step with data intact, Review changes nothing, Edit disabled after sign-off (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

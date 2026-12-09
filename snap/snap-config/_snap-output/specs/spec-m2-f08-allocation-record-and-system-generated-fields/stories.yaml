@@ -1,0 +1,42 @@
+- id: "1"
+  title: Page frame and action bar
+  description: >-
+    Title, description, four sections and the action bar Back, Load Test Data and Continue (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: System identifiers and record creation
+  description: >-
+    Deal ID, Tranche ID, Correlation ID and Allocation ID generated, disabled, record created on first continue (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Allocation Version and Allocation Source
+  description: >-
+    Incremental version from 1 and IssueBook source, both disabled (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Allocation Date & Time and the deal dates
+  description: >-
+    ISO 8601 UTC timestamp and Pricing, Trade and Settlement dates from the Termsheet, all disabled (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Load Test Data
+  description: >-
+    One API call fills the editable fields with synthetic demo data in non-production only (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: Server rejection of tampered system-generated values
+  description: >-
+    Server rejects tampered identifiers, version, source, timestamp and dates (CAP-2, CAP-3, CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

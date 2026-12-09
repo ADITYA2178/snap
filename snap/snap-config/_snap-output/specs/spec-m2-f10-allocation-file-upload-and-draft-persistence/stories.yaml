@@ -1,0 +1,35 @@
+- id: "1"
+  title: File selection control and import mode
+  description: >-
+    Choose File with No file chosen, .csv and .xlsx only, disabled Import mode and file name with toast (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: A valid upload replaces all rows and creates a new version
+  description: >-
+    Server extracts the data, replaces all rows, does not save the file and increases Allocation Version by 1 (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Reject a wrong file type, wrong template or empty file
+  description: >-
+    Whole-file rejection for a wrong type, template or no data rows with the toaster and one error entry (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Reject a file with values that fail the row validation
+  description: >-
+    Whole-file rejection with every failing value listed by row, column and M2-F09 message (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Automatic save and keeping rows across Back and Continue
+  description: >-
+    Rows and Final Issuance Amount saved automatically and preserved across Back and Continue (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

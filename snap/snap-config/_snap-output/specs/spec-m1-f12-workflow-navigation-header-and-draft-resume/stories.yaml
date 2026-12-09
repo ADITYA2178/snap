@@ -1,0 +1,42 @@
+- id: "1"
+  title: Workflow rail with phases, 13 steps and step status
+  description: >-
+    13 steps in 3 phases with step status, reopen a completed step, later and gated steps not reachable (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Back and Continue navigation that keeps entered data
+  description: >-
+    Back and Continue move between steps and keep every entered value (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Deal header
+  description: >-
+    Read-only Issuer, Governing Law, Update, Deal ID, Tranche ID and Status on every step (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Draft auto-save and resume at the last step reached
+  description: >-
+    Automatic save, reopen from the Deal Calendar at the last step, save failure toaster (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Read-only post-deployment fields
+  description: >-
+    Contract address and DTI read-only and empty in the DLT section until deployment (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: Deal audit records
+  description: >-
+    Audit record for deal creation and each step completion under the acting user, no viewing screen (CAP-6).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

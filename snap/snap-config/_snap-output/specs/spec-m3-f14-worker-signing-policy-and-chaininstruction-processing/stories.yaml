@@ -1,0 +1,42 @@
+- id: "1"
+  title: The worker refuses a request with no Queued instruction or one not allowed for its role, and alerts
+  description: >-
+    Policy check per request against Queued instruction and role allowance, refuse and alert (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: No key leaves KMS, only the worker role can sign, and no key material is logged
+  description: >-
+    KMS-only signing, worker-only kms:Sign, no key material in logs (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: A ChainInstruction follows the lifecycle to Confirmed, retrying a send error at most 3 times
+  description: >-
+    Queued to Confirmed lifecycle, 3 retries for send errors, reverts alert and are not retried (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: A retry never creates a second transaction, and the change, instruction and audit row commit together
+  description: >-
+    Idempotency key and one database transaction for change, instruction and audit row (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: One sender per key, correct nonces, and Confirmed only after finalized blocks
+  description: >-
+    Advisory lock per key, nonce management, Confirmed only on finalized blocks (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: A long-running action returns 202 with an operation id, and the runbooks are written
+  description: >-
+    202 with operation id and status call, row as source of truth, two runbooks (CAP-6).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

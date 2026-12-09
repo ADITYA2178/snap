@@ -1,0 +1,35 @@
+- id: "1"
+  title: Deploy each commit to dev, with QA, UAT, a reset runbook and the demo environment
+  description: >-
+    Pipeline deploys both sco-app roles and the Angular shell to dev; QA and UAT exist; reset runbook and M1 demo environment (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Keep secrets out of the repository and CI
+  description: >-
+    Secrets only in Secrets Manager, secret scan blocks the build, dev key vault established (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Reject non-synthetic fixtures in the data-load script
+  description: >-
+    Fixtures without the synthetic marker are rejected with the file named (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Confirm TLS, WAF-fronted CloudFront and private subnets
+  description: >-
+    Terraform review confirms TLS, only CloudFront public behind WAF, app and database in private subnets (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Dependency pinning, SBOM, Dependabot and the vulnerability gate
+  description: >-
+    Pinned dependencies, SBOM, Dependabot for Java, Angular and contracts, build fails at High or Critical (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

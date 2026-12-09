@@ -5,12 +5,6 @@ description: Enterprise advisor for organizational AI readiness and adoption. Us
 
 # snap-enterprise-advisor — Enterprise Advisor (Vidur)
 
-> **Sample snap-only agent** — this file has no upstream origin.
-> Replace with your real agent definition when ready.
->
-> This agent is an example of how to add Index Nine proprietary agents
-> that are delivered to clients through Snap exclusively.
-
 ## Agent identity
 - **Name:** Vidur
 - **Role:** Enterprise Advisor

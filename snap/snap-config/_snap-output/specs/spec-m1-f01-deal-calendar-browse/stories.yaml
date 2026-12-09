@@ -1,0 +1,56 @@
+- id: "1"
+  title: View all deals with stage and status
+  description: >-
+    Deal Calendar landing screen: heading, count, table with six columns, DRAFT/SIGNED badges, Stage, 'Not provided', most-recent-first order, Open and Create New Deal buttons (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Search deals by text
+  description: >-
+    Case-insensitive substring search on deal name and issuer with '<n> of N deals' count and restore on clear (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Filter by Status and see Governing Law fixed
+  description: >-
+    Status dropdown All/DRAFT/SIGNED and a disabled Governing Law fixed on German Law (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Recover from filters: Clear filters and no-match state
+  description: >-
+    Clear filters in one action and the no-match state with 'Show all N deals' (CAP-2, CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Sort the list by column
+  description: >-
+    Sort cycle asc/desc/unsorted on six headers, Stage in workflow order, 'Not provided' last, on top of filters (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: Page through the deal list
+  description: >-
+    Paging at 20 rows with options 10/20/50, 'Showing x-y of <n> deals', boundaries and page selection (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "7"
+  title: Keep paging consistent with search, filter, sort and open/close
+  description: >-
+    Page 1 on narrowing, whole-set sort across pages, current page retained after open/close (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "8"
+  title: Empty calendar state
+  description: >-
+    Empty calendar with seven headers, '0 deals', no Open button, no errors and Create New Deal enabled (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

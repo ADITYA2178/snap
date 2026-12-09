@@ -1,0 +1,35 @@
+- id: "1"
+  title: S&P users settle eligible trades atomically (T11)
+  description: >-
+    T11 with the investor wallet script, Settle click, settlement hashes as evidence (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: A non-eligible trade is reverted, alerted and retried (T12), and approval or funds failures are handled (T13)
+  description: >-
+    T12 and T13: revert, alert, retry on the same trade ID, funds and approval failures (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: All seven failure scenarios end safely, including the simulated-clock timeout
+  description: >-
+    Seven failure scenarios, simulated clock for not accepted in time, zero partial settlements (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The volume targets and the safety metrics are shown from system records
+  description: >-
+    Volume targets and six zero safety metrics from audit and failure records (CAP-3, CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Traceability and reconciliation (T14) pass on the UAT build, with the retest rule applied to fixes
+  description: >-
+    T14 trace and reconciliation responses, 100% match, retest rule and exit review (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,42 @@
+- id: "1"
+  title: The Code Preview shows the generated code before sign-off
+  description: >-
+    Versioned generated code from pre-reviewed modules, terms hash and signer not yet set before sign-off (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: After sign-off a new version embeds the signer and the Termsheet SHA
+  description: >-
+    New version after sign-off embeds the signer and TERMS_HASH_SHA256 equal to the Termsheet SHA (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Copy, download the .sol file, or download one ZIP
+  description: >-
+    Copy, .sol download and one ZIP holding the smart contract and the deployment configuration (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: The generated code reflects the manifest, compiles and escapes special characters
+  description: >-
+    Only manifest capabilities, compilation succeeds, special characters escaped (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: The Code Deployment screen deploys through the M2-F14 request and shows progress
+  description: >-
+    Step 10 deploy action sends the M2-F14 request, shows progress, failed status and the Polygon, PolygonScan and Amoy Testnet labels (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: After deployment the address, explorer link and JSON export are available
+  description: >-
+    Deployed address with explorer link and JSON export with address, chainId 80002, tx hash, terms hash and identifiers (CAP-2, CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

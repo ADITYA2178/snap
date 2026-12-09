@@ -1,0 +1,21 @@
+- id: "1"
+  title: BDT panel summary and per-field result cards
+  description: >-
+    Right-hand panel with hint, Checks run, Normalized fields, Blocking errors and a result card per validated field (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Pending Normalisation status for normalizable values
+  description: >-
+    Normalizable values show Pending Normalisation without blocking Continue (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Normalize pending fields when Continue is pressed
+  description: >-
+    Server rewrites pending fields on Continue with status Normalized, failure toaster and retained values; no bulk button (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

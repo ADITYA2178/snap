@@ -1,0 +1,49 @@
+- id: "1"
+  title: An explicit approve action enables the Mint action
+  description: >-
+    Approve action once READY records approver, UTC timestamp and snapshot values; Mint enabled only after approval (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: The server refuses a mint without approval and an approval is final
+  description: >-
+    Server refuses an unapproved mint; approvals are final, audited and cannot be repeated (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The mint returns 202, shows progress and mints the full supply to the B&D wallet only
+  description: >-
+    202 with operation id, queued, sending, confirmed and failed statuses with percentage, full supply to the B&D wallet only (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: A double submission gives one mint and a confirmed mint cannot be repeated
+  description: >-
+    Per-deal idempotency gives one mint on double submission; a confirmed mint refuses further requests (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: A failed mint shows failed and can be retried manually
+  description: >-
+    Failed status without automatic retry on revert, retries on send errors by M3-F15, manual retry button as a new audited attempt (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "6"
+  title: Only the token agent can mint and not above the cap
+  description: >-
+    Reverts for non-token-agent and above-cap mints; totalSupply equals the supply in wei held by the B&D wallet only (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "7"
+  title: The mint is indexed and the result is shown
+  description: >-
+    TokensMinted event and tx hash indexed on finalized blocks; screen shows token supply, issuance amount, executed-at and tx hash (CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

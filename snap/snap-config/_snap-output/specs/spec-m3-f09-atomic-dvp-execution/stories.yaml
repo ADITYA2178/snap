@@ -1,0 +1,35 @@
+- id: "1"
+  title: Settle swaps bonds and EURD in one transaction after the investor's acceptance
+  description: >-
+    Per-trade Settle after acceptance runs one DVD Transfer Manager transaction (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: A failed cash leg moves no bonds
+  description: >-
+    A cash-leg failure at execution reverts everything and no bonds move (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: A transfer to a wallet outside the registry reverts
+  description: >-
+    Unregistered receiver or outsider free transfer reverts both legs (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: A trade becomes Settled on a finalized swap, and a repeat Settle is rejected
+  description: >-
+    SETTLED only on finalized swap, counters follow, repeat rejected and counted as failed (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Contract invariants and the settlement time are proven and recorded
+  description: >-
+    Hardhat invariants in the evidence pack and acceptance-to-Settled time recorded against 60 s (CAP-4, CAP-5).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

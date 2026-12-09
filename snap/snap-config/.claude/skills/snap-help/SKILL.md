@@ -104,7 +104,6 @@ module,skill,display-name,menu-code,description,action,args,phase,preceded-by,fo
 **Utilities**
 - `snap-project-context` — generate/refresh the project-context.md grounding file
 - `snap-customize` — author or update `_snap/custom/*.toml` overrides for any installed skill
-- `snap-client-onboarding` — **Snap-only.** Index Nine client-onboarding workflow
 - `snap-jira-story-sync` — **Snap-only.** Create or update a spec's stories in Jira Cloud under an epic, with "blocked by" links; run after `snap-spec` has written `stories.yaml` and `stories-functional.md`
 - *Refresh module docs / blast-radius map / context lake* — not a Snap skill. SnapCT owns the lake: route "refresh module docs" and any request to update the lake to `snapct refresh`.
 

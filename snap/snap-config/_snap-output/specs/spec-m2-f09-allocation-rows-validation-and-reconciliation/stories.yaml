@@ -1,0 +1,35 @@
+- id: "1"
+  title: Final Issuance Amount and reconciliation
+  description: >-
+    Required positive Final Issuance Amount and MATCH or MISMATCH badge with the signed difference (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Allocation rows table: empty state, add and remove
+  description: >-
+    Empty-state message by environment, + Add Allocation Row and per-row Remove (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Row validation messages
+  description: >-
+    Required, Numeric amount, greater than 0, wallet and LEI messages with the server rule (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Continue gating with the stated reason
+  description: >-
+    Continue disabled with reasons for missing values, invalid values and a MISMATCH, re-enabled when fixed (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Persist the rows with the allocation record
+  description: >-
+    Rows and Final Issuance Amount saved by the draft save, restored on return, save failure toaster (CAP-2, CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

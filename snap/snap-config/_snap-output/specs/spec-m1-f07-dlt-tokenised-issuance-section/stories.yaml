@@ -1,0 +1,14 @@
+- id: "1"
+  title: DLT section platform tag and read-only issuance descriptors
+  description: >-
+    Blockchain / Platform tag EVM and the read-only descriptors Issuance and Settlement, ERC-3643 and Security, non-editable with no Blocking errors (CAP-1, CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Pilot network and platform operator name fixed and server-protected
+  description: >-
+    Network fixed to TestNet (Amoy) and Platform operator name fixed and disabled; server rejects another network or a blank name (CAP-2, CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

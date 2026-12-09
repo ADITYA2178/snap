@@ -1,0 +1,28 @@
+- id: "1"
+  title: Okta password screen
+  description: >-
+    Masked password and Verify, wrong password retry, empty password required-field message (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Security method selection
+  description: >-
+    Choose Okta Verify code or push, no method means no access (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Okta Verify code verification
+  description: >-
+    6-digit code refreshing every 30 seconds, rejection of invalid, expired, short and non-numeric codes, next code succeeds (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Okta Verify push verification and the full sign-in journey
+  description: >-
+    Push approve and deny, full journey from username to the Deal Calendar, no second-factor bypass (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

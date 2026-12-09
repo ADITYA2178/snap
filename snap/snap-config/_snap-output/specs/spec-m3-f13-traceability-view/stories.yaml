@@ -1,0 +1,21 @@
+- id: "1"
+  title: The trace API returns the rule, capability, and none for function and transaction of an obligation
+  description: >-
+    Ordered links for an off-chain obligation with none (off-chain) for function and transaction (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: An overridden obligation returns its rule and override status only
+  description: >-
+    Overridden obligation returns rule and override status only, no evidence or hash (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: The trace carries the audit verify result, and unauthenticated calls are refused
+  description: >-
+    Audit verify result in the response and refusal of unauthenticated calls (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

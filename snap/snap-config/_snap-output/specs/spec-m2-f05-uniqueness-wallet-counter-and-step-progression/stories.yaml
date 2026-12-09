@@ -1,0 +1,35 @@
+- id: "1"
+  title: Name uniqueness across the seven roles
+  description: >-
+    Duplicate Name flagged on the edited card, case and surrounding whitespace ignored, server rejection (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: LEI uniqueness across the seven roles
+  description: >-
+    Duplicate LEI flagged including the derived registrar, case-insensitive, server rejection (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Wallet uniqueness and the wallet counter
+  description: >-
+    Duplicate wallet flagged, counter counts only unique valid wallets, increments and decrements, 7 / 7 (CAP-1, CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Continue gating with the blocking reason
+  description: >-
+    Continue disabled and blocking reason shown while any role is missing, malformed or duplicate (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "5"
+  title: Step completion, retention on return and revert on a bad edit
+  description: >-
+    Continue advances to Transfer Controls and marks Complete, values kept on return, revert on a bad edit (CAP-4).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

@@ -1,0 +1,28 @@
+- id: "1"
+  title: Deal header and the Issuer card
+  description: >-
+    Header with issuer, governing law and Updated date; Issuer Name and LEI fetched from the Termsheet, disabled (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: Wallet banner, counter and the seven role cards
+  description: >-
+    Banner, counter 0 / 7 and seven cards with reasons and the EVM tag (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: Mandatory fields, empty initial state and disabled Continue
+  description: >-
+    Asterisks on every card, empty fields except Issuer, Continue disabled (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Derived registrar card and the incomplete-registrar block
+  description: >-
+    Registrar card follows Register Type, empty swap on change, 6 / 7 counter and blocking reason (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""

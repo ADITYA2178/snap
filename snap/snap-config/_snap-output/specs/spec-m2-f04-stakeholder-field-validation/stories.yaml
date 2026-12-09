@@ -1,0 +1,28 @@
+- id: "1"
+  title: Required-field validation for Name, LEI and Wallet Address
+  description: >-
+    Required messages on the seven cards, error clearing, whitespace-only treated as missing and Name trimming (CAP-1).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "2"
+  title: LEI format validation and cleaning
+  description: >-
+    20 characters, 18 alphanumeric plus 2 digits, invalid message, trim and upper-case on leaving the field (CAP-2).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "3"
+  title: EVM wallet format validation and counter increment
+  description: >-
+    0x plus 40 hex, rejected formats and zero address, whitespace stripping and counter increment (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
+- id: "4"
+  title: Copy action for the wallet address
+  description: >-
+    Copy reports copied or nothing to copy; wording not asserted (CAP-3).
+  spec_checkpoint: false
+  done_checkpoint: false
+  invoke_dev_with: ""
